@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T20:24:13+02:00",
- "generated_at_epoch": 1797186253,
+ "generated_at": "2026-12-13T20:39:21+02:00",
+ "generated_at_epoch": 1797187161,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
@@ -32,24 +32,10 @@
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "1:20 PM check: quiet, nothing to answer. No unread Messenger conversations, no new comments today (the newest unanswered-looking item in the comments inbox is still Saturday's, and it is already answered). Notifications are likes on the delivery and winter posts plus one tag of the Page in a…",
    "last_epoch": 1797161102,
-   "last_activity_epoch": 1797186161,
+   "last_activity_epoch": 1797187146,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797185795,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -106,6 +92,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797185795,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
