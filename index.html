@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مكتب الوكلاء — Agent Office</title>
+<title>مكتب الوكلاء | Agent Office</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -101,7 +101,7 @@
 
   <footer>
     الصفحة دي بتقرأ ملف حالة واحد (<span dir="ltr">status.json</span>) بيتحدّث كل ١٥ دقيقة من تقارير الوكلاء نفسها.<br>
-    لو الرقم فوق قديم، يبقى التحديث اتأخر فعلاً — مش مؤشر وهمي.
+    لو الرقم فوق قديم، يبقى التحديث اتأخر فعلاً، ومش مؤشر وهمي.
   </footer>
 </div>
 
@@ -112,17 +112,18 @@ const STATE_AR = {working:'شغال دلوقتي',waiting:'مستني إشارة
 const TRACK_COLOR = {pharmacy:'#0f766e',jobs:'#3454d1',masters:'#6b46c1',income:'#b45309',documents:'#475569',general:'#6b7280'};
 let DATA = null, fetchedAt = null;
 
+const arNum = new Intl.NumberFormat('ar-EG');
 const fmtTime = new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',hour:'numeric',minute:'2-digit'});
 const fmtDay  = new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long'});
 
 function ago(sec){
   if(sec < 60) return 'لسه حالاً';
   const m = Math.floor(sec/60);
-  if(m < 60) return 'قبل ' + m + ' دقيقة';
+  if(m < 60) return 'قبل ' + arNum.format(m) + ' دقيقة';
   const h = Math.floor(m/60);
-  if(h < 24) return 'قبل ' + h + ' ساعة';
+  if(h < 24) return 'قبل ' + arNum.format(h) + ' ساعة';
   const d = Math.floor(h/24);
-  return 'قبل ' + d + ' يوم';
+  return 'قبل ' + arNum.format(d) + ' يوم';
 }
 
 function render(){
@@ -145,8 +146,8 @@ function render(){
   agents.forEach(a => c[a.state] = (c[a.state]||0)+1);
   document.getElementById('counts').innerHTML =
     ['working','waiting','finished'].map(k =>
-      '<div class="chip"><span class="dot ' + k + '"></span>' + STATE_AR[k] + ' <b>' + (c[k]||0) + '</b></div>'
-    ).join('') + '<div class="chip">إجمالي الوكلاء <b>' + agents.length + '</b></div>';
+      '<div class="chip"><span class="dot ' + k + '"></span>' + STATE_AR[k] + ' <b>' + arNum.format(c[k]||0) + '</b></div>'
+    ).join('') + '<div class="chip">إجمالي الوكلاء <b>' + arNum.format(agents.length) + '</b></div>';
 
   const order = ['pharmacy','jobs','masters','income','documents','general'];
   const html = order.map(tk => {
@@ -155,7 +156,7 @@ function render(){
     const color = TRACK_COLOR[tk] || '#6b7280';
     return '<section class="track"><div class="track-head"><span class="bar" style="background:'+color+'"></span>' +
       '<div><h2>'+TRACK_AR[tk]+'</h2><div class="en">'+TRACK_EN[tk]+'</div></div>' +
-      '<span class="n">'+list.length+' وكيل</span></div><div class="grid">' +
+      '<span class="n">'+arNum.format(list.length)+' وكيل</span></div><div class="grid">' +
       list.map(a => card(a,color)).join('') + '</div></section>';
   }).join('');
   document.getElementById('tracks').innerHTML = html;
@@ -167,9 +168,9 @@ function card(a,color){
   return '<article class="card" style="--tc:'+color+'">' +
     '<div class="head"><div class="name">'+(a.name_ar||'')+'<span class="en">'+(a.name_en||'')+'</span></div>' +
     '<span class="pill '+a.state+'"><span class="dot '+a.state+'"></span>'+STATE_AR[a.state]+'</span></div>' +
-    '<div class="lbl">شغال على</div><div class="doing">'+(a.working_on||'—')+'</div>' +
+    '<div class="lbl">شغال على</div><div class="doing">'+(a.working_on||'-')+'</div>' +
     '<div class="last"><div class="lbl">آخر حاجة عملها</div>' +
-      (has ? '<div class="q">'+escapeHtml(a.last_output)+'</div><div class="when">🕘 '+when+'</div>'
+      (has ? '<div class="q" dir="auto">'+escapeHtml(a.last_output)+'</div><div class="when">🕘 '+when+'</div>'
            : '<div class="empty">لسه مفيش تقرير مسجّل من الوكيل ده.</div>') +
     '</div></article>';
 }
