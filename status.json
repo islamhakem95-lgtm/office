@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T16:05:12+02:00",
- "generated_at_epoch": 1797170712,
+ "generated_at": "2026-12-13T16:06:07+02:00",
+ "generated_at_epoch": 1797170767,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -11,14 +11,14 @@
  "agents": [
   {
    "id": "agent-01M9QVFWVB92G25GPN32CMKZM2",
-   "name_ar": "Arak: adopt shortages design",
-   "name_en": "Arak: adopt shortages design",
-   "track": "general",
+   "name_ar": "تصميم نواقص أراك",
+   "name_en": "Arak shortages design",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "مفيش وصف مسجّل للمهمة دي.",
+   "working_on": "بيحوّل تصميم النواقص الجديد لجوّه أراك نفسه، وبيبني الموديولات اللي تتدمج مع التطبيق.",
    "last_output": "Blocked on one thing: the module files are not in my workspace. /downloads/arak-whatsapp/ and the zip live in the other agent's filesystem; nothing crosses between agents except an attachment. I checked my /downloads: no arak-whatsapp folder, no zip. So e === Sunday, December 13, 2026, 3:41:30 PM…",
    "last_epoch": 1797170698,
-   "last_activity_epoch": 1797170703,
+   "last_activity_epoch": 1797170757,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
@@ -32,7 +32,7 @@
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "تاب واتساب بقى على الحية: build 344، deployment 347. مفيش أي تعديل ديزاين على أراك، ومفيش لمس للنواقص. اللي اتعمل في الجولة دي: - Apps Script: اتضافت mintInboxToken_ بنفس صيغة الموديول (v1 + HMAC-SHA256 على السر)، ومعاها راوتين: inboxtoken (بيرجع توكن للمستخدم المسجّل بس — من غير uid/tk بيرد…",
    "last_epoch": 1797170698,
-   "last_activity_epoch": 1797170703,
+   "last_activity_epoch": 1797170761,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
@@ -46,7 +46,7 @@
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "09:35 sweep. Applications: 0. Withdrawn: 0 of 102. Messages: 0 of 15. The LinkedIn tests came first, as you set out. Messaging is still a blank page and the withdraw control still does nothing - People stayed at 102. Then the job search, and today the market is genuinely empty at his level. What I…",
    "last_epoch": 1797148555,
-   "last_activity_epoch": 1797170660,
+   "last_activity_epoch": 1797170765,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
