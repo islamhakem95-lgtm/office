@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T23:57:39+02:00",
- "generated_at_epoch": 1797199059,
+ "generated_at": "2026-12-14T00:12:58+02:00",
+ "generated_at_epoch": 1797199978,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,24 +16,24 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تحديث على سبب «مش بيفتح»: 1) الـ Service Worker: اتأكدت — sw.js ملف منفصل على المراية، واسم الكاش فضل arak-pwa-v5 ثابت من 344 لحد 356 (متغيرش ولا مرة). غيّرته لـ arak-pwa-v6 ونشرته، واللايف بيرجع v6 فعلًا (جبت الملف من الموقع). أول ما يفتح عنده أي صفحة، الـ SW الجديد بيتفعّل ويمسح أي كاش قديم. 2)…",
-   "last_epoch": 1797198938,
-   "last_activity_epoch": 1797198965,
-   "wakes": 3,
+   "last_output": "1) الهيدر اتصلّح وطلع لايف. - المشكلة: أنا كنت حاطط زرارين بنص عربي طويل («🧾 الورديات» و«👥 العملاء») جوه شريط الأزرار اللي كله أيقونات صغيرة، فاتزنقوا فوق بعض وفوق اسم المستخدم. - الإصلاح: بقوا أيقونتين بس زي باقي الهيدر (👥 و🧾) بنفس المقاس (40px)، والاسم بيظهر في tooltip عند الوقوف عليهم. - التحقق…",
+   "last_epoch": 1797199839,
+   "last_activity_epoch": 1797199925,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797198490,
-   "wakes": 4,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass, 00:04 to 00:06. Five PET letters to named principals, rows 1804 to 1808, no bounces. And one thing that changes how I pick schools from here. The change: UK-curriculum schools in the Gulf want a PGCE or QTS and UK National Curriculum experience, which he does not have, so they close…",
+   "last_epoch": 1797199643,
+   "last_activity_epoch": 1797199645,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -64,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Correction to what I sent four minutes ago: one of the two vacancies I offered for the next pass is gone. SABIS Muscat: the application page now says the job is no longer available. I opened it to fill the form and it had already closed. So there is nothing there to apply to. GEMS: the role that is…",
-   "last_epoch": 1797188979,
-   "last_activity_epoch": 1797188981,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -120,6 +106,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797198490,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
