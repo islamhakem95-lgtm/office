@@ -1,42 +1,14 @@
 {
- "generated_at": "2026-12-13T18:23:06+02:00",
- "generated_at_epoch": 1797178986,
+ "generated_at": "2026-12-13T18:38:15+02:00",
+ "generated_at_epoch": 1797179895,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 15,
+  "working": 1,
+  "waiting": 18,
   "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass, 18:02 to 18:06. No boards touched. Four school CVs went to named principals, rows 1781 to 1784, and none bounced. - Row 1781, MIS Qatar, Doha. Dr. Tammie Jo Smith, Head of School, tammie.smith@misqatar.com, from the school's leadership page. - Row 1782, Innova International English…",
-   "last_epoch": 1797178033,
-   "last_activity_epoch": 1797178035,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "اللي فاضل في أراك، بالترتيب اللي هبنيه بيه، وكل واحد جنبه اللي محتاجه منه: 1. بند 20 — تنبيه «الصنف ده بيخلص كل كام يوم» (بيحسب متوسط الدورة من تواريخ الصرف وينبه قبلها بـ3 أيام). المسودة جاهزة عندي — محتاج منك: ولا حاجة. 2. بند 25 — نسخة احتياطية أسبوعية أوتوماتيك + استرجاع مُجرَّب. محتاج منك:…",
-   "last_epoch": 1797177952,
-   "last_activity_epoch": 1797177956,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -52,18 +24,32 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797178495,
-   "wakes": 4,
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass, 18:02 to 18:06. No boards touched. Four school CVs went to named principals, rows 1781 to 1784, and none bounced. - Row 1781, MIS Qatar, Doha. Dr. Tammie Jo Smith, Head of School, tammie.smith@misqatar.com, from the school's leadership page. - Row 1782, Innova International English…",
+   "last_epoch": 1797178033,
+   "last_activity_epoch": 1797178035,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "اللي فاضل في أراك، بالترتيب اللي هبنيه بيه، وكل واحد جنبه اللي محتاجه منه: 1. بند 20 — تنبيه «الصنف ده بيخلص كل كام يوم» (بيحسب متوسط الدورة من تواريخ الصرف وينبه قبلها بـ3 أيام). المسودة جاهزة عندي — محتاج منك: ولا حاجة. 2. بند 25 — نسخة احتياطية أسبوعية أوتوماتيك + استرجاع مُجرَّب. محتاج منك:…",
+   "last_epoch": 1797177952,
+   "last_activity_epoch": 1797177956,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -92,6 +78,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797178495,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
