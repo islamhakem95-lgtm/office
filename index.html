@@ -137,7 +137,7 @@ function render(){
   const b = document.getElementById('banner');
   if(ageSec > limit * 1.8){
     b.className = 'banner show';
-    b.innerHTML = '<b>البيانات مش حديثة.</b> المفروض الصفحة تتحدّث كل ' + (DATA.refresh_minutes||15) +
+    b.innerHTML = '<b>البيانات مش حديثة.</b> المفروض الصفحة تتحدّث كل ' + arNum.format(DATA.refresh_minutes||15) +
       ' دقيقة، لكن آخر تحديث كان ' + ago(ageSec) + '. يعني اللي تحت ده آخر حاجة معروفة، ومش بالضرورة اللي بيحصل دلوقتي.';
   } else { b.className = 'banner'; b.innerHTML=''; }
 
