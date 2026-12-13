@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-13T16:06:07+02:00",
- "generated_at_epoch": 1797170767,
+ "generated_at": "2026-12-13T16:20:20+02:00",
+ "generated_at_epoch": 1797171620,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 17,
+  "working": 4,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M9QVFWVB92G25GPN32CMKZM2",
-   "name_ar": "تصميم نواقص أراك",
-   "name_en": "Arak shortages design",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيحوّل تصميم النواقص الجديد لجوّه أراك نفسه، وبيبني الموديولات اللي تتدمج مع التطبيق.",
-   "last_output": "Blocked on one thing: the module files are not in my workspace. /downloads/arak-whatsapp/ and the zip live in the other agent's filesystem; nothing crosses between agents except an attachment. I checked my /downloads: no arak-whatsapp folder, no zip. So e === Sunday, December 13, 2026, 3:41:30 PM…",
-   "last_epoch": 1797170698,
-   "last_activity_epoch": 1797170757,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -30,12 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تاب واتساب بقى على الحية: build 344، deployment 347. مفيش أي تعديل ديزاين على أراك، ومفيش لمس للنواقص. اللي اتعمل في الجولة دي: - Apps Script: اتضافت mintInboxToken_ بنفس صيغة الموديول (v1 + HMAC-SHA256 على السر)، ومعاها راوتين: inboxtoken (بيرجع توكن للمستخدم المسجّل بس — من غير uid/tk بيرد…",
-   "last_epoch": 1797170698,
-   "last_activity_epoch": 1797170761,
-   "wakes": 2,
+   "last_output": "preview channel جاهز ومرفوع: https://arak-pharmacy-suite--design-shortages-look-qzvgvp2u.web.app - القناة: design-shortages-look على مشروع arak-pharmacy-suite، version a645aaffee06fb57، تنتهي 2026-12-20. - اترفع 10 ملفات من site/ (الستة صفحات + theme-arak.css + manifest + الأيقونتين). مفيش push على…",
+   "last_epoch": 1797171610,
+   "last_activity_epoch": 1797171614,
+   "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M9QVFWVB92G25GPN32CMKZM2",
+   "name_ar": "تصميم نواقص أراك",
+   "name_en": "Arak shortages design",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيحوّل تصميم النواقص الجديد لجوّه أراك نفسه، وبيبني الموديولات اللي تتدمج مع التطبيق.",
+   "last_output": "Arak now wears the shortages program's design. Built, rendered and checked page by page. One thing is missing: a public preview URL (blocker below, with the one-command fix). WHAT CHANGED (design layer only) - New file theme-arak.css carries the whole look, taken from نواقص الصيدلية: near-black…",
+   "last_epoch": 1797171546,
+   "last_activity_epoch": 1797171590,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -44,12 +44,26 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "09:35 sweep. Applications: 0. Withdrawn: 0 of 102. Messages: 0 of 15. The LinkedIn tests came first, as you set out. Messaging is still a blank page and the withdraw control still does nothing - People stayed at 102. Then the job search, and today the market is genuinely empty at his level. What I…",
-   "last_epoch": 1797148555,
-   "last_activity_epoch": 1797170765,
+   "last_output": "Messages: 15 of 15 sent. Withdrawn: 0, and 100 still pending. The messaging surface came back this afternoon, so I sent all fifteen in his voice, exactly as written, no attachments, no salary, no scheduling. Who got one, in order: UAE - Fayrouz Abed (Homes 4 Life), Nagham Amer (senior TA, UAE…",
+   "last_epoch": 1797170849,
+   "last_activity_epoch": 1797170851,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797171028,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -92,20 +106,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797169171,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
