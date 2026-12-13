@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-13T17:22:48+02:00",
- "generated_at_epoch": 1797175368,
+ "generated_at": "2026-12-13T17:37:41+02:00",
+ "generated_at_epoch": 1797176261,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 16,
-  "finished": 5
+  "working": 3,
+  "waiting": 17,
+  "finished": 6
  },
  "agents": [
   {
@@ -18,8 +18,8 @@
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "خلص حاجتين: 1) موديول الواتساب المتعدد (واتساب + ماسنجر + إنستجرام): - الـ migration 002 اتنفذت على D1 الحقيقي: 16 statement. الأعمدة والجداول والفهارس اتعملت (channel, channel_account_id, identity_key على المحادثات، channel و media_url على الرسائل، contact_channels، channel_accounts). جملتين ALTER…",
    "last_epoch": 1797175255,
-   "last_activity_epoch": 1797175282,
-   "wakes": 3,
+   "last_activity_epoch": 1797176214,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
   },
@@ -38,20 +38,6 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M9QZ3M18SZ07DS668T6NRZJ5",
-   "name_ar": "الفاتورة الإلكترونية",
-   "name_en": "Egypt e-invoicing",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيجاوب بمصادر حاليّة: الصيدلية في المنصورة ملزمة بالفاتورة الإلكترونية ولا الإيصال، وإيه الخطوات.",
-   "last_output": "One cleanup on the report I just sent: in section 1 I pasted a truncated URL by mistake (\"...alshfyd...\"). Ignore that fragment. The correct link for ETA's January 2025 statement that the e-invoice phases completed on 30 April 2023 is…",
-   "last_epoch": 1797174540,
-   "last_activity_epoch": 1797174542,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
@@ -64,20 +50,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797174769,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -120,6 +92,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797174769,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
@@ -302,6 +288,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01M9QZ3M18SZ07DS668T6NRZJ5",
+   "name_ar": "الفاتورة الإلكترونية",
+   "name_en": "Egypt e-invoicing",
+   "track": "pharmacy",
+   "state": "finished",
+   "working_on": "بيجاوب بمصادر حاليّة: الصيدلية في المنصورة ملزمة بالفاتورة الإلكترونية ولا الإيصال، وإيه الخطوات.",
+   "last_output": "One cleanup on the report I just sent: in section 1 I pasted a truncated URL by mistake (\"...alshfyd...\"). Ignore that fragment. The correct link for ETA's January 2025 statement that the e-invoice phases completed on 30 April 2023 is…",
+   "last_epoch": 1797174540,
+   "last_activity_epoch": 1797174542,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9QVFWVB92G25GPN32CMKZM2",
