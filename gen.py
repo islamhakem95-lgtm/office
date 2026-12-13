@@ -8,6 +8,8 @@ LOOKBACK_DAYS = 10
 CFG = {
  "Arak: WhatsApp inbox module": ("وارد واتساب أراك", "Arak WhatsApp inbox", "pharmacy",
    "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية."),
+ "Arak: adopt shortages design": ("تصميم نواقص أراك", "Arak shortages design", "pharmacy",
+   "بيحوّل تصميم النواقص الجديد لجوّه أراك نفسه، وبيبني الموديولات اللي تتدمج مع التطبيق."),
  "pharmacy delivery setup": ("توصيل الصيدلية", "Pharmacy delivery", "pharmacy",
    "بيجهّز خطة توصيل حقيقية للصيدلية: إزاي الطلب يوصل، المناطق والسعر، مين يوصّل، وسجل للطلبات."),
  "Google verification outcome watch": ("توثيق فرع جوجل", "Google verification", "pharmacy",
