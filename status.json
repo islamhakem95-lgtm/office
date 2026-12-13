@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-13T15:49:04+02:00",
- "generated_at_epoch": 1797169744,
+ "generated_at": "2026-12-13T16:05:12+02:00",
+ "generated_at_epoch": 1797170712,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 16,
-  "finished": 4
+  "working": 3,
+  "waiting": 17,
+  "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M9QVFWVB92G25GPN32CMKZM2",
+   "name_ar": "Arak: adopt shortages design",
+   "name_en": "Arak: adopt shortages design",
+   "track": "general",
+   "state": "working",
+   "working_on": "مفيش وصف مسجّل للمهمة دي.",
+   "last_output": "Blocked on one thing: the module files are not in my workspace. /downloads/arak-whatsapp/ and the zip live in the other agent's filesystem; nothing crosses between agents except an attachment. I checked my /downloads: no arak-whatsapp folder, no zip. So e === Sunday, December 13, 2026, 3:41:30 PM…",
+   "last_epoch": 1797170698,
+   "last_activity_epoch": 1797170703,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -16,53 +30,25 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "التاب شغّال، والـ Worker منشور. الحالة بالتفصيل: 1. الـ Worker و D1 منشورين فعلاً (dashboard route، من غير أي توكن جديد): - D1: arak-inbox · id ac92e38a-e373-4add-ad28-33f348e61523. الـ schema اشتغل 21/21 statement، والجداول كلها موجودة: contacts, conversations, messages, labels, notes,…",
-   "last_epoch": 1797169570,
-   "last_activity_epoch": 1797169577,
+   "last_output": "تاب واتساب بقى على الحية: build 344، deployment 347. مفيش أي تعديل ديزاين على أراك، ومفيش لمس للنواقص. اللي اتعمل في الجولة دي: - Apps Script: اتضافت mintInboxToken_ بنفس صيغة الموديول (v1 + HMAC-SHA256 على السر)، ومعاها راوتين: inboxtoken (بيرجع توكن للمستخدم المسجّل بس — من غير uid/tk بيرد…",
+   "last_epoch": 1797170698,
+   "last_activity_epoch": 1797170703,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
   },
   {
-   "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
-   "name_ar": "وارد واتساب أراك",
-   "name_en": "Arak WhatsApp inbox",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية.",
-   "last_output": "خلص الموديول بالكامل: الـ Worker + الاختبار + شاشة الـ Inbox + التمبلتات + التوزيع على الموظفين + شاشة إعدادات الردود الجاهزة. الملفات في /downloads/arak-whatsapp/ والزِيب مرفق. / Module complete: worker + proof + inbox UI + templates + per-staff assignment + saved-reply settings screen. ١. الـ…",
-   "last_epoch": 1797169242,
-   "last_activity_epoch": 1797169245,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797169171,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
-   "last_epoch": 1797147541,
-   "last_activity_epoch": 1797169272,
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "09:35 sweep. Applications: 0. Withdrawn: 0 of 102. Messages: 0 of 15. The LinkedIn tests came first, as you set out. Messaging is still a blank page and the withdraw control still does nothing - People stayed at 102. Then the job search, and today the market is genuinely empty at his level. What I…",
+   "last_epoch": 1797148555,
+   "last_activity_epoch": 1797170660,
    "wakes": 1,
-   "subscriptions": 1,
+   "subscriptions": 0,
    "todo_count": 3
   },
   {
@@ -106,6 +92,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797169171,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
@@ -178,17 +178,17 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "09:35 sweep. Applications: 0. Withdrawn: 0 of 102. Messages: 0 of 15. The LinkedIn tests came first, as you set out. Messaging is still a blank page and the withdraw control still does nothing - People stayed at 102. Then the job search, and today the market is genuinely empty at his level. What I…",
-   "last_epoch": 1797148555,
-   "last_activity_epoch": 1797148557,
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
+   "last_epoch": 1797147541,
+   "last_activity_epoch": 1797169272,
    "wakes": 1,
-   "subscriptions": 0,
+   "subscriptions": 1,
    "todo_count": 3
   },
   {
@@ -288,6 +288,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
+   "name_ar": "وارد واتساب أراك",
+   "name_en": "Arak WhatsApp inbox",
+   "track": "pharmacy",
+   "state": "finished",
+   "working_on": "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية.",
+   "last_output": "خلص الموديول بالكامل: الـ Worker + الاختبار + شاشة الـ Inbox + التمبلتات + التوزيع على الموظفين + شاشة إعدادات الردود الجاهزة. الملفات في /downloads/arak-whatsapp/ والزِيب مرفق. / Module complete: worker + proof + inbox UI + templates + per-staff assignment + saved-reply settings screen. ١. الـ…",
+   "last_epoch": 1797169242,
+   "last_activity_epoch": 1797169245,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9PZ2495QA7N1QBSHBJJH483",
