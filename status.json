@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T19:53:55+02:00",
- "generated_at_epoch": 1797184435,
+ "generated_at": "2026-12-13T20:09:04+02:00",
+ "generated_at_epoch": 1797185344,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 0,
+  "waiting": 19,
   "finished": 7
  },
  "agents": [
@@ -14,7 +14,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass, 19:33 to 19:39. Five school CVs, rows 1785 to 1789, no boards, no bounces. - Row 1785, Australian School of Abu Dhabi. Mr Waleed Bamirny, Principal, at his own published address w.bamirny@australianschool.ae. This is the first one this week where the principal's own mailbox is printed on…",
    "last_epoch": 1797183601,
@@ -22,34 +22,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797183942,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "Checked both at 09:11 today, official pages only. Hungarian side: not open, no published date. https://stipendiumhungaricum.hu/ still reads \"Application for the 2027/28 academic year will open soon\", and https://stipendiumhungaricum.hu/apply/ still shows the 2026/27 timeline (submission 15 January…",
-   "last_epoch": 1796973062,
-   "last_activity_epoch": 1797183530,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -120,6 +92,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797183942,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
@@ -232,6 +218,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "Checked both at 09:11 today, official pages only. Hungarian side: not open, no published date. https://stipendiumhungaricum.hu/ still reads \"Application for the 2027/28 academic year will open soon\", and https://stipendiumhungaricum.hu/apply/ still shows the 2026/27 timeline (submission 15 January…",
+   "last_epoch": 1796973062,
+   "last_activity_epoch": 1797183530,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
