@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T15:45:22+02:00",
- "generated_at_epoch": 1797169522,
+ "generated_at": "2026-12-13T15:49:04+02:00",
+ "generated_at_epoch": 1797169744,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Blocked on one thing: the module files are not in my workspace. /downloads/arak-whatsapp/ and the zip live in the other agent's filesystem; nothing crosses between agents except an attachment. I checked my /downloads: no arak-whatsapp folder, no zip. So either that agent sends me the files with…",
-   "last_epoch": 1797169298,
-   "last_activity_epoch": 1797169517,
+   "last_output": "التاب شغّال، والـ Worker منشور. الحالة بالتفصيل: 1. الـ Worker و D1 منشورين فعلاً (dashboard route، من غير أي توكن جديد): - D1: arak-inbox · id ac92e38a-e373-4add-ad28-33f348e61523. الـ schema اشتغل 21/21 statement، والجداول كلها موجودة: contacts, conversations, messages, labels, notes,…",
+   "last_epoch": 1797169570,
+   "last_activity_epoch": 1797169577,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
