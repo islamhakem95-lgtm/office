@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T21:55:03+02:00",
- "generated_at_epoch": 1797191703,
+ "generated_at": "2026-12-13T22:10:19+02:00",
+ "generated_at_epoch": 1797192619,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Evening publish check, 13 Dec: both cards are live and single. No shares went out - two reasons below. The guard read 4 posts dated today on the page, which is its MULTIPLE verdict. I looked at all four before reporting: - 12:30pm card (شفايفك بتتشقق في الشتا) -…",
-   "last_epoch": 1797191221,
-   "last_activity_epoch": 1797191694,
+   "last_output": "Shares done as the page. No checkpoint, no captcha, no restriction notice at any point. Stories: both cards went to the page's story, each confirmed by the \"Shared to your story\" confirmation on screen. - card 1, 12:30pm: https://www.facebook.com/100078021998153/posts/1210957998181589/ - card 2,…",
+   "last_epoch": 1797192379,
+   "last_activity_epoch": 1797192380,
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
@@ -30,39 +30,11 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Messages: 15 of 15 sent. Withdrawn: 0, and 100 still pending. The messaging surface came back this afternoon, so I sent all fifteen in his voice, exactly as written, no attachments, no salary, no scheduling. Who got one, in order: UAE - Fayrouz Abed (Homes 4 Life), Nagham Amer (senior TA, UAE…",
-   "last_epoch": 1797170849,
-   "last_activity_epoch": 1797191694,
+   "last_output": "21:35 sweep. Applications today: 1. Messages: the 15 from this afternoon stand. Withdrawn: 0, 100 still pending. The one application: AMIDEAST, Customer Service Supervisor, Cairo, through Naukrigulf Easy Apply at 21:54, confirmation \"Your application has been successfully sent\". It is an exact…",
+   "last_epoch": 1797191759,
+   "last_activity_epoch": 1797191760,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797191313,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
-   "last_epoch": 1797147541,
-   "last_activity_epoch": 1797190917,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 3
   },
   {
@@ -136,6 +108,20 @@
    "todo_count": 6
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797191313,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
    "name_ar": "برنامج الماجستير",
    "name_en": "Study program",
@@ -176,6 +162,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
+   "last_epoch": 1797147541,
+   "last_activity_epoch": 1797190917,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
   },
   {
    "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
