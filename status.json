@@ -1,27 +1,41 @@
 {
- "generated_at": "2026-12-13T19:08:34+02:00",
- "generated_at_epoch": 1797181714,
+ "generated_at": "2026-12-13T19:23:40+02:00",
+ "generated_at_epoch": 1797182620,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
   {
-   "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
-   "name_ar": "توثيق فرع جوجل",
-   "name_en": "Google verification",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيراقب توثيق الفرع الجديد على جوجل كل ١٢ ساعة، ومش بيبلّغ غير لو اتأكد أو اترفض.",
-   "last_output": null,
-   "last_epoch": null,
-   "last_activity_epoch": 1797180901,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "1:20 PM check: quiet, nothing to answer. No unread Messenger conversations, no new comments today (the newest unanswered-looking item in the comments inbox is still Saturday's, and it is already answered). Notifications are likes on the delivery and winter posts plus one tag of the Page in a…",
+   "last_epoch": 1797161102,
+   "last_activity_epoch": 1797182584,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797182104,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -92,34 +106,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "1:20 PM check: quiet, nothing to answer. No unread Messenger conversations, no new comments today (the newest unanswered-looking item in the comments inbox is still Saturday's, and it is already answered). Notifications are likes on the delivery and winter posts plus one tag of the Page in a…",
-   "last_epoch": 1797161102,
-   "last_activity_epoch": 1797178962,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797180245,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
@@ -244,6 +230,20 @@
    "last_epoch": 1796973062,
    "last_activity_epoch": 1797161865,
    "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
+   "name_ar": "توثيق فرع جوجل",
+   "name_en": "Google verification",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيراقب توثيق الفرع الجديد على جوجل كل ١٢ ساعة، ومش بيبلّغ غير لو اتأكد أو اترفض.",
+   "last_output": null,
+   "last_epoch": null,
+   "last_activity_epoch": 1797180901,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 1
   },
