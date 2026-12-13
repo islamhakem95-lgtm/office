@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T22:10:19+02:00",
- "generated_at_epoch": 1797192619,
+ "generated_at": "2026-12-13T22:25:42+02:00",
+ "generated_at_epoch": 1797193542,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -24,11 +24,25 @@
    "todo_count": 4
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
+   "last_epoch": 1797187258,
+   "last_activity_epoch": 1797193369,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "21:35 sweep. Applications today: 1. Messages: the 15 from this afternoon stand. Withdrawn: 0, 100 still pending. The one application: AMIDEAST, Customer Service Supervisor, Cairo, through Naukrigulf Easy Apply at 21:54, confirmation \"Your application has been successfully sent\". It is an exact…",
    "last_epoch": 1797191759,
@@ -50,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
-   "last_epoch": 1797187258,
-   "last_activity_epoch": 1797189749,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
