@@ -1,27 +1,69 @@
 {
- "generated_at": "2026-12-13T21:39:55+02:00",
- "generated_at_epoch": 1797190795,
+ "generated_at": "2026-12-13T21:55:03+02:00",
+ "generated_at_epoch": 1797191703,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
-   "last_epoch": 1797187258,
-   "last_activity_epoch": 1797189749,
-   "wakes": 2,
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "Evening publish check, 13 Dec: both cards are live and single. No shares went out - two reasons below. The guard read 4 posts dated today on the page, which is its MULTIPLE verdict. I looked at all four before reporting: - 12:30pm card (شفايفك بتتشقق في الشتا) -…",
+   "last_epoch": 1797191221,
+   "last_activity_epoch": 1797191694,
+   "wakes": 8,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Messages: 15 of 15 sent. Withdrawn: 0, and 100 still pending. The messaging surface came back this afternoon, so I sent all fifteen in his voice, exactly as written, no attachments, no salary, no scheduling. Who got one, in order: UAE - Fayrouz Abed (Homes 4 Life), Nagham Amer (senior TA, UAE…",
+   "last_epoch": 1797170849,
+   "last_activity_epoch": 1797191694,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797191313,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
+   "last_epoch": 1797147541,
+   "last_activity_epoch": 1797190917,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -36,6 +78,20 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
+   "last_epoch": 1797187258,
+   "last_activity_epoch": 1797189749,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -80,34 +136,6 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Messages: 15 of 15 sent. Withdrawn: 0, and 100 still pending. The messaging surface came back this afternoon, so I sent all fifteen in his voice, exactly as written, no attachments, no salary, no scheduling. Who got one, in order: UAE - Fayrouz Abed (Homes 4 Life), Nagham Amer (senior TA, UAE…",
-   "last_epoch": 1797170849,
-   "last_activity_epoch": 1797170851,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797189461,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
    "name_ar": "برنامج الماجستير",
    "name_en": "Study program",
@@ -118,20 +146,6 @@
    "last_epoch": 1797159167,
    "last_activity_epoch": 1797159180,
    "wakes": 5,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Sunday register check (expiry/refill): the register is still empty. Tab \"السجل\" holds only the example row (first cell مثال), no real entries, so there is nothing expired, nothing expiring, no refills due and no data-quality lines to report. Nothing to act on.",
-   "last_epoch": 1797154498,
-   "last_activity_epoch": 1797154500,
-   "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
   },
@@ -162,20 +176,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
-   "last_epoch": 1797147541,
-   "last_activity_epoch": 1797180096,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 3
   },
   {
    "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
