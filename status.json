@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T01:43:50+02:00",
- "generated_at_epoch": 1797205430,
+ "generated_at": "2026-12-14T01:58:59+02:00",
+ "generated_at_epoch": 1797206339,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 0,
+  "waiting": 19,
   "finished": 7
  },
  "agents": [
@@ -14,7 +14,7 @@
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": "Takedown done and the schedule is pulled. No checkpoint anywhere. WHAT CAME DOWN (expiry card, post 1212377528039636) 1. Story: deleted from the page's story. Proof: the page's story entry lost its \"1 new\" badge and the story still standing is the 12:30 card. 2. Page post: deleted. Proof: opening…",
    "last_epoch": 1797204950,
