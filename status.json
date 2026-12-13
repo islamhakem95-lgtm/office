@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T17:52:50+02:00",
- "generated_at_epoch": 1797177170,
+ "generated_at": "2026-12-13T18:08:03+02:00",
+ "generated_at_epoch": 1797178083,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,46 +10,32 @@
  },
  "agents": [
   {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass, 18:02 to 18:06. No boards touched. Four school CVs went to named principals, rows 1781 to 1784, and none bounced. - Row 1781, MIS Qatar, Doha. Dr. Tammie Jo Smith, Head of School, tammie.smith@misqatar.com, from the school's leadership page. - Row 1782, Innova International English…",
+   "last_epoch": 1797178033,
+   "last_activity_epoch": 1797178035,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الزر اتصلّح وطلع لايف. - التغيير: شلت كلاس primary من زرار «ملصق سعر» وحطيت كلاس خاص lbpink بخلفية بمبي #b3125f بـ !important — عشان قاعدة .btn.primary في طبقة التصميم كانت بتتغلّب على الستايل الداخلي. - تحقق على المراية (نفس البناء): الـ computed style بقى rgb(179, 18, 95) وbackground-image =…",
-   "last_epoch": 1797176798,
-   "last_activity_epoch": 1797176800,
+   "last_output": "اللي فاضل في أراك، بالترتيب اللي هبنيه بيه، وكل واحد جنبه اللي محتاجه منه: 1. بند 20 — تنبيه «الصنف ده بيخلص كل كام يوم» (بيحسب متوسط الدورة من تواريخ الصرف وينبه قبلها بـ3 أيام). المسودة جاهزة عندي — محتاج منك: ولا حاجة. 2. بند 25 — نسخة احتياطية أسبوعية أوتوماتيك + استرجاع مُجرَّب. محتاج منك:…",
+   "last_epoch": 1797177952,
+   "last_activity_epoch": 1797177956,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797176836,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Done, and it is live for the next pass. Boards are out. I rewrote the push pass itself, so this is not a note to myself: the standing instruction now says no Naukrigulf, Bayt, GulfTalent, Wuzzuf or LinkedIn Easy Apply at all, and sends the whole pass to school speculative CVs to a named head of PE…",
-   "last_epoch": 1797173070,
-   "last_activity_epoch": 1797173071,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -92,6 +78,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797176836,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
