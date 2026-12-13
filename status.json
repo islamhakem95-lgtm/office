@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T13:39:12+02:00",
- "generated_at_epoch": 1797161952,
+ "generated_at": "2026-12-13T15:45:22+02:00",
+ "generated_at_epoch": 1797169522,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,46 +10,32 @@
  },
  "agents": [
   {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "Blocked on one thing: the module files are not in my workspace. /downloads/arak-whatsapp/ and the zip live in the other agent's filesystem; nothing crosses between agents except an attachment. I checked my /downloads: no arak-whatsapp folder, no zip. So either that agent sends me the files with…",
+   "last_epoch": 1797169298,
+   "last_activity_epoch": 1797169517,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
    "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
    "name_ar": "وارد واتساب أراك",
    "name_en": "Arak WhatsApp inbox",
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية.",
-   "last_output": "تقدم أول: الـ Worker والاختبار خلصوا. / Progress 1: worker + proof done. اللي اتعمل واتأكد منه (مش كلام): / Built and proven - Worker كامل: GET /webhook بيرد على تحقق ميتا، POST /webhook بيستقبل ويخزن (رسالة، عميل، محادثة، نافذة 24 ساعة، ستاتوس، رسايل الواتساب بيزنس من الموبايل، الميديا). / Full…",
-   "last_epoch": 1797169085,
-   "last_activity_epoch": 1797169173,
+   "last_output": "خلص الموديول بالكامل: الـ Worker + الاختبار + شاشة الـ Inbox + التمبلتات + التوزيع على الموظفين + شاشة إعدادات الردود الجاهزة. الملفات في /downloads/arak-whatsapp/ والزِيب مرفق. / Module complete: worker + proof + inbox UI + templates + per-staff assignment + saved-reply settings screen. ١. الـ…",
+   "last_epoch": 1797169242,
+   "last_activity_epoch": 1797169245,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "13 Dec 15:00 pass: 8 Naukrigulf submissions at rows 1762-1769, column S written, all UAE. 1762 Rita Soft Drinks (Canned Soft Drinks Factory Dubai Branch), Branch Accountant, Dubai 1763 Global Catering Services, Payroll Executive, Abu Dhabi 1764 Career Planet Management Services, Accountant, Dubai…",
-   "last_epoch": 1797168227,
-   "last_activity_epoch": 1797168229,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "1:20 PM check: quiet, nothing to answer. No unread Messenger conversations, no new comments today (the newest unanswered-looking item in the comments inbox is still Saturday's, and it is already answered). Notifications are likes on the delivery and winter posts plus one tag of the Page in a…",
-   "last_epoch": 1797161102,
-   "last_activity_epoch": 1797168165,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -66,6 +52,34 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
+   "last_epoch": 1797147541,
+   "last_activity_epoch": 1797169272,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "13 Dec 15:00 pass: 8 Naukrigulf submissions at rows 1762-1769, column S written, all UAE. 1762 Rita Soft Drinks (Canned Soft Drinks Factory Dubai Branch), Branch Accountant, Dubai 1763 Global Catering Services, Payroll Executive, Abu Dhabi 1764 Career Planet Management Services, Accountant, Dubai…",
+   "last_epoch": 1797168227,
+   "last_activity_epoch": 1797168229,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
@@ -80,18 +94,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
    "track": "pharmacy",
    "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Live build 343 (deployment 346). Of 15-29, only #26 «تغييرات اليوم» is shipped, and it is what 343 contains; 15-25 and 27-29 are not started. I am on #28 (one-tap Excel export for every report), then #22, #18, #19. Tawreed cart work stays parked on the delete path.",
-   "last_epoch": 1797161113,
-   "last_activity_epoch": 1797161115,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "1:20 PM check: quiet, nothing to answer. No unread Messenger conversations, no new comments today (the newest unanswered-looking item in the comments inbox is still Saturday's, and it is already answered). Notifications are likes on the delivery and winter posts plus one tag of the Page in a…",
+   "last_epoch": 1797161102,
+   "last_activity_epoch": 1797168165,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 6
+   "todo_count": 2
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
@@ -175,20 +189,6 @@
    "last_activity_epoch": 1797148557,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
-   "last_epoch": 1797147541,
-   "last_activity_epoch": 1797158433,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 3
   },
   {
