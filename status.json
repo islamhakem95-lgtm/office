@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-14T22:05:11+02:00",
- "generated_at_epoch": 1797278711,
+ "generated_at": "2026-12-14T22:20:28+02:00",
+ "generated_at_epoch": 1797279628,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "14 Dec evening check: both cards live, one each, no duplicates. 17 group shares sent as the page. No checkpoint. Posts: - 12:30 dry-hands card https://www.facebook.com/100078021998153/posts/1213100341300688/ - 6:30pm antibiotic card https://www.facebook.com/100078021998153/posts/1213431871267535/…",
+   "last_epoch": 1797279377,
+   "last_activity_epoch": 1797279382,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
@@ -22,34 +36,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
-   "last_epoch": 1797267178,
-   "last_activity_epoch": 1797278336,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "١) المسكن على معدة فاضية أول سطر: «مسكن وجع الراس اللي بتاخده على معدة فاضية ممكن يعمل أكتر من اللي بيعمله الوجع نفسه.» ٢) قبل ما تقيس الضغط أول سطر: «رقم الضغط اللي بيطلع غلط غالبًا سببه إنك قست وانت لسه طالع السلم أو شارب قهوة.» ٣) الكحة: امتى تروح للدكتور أول سطر: «الكحة العادية بتمشي لوحدها، بس…",
-   "last_epoch": 1797228688,
-   "last_activity_epoch": 1797278598,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -106,6 +92,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
+   "last_epoch": 1797267178,
+   "last_activity_epoch": 1797278336,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
