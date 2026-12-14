@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T14:55:32+02:00",
- "generated_at_epoch": 1797252932,
+ "generated_at": "2026-12-14T15:10:45+02:00",
+ "generated_at_epoch": 1797253845,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
   "working": 2,
-  "waiting": 18,
-  "finished": 6
+  "waiting": 17,
+  "finished": 7
  },
  "agents": [
   {
@@ -24,29 +24,15 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
-   "name_ar": "وارد واتساب أراك",
-   "name_en": "Arak WhatsApp inbox",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية.",
-   "last_output": "تحت نص جاهز تبعتهوله زي ما هو. مفيش أي حاجة اتعملت في حساباته، ومفيش أي خطوة على ميتا من غير موافقته. / Below is a ready-to-send text. Nothing was done on his accounts. --- ١. خطوات الربط بالترتيب — انت اللي بتعملها 1. واتساب بيزنس على موبايلك: اتأكد إن الإصدار 2.24.17 أو أحدث (Settings → About)،…",
-   "last_epoch": 1797251912,
-   "last_activity_epoch": 1797251914,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass, 13:39. Four more Oman schools, rows 1908 to 1911, no bounces. Oman is now twenty of the 22-school network. - Row 1908, Indian School Khasab, principal@indianschoolkhasab.com. - Row 1909, Indian School Rustaq, isrustaq@gmail.com. - Row 1910, Indian School Saham, to Mrs Suchithra by name,…",
    "last_epoch": 1797248466,
-   "last_activity_epoch": 1797248468,
+   "last_activity_epoch": 1797253838,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -288,6 +274,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
+   "name_ar": "وارد واتساب أراك",
+   "name_en": "Arak WhatsApp inbox",
+   "track": "pharmacy",
+   "state": "finished",
+   "working_on": "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية.",
+   "last_output": "تحت نص جاهز تبعتهوله زي ما هو. مفيش أي حاجة اتعملت في حساباته، ومفيش أي خطوة على ميتا من غير موافقته. / Below is a ready-to-send text. Nothing was done on his accounts. --- ١. خطوات الربط بالترتيب — انت اللي بتعملها 1. واتساب بيزنس على موبايلك: اتأكد إن الإصدار 2.24.17 أو أحدث (Settings → About)،…",
+   "last_epoch": 1797251912,
+   "last_activity_epoch": 1797251914,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9QZ3M18SZ07DS668T6NRZJ5",
