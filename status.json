@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-14T19:14:39+02:00",
- "generated_at_epoch": 1797268479,
+ "generated_at": "2026-12-14T19:32:54+02:00",
+ "generated_at_epoch": 1797269574,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 18,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Sent, exactly those words, nothing added: «أهلاً بيك. ابعتلي صورة العلاج أو اسمه وأنا أقولك متوفر ولا لأ وسعره.» It shows in the thread as sent by the Page (Sent by Eslam Abd El-Hakim, the admin attribution Facebook uses for page messages). No medical wording, no price, no address. Now waiting on…",
+   "last_epoch": 1797269311,
+   "last_activity_epoch": 1797269313,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
    "last_epoch": 1797267541,
@@ -22,20 +36,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
-   "name_ar": "توثيق فرع جوجل",
-   "name_en": "Google verification",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيراقب توثيق الفرع الجديد على جوجل كل ١٢ ساعة، ومش بيبلّغ غير لو اتأكد أو اترفض.",
-   "last_output": null,
-   "last_epoch": null,
-   "last_activity_epoch": 1797267670,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -78,20 +78,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 6:30 PM card is out and shared: \"ينفع آخد مضاد حيوي من غير روشتة؟ لأ...\" (an awareness card from the approved set, no advice to anyone individually). Page story plus the same 17 groups as the other cards, as the Page, no added caption, no warnings. Inbox and comments stayed quiet all…",
-   "last_epoch": 1797266574,
-   "last_activity_epoch": 1797266576,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -244,6 +230,20 @@
    "last_epoch": 1796973062,
    "last_activity_epoch": 1797248439,
    "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
+   "name_ar": "توثيق فرع جوجل",
+   "name_en": "Google verification",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيراقب توثيق الفرع الجديد على جوجل كل ١٢ ساعة، ومش بيبلّغ غير لو اتأكد أو اترفض.",
+   "last_output": null,
+   "last_epoch": null,
+   "last_activity_epoch": 1797267670,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 1
   },
