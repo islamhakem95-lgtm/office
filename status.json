@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T22:36:21+02:00",
- "generated_at_epoch": 1797280581,
+ "generated_at": "2026-12-14T22:51:30+02:00",
+ "generated_at_epoch": 1797281490,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 18,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "سامح الشبح answered. At 10:15 PM he sent a photo and then two lines: «سيداميكس» and «العلاج المستحيل». The photo is a blister strip of Chymex 50000 (chymotrypsin) tablets, dark picture but the name and the 50000 are readable. There is a second blister behind it that is not readable. I have not…",
-   "last_epoch": 1797279842,
-   "last_activity_epoch": 1797279844,
+   "last_output": "اتفضل، صورتين من محادثة سامح الشبح، نزّلتهم من المحادثة كملفات: 1) sameh-photo2.jpg - علبة/شريط أقراص مكتوب عليه Chymex 250 mg، ده اللي بعته الساعة 10:15. 2) sameh-photo.jpg - ورقة مكتوب عليها بخط اليد «(سيداميكس)»، وده اللي بعته الساعة 10:17 ومعاه كلمة «العلاج المستحيل». مبعتش للعميل أي رد عن…",
+   "last_epoch": 1797280837,
+   "last_activity_epoch": 1797280840,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
@@ -28,7 +28,7 @@
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": "14 Dec evening check: both cards live, one each, no duplicates. 17 group shares sent as the page. No checkpoint. Posts: - 12:30 dry-hands card https://www.facebook.com/100078021998153/posts/1213100341300688/ - 6:30pm antibiotic card https://www.facebook.com/100078021998153/posts/1213431871267535/…",
    "last_epoch": 1797279377,
@@ -36,20 +36,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
-   "last_epoch": 1797267541,
-   "last_activity_epoch": 1797279672,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -92,6 +78,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
+   "last_epoch": 1797267541,
+   "last_activity_epoch": 1797279672,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
