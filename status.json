@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T20:04:14+02:00",
- "generated_at_epoch": 1797271454,
+ "generated_at": "2026-12-14T20:19:42+02:00",
+ "generated_at_epoch": 1797272382,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -28,11 +28,11 @@
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "Row 760 is marked. Status is now Rejected and the notes read: \"Rejected 14 Dec 2026. Rejection email id 1a2759f65360db4b (IHG Careers, Application for the position of Telephone Operator- Semiramis Intercontinental). Plain rejection, no reason given, invites other applications.\" Verified by reading…",
    "last_epoch": 1797269779,
-   "last_activity_epoch": 1797269781,
+   "last_activity_epoch": 1797272359,
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
