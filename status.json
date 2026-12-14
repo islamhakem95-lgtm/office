@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-14T09:49:36+02:00",
- "generated_at_epoch": 1797234576,
+ "generated_at": "2026-12-14T10:04:44+02:00",
+ "generated_at_epoch": 1797235484,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "Build 370 live, Deployment Version 375 (9:55 AM). Mirror carries the same build, SW cache arak-pwa-v20. It has both things: the spacing pass and the screenshot read for «المتوقع». The screenshot read, tested end to end: 1. Next to «المتوقع» there is a small camera button, and under the row a line…",
+   "last_epoch": 1797235035,
+   "last_activity_epoch": 1797235037,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for the page, last 24 hours. Quiet on the customer side: no new Messenger messages and no new comments since Saturday's (already answered). Every recent thread has the Page's reply as its last message. The three old untouched threads (يارب رضاك والجنه, Samah Rada, Salma Elkholy) got…",
+   "last_epoch": 1797234859,
+   "last_activity_epoch": 1797234861,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
@@ -24,11 +52,25 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "21:35 sweep. Applications today: 1. Messages: the 15 from this afternoon stand. Withdrawn: 0, 100 still pending. The one application: AMIDEAST, Customer Service Supervisor, Cairo, through Naukrigulf Easy Apply at 21:54, confirmation \"Your application has been successfully sent\". It is an exact…",
+   "last_epoch": 1797191759,
+   "last_activity_epoch": 1797235468,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Understood and applied. From now the only licence sentence is the plain fact: \"I do not yet hold a Kuwaiti teaching licence\" (or the country in question). The promise to complete whatever licensing the school requires is gone, so nothing in a letter can be read as him taking on licence costs. The…",
    "last_epoch": 1797233932,
@@ -42,7 +84,7 @@
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "One school said no, and there is a wording issue in the letters going out from the parallel schools track. Indian School Sohar (Oman) declined. The principal, Sanchita Verma, replied \"Regret\" at 11:27 GST to the PET application sent to her this morning. Logged at row 1866 (#1326) as closed: he does…",
    "last_epoch": 1797233913,
@@ -64,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "جرد الخزنة بعد التنضيف. مش منشور — مستني كلمتك. الصورتين على نفس الأرقام (المتوقع 1400، المحسوب 1392، عجز 8): 071612 في الثيم الغامق، 071621 في الفاتح. اللي اتغيّر: 1. الزراير بقت حجم عادي مش بعرض الصفحة: سجّل الجرد 104px، طباعة 78px، تصفير 77px، كلهم 32px ارتفاع وفي صف واحد محاذي لتحت الملخص. 2.…",
-   "last_epoch": 1797232586,
-   "last_activity_epoch": 1797232603,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -106,34 +134,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "21:35 sweep. Applications today: 1. Messages: the 15 from this afternoon stand. Withdrawn: 0, 100 still pending. The one application: AMIDEAST, Customer Service Supervisor, Cairo, through Naukrigulf Easy Apply at 21:54, confirmation \"Your application has been successfully sent\". It is an exact…",
-   "last_epoch": 1797191759,
-   "last_activity_epoch": 1797191760,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
-   "last_epoch": 1797187258,
-   "last_activity_epoch": 1797232935,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
