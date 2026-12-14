@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-14T17:12:30+02:00",
- "generated_at_epoch": 1797261150,
+ "generated_at": "2026-12-14T17:31:03+02:00",
+ "generated_at_epoch": 1797262263,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 19,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
+   "last_epoch": 1797252767,
+   "last_activity_epoch": 1797261605,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
+   "last_epoch": 1797244835,
+   "last_activity_epoch": 1797261776,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -63,34 +91,6 @@
    "last_activity_epoch": 1797255040,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
-   "last_epoch": 1797252767,
-   "last_activity_epoch": 1797259746,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
-   "last_epoch": 1797244835,
-   "last_activity_epoch": 1797258145,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
