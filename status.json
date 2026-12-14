@@ -1,20 +1,62 @@
 {
- "generated_at": "2026-12-14T21:46:20+02:00",
- "generated_at_epoch": 1797277580,
+ "generated_at": "2026-12-14T22:05:11+02:00",
+ "generated_at_epoch": 1797278711,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "تقرير 14 ديسمبر 22:05 (شوط الـ21:35) تقديمين جداد على نوكري جلف، والاتنين متأكدين من الموقع (\"Already Applied\"): 1. Operations Supervisor (Babysitting/Nanny Services) — Happy Helpers، دبي، منشورة 8 ديسمبر.…",
+   "last_epoch": 1797278583,
+   "last_activity_epoch": 1797278598,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
+   "last_epoch": 1797267178,
+   "last_activity_epoch": 1797278336,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "١) المسكن على معدة فاضية أول سطر: «مسكن وجع الراس اللي بتاخده على معدة فاضية ممكن يعمل أكتر من اللي بيعمله الوجع نفسه.» ٢) قبل ما تقيس الضغط أول سطر: «رقم الضغط اللي بيطلع غلط غالبًا سببه إنك قست وانت لسه طالع السلم أو شارب قهوة.» ٣) الكحة: امتى تروح للدكتور أول سطر: «الكحة العادية بتمشي لوحدها، بس…",
+   "last_epoch": 1797228688,
+   "last_activity_epoch": 1797278598,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass 21:25. Five applications, tracker rows 1968-1972, all Bahrain, all sent from the Indian Embassy Bahrain school list (eoibahrain.gov.in/indian-schools.php), which publishes each school's address and principal's name. No bounces on any of them, checked twice. 1968 The Asian School, Bahrain:…",
    "last_epoch": 1797276423,
@@ -22,20 +64,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Sent, exactly those words, nothing added: «أهلاً بيك. ابعتلي صورة العلاج أو اسمه وأنا أقولك متوفر ولا لأ وسعره.» It shows in the thread as sent by the Page (Sent by Eslam Abd El-Hakim, the admin attribution Facebook uses for page messages). No medical wording, no price, no address. Now waiting on…",
-   "last_epoch": 1797269311,
-   "last_activity_epoch": 1797277048,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -52,6 +80,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Sent, exactly those words, nothing added: «أهلاً بيك. ابعتلي صورة العلاج أو اسمه وأنا أقولك متوفر ولا لأ وسعره.» It shows in the thread as sent by the Page (Sent by Eslam Abd El-Hakim, the admin attribution Facebook uses for page messages). No medical wording, no price, no address. Now waiting on…",
+   "last_epoch": 1797269311,
+   "last_activity_epoch": 1797277048,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
@@ -64,20 +106,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
-   "last_epoch": 1797267178,
-   "last_activity_epoch": 1797267180,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -108,20 +136,6 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "تقرير 14 ديسمبر 16:00 (شوط الـ15:35) تقديم جديد اتبعت: Customer Service Manager – Freight & Logistics، Whizz HR (دبي، on-site)، منشورة من ساعة. https://www.linkedin.com/jobs/view/4501962681/ تأكيد الموقع: \"Application submitted – now\". السيرة cv_c. الأسئلة: الراتب الحالي — الخانة أرقام بس فكتبت…",
-   "last_epoch": 1797256801,
-   "last_activity_epoch": 1797256803,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -148,20 +162,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "١) المسكن على معدة فاضية أول سطر: «مسكن وجع الراس اللي بتاخده على معدة فاضية ممكن يعمل أكتر من اللي بيعمله الوجع نفسه.» ٢) قبل ما تقيس الضغط أول سطر: «رقم الضغط اللي بيطلع غلط غالبًا سببه إنك قست وانت لسه طالع السلم أو شارب قهوة.» ٣) الكحة: امتى تروح للدكتور أول سطر: «الكحة العادية بتمشي لوحدها، بس…",
-   "last_epoch": 1797228688,
-   "last_activity_epoch": 1797228690,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
