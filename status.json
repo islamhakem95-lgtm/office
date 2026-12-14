@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T07:48:20+02:00",
- "generated_at_epoch": 1797227300,
+ "generated_at": "2026-12-14T08:03:31+02:00",
+ "generated_at_epoch": 1797228211,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 0,
+  "waiting": 19,
   "finished": 7
  },
  "agents": [
@@ -14,7 +14,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass, 07:37. Nine more Kuwaiti school letters, rows 1847 to 1855, no bounces. All named principals, all addresses from the Indian Embassy Kuwait list. - Row 1847, Al Amal Indian School, Mr. Arul Dharmaraj Thomas. - Row 1848, Carmel School, Sister Christy Maria. - Row 1849, New Indian School,…",
    "last_epoch": 1797226733,
@@ -22,20 +22,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "Checked both at 09:11 today, official pages only. Hungarian side: not open, no published date. https://stipendiumhungaricum.hu/ still reads \"Application for the 2027/28 academic year will open soon\", and https://stipendiumhungaricum.hu/apply/ still shows the 2026/27 timeline (submission 15 January…",
-   "last_epoch": 1796973062,
-   "last_activity_epoch": 1797226788,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -232,6 +218,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "Checked both at 09:11 today, official pages only. Hungarian side: not open, no published date. https://stipendiumhungaricum.hu/ still reads \"Application for the 2027/28 academic year will open soon\", and https://stipendiumhungaricum.hu/apply/ still shows the 2026/27 timeline (submission 15 January…",
+   "last_epoch": 1796973062,
+   "last_activity_epoch": 1797226788,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
