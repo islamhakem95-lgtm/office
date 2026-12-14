@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T20:19:42+02:00",
- "generated_at_epoch": 1797272382,
+ "generated_at": "2026-12-14T20:35:05+02:00",
+ "generated_at_epoch": 1797273305,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,29 +10,15 @@
  },
  "agents": [
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Scheduled for tomorrow 09:00 Cairo: requests to Hridhya and Anusha, then the direct email to hridhya.subash@ihsdubai.org, kept clear of tonight's ihs.hr@ email. Tracker rows will go in with each one.",
-   "last_epoch": 1797271259,
-   "last_activity_epoch": 1797271266,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
    "state": "working",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Row 760 is marked. Status is now Rejected and the notes read: \"Rejected 14 Dec 2026. Rejection email id 1a2759f65360db4b (IHG Careers, Application for the position of Telephone Operator- Semiramis Intercontinental). Plain rejection, no reason given, invites other applications.\" Verified by reading…",
-   "last_epoch": 1797269779,
-   "last_activity_epoch": 1797272359,
+   "last_output": "Locked in and live in the standing notes for every pass from now on: current salary 30,000 EGP, forced numeric 2,086 SAR / 2,006 QAR / 2,045 AED, free text \"غير محدد\", expected Egypt 35,000 EGP, Gulf expected unchanged (KSA 15,000 SAR, UAE 12,000 AED, Qatar 11,000 QAR, Oman/Bahrain/Kuwait…",
+   "last_epoch": 1797273074,
+   "last_activity_epoch": 1797273076,
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
@@ -42,14 +28,28 @@
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
    "track": "pharmacy",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "Sent, exactly those words, nothing added: «أهلاً بيك. ابعتلي صورة العلاج أو اسمه وأنا أقولك متوفر ولا لأ وسعره.» It shows in the thread as sent by the Page (Sent by Eslam Abd El-Hakim, the admin attribution Facebook uses for page messages). No medical wording, no price, no address. Now waiting on…",
    "last_epoch": 1797269311,
-   "last_activity_epoch": 1797269313,
+   "last_activity_epoch": 1797272581,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Scheduled for tomorrow 09:00 Cairo: requests to Hridhya and Anusha, then the direct email to hridhya.subash@ihsdubai.org, kept clear of tonight's ihs.hr@ email. Tracker rows will go in with each one.",
+   "last_epoch": 1797271259,
+   "last_activity_epoch": 1797271266,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
