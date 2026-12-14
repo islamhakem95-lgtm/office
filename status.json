@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-14T23:21:47+02:00",
- "generated_at_epoch": 1797283307,
+ "generated_at": "2026-12-14T23:36:58+02:00",
+ "generated_at_epoch": 1797284218,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 19,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الدفعة الأولى خلصت. الملف: https://files.instinct.com/j1pvxmsjeqfk-365 (خاص، يفتح بحسابه). 1. اللي في الملف: 365 صنف ناقصهم سعر بيع أو مخزن (مش 267+262، فيه 164 ناقصهم الاتنين). كل صف فيه: الاسم الحالي، الفرع، المصدر اللي لقيت فيه الاسم، وسعر الشراء أو المورد لو موجودين، وخانة سعر البيع فاضية لو مش…",
+   "last_epoch": 1797284008,
+   "last_activity_epoch": 1797284210,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "اتبعت لسامح الشبح بالحرف، من صفحة الصيدلية، من غير أي إضافة: «أهلاً بيك. الصنف ده مش متوفر عندنا دلوقتي، بس بنحاول نجيبهولك، وأول ما يبقى متوفر هنكلمك على طول.» ظهر في المحادثة الساعة 11:22 مساءً باسم الصفحة. مفيش أي كلام تاني مني ولا سعر ولا عنوان. لو رد تاني هبلغك بكل حاجة يقولها. باقي الصندوق…",
+   "last_epoch": 1797283359,
+   "last_activity_epoch": 1797283361,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -22,20 +50,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتفضل، صورتين من محادثة سامح الشبح، نزّلتهم من المحادثة كملفات: 1) sameh-photo2.jpg - علبة/شريط أقراص مكتوب عليه Chymex 250 mg، ده اللي بعته الساعة 10:15. 2) sameh-photo.jpg - ورقة مكتوب عليها بخط اليد «(سيداميكس)»، وده اللي بعته الساعة 10:17 ومعاه كلمة «العلاج المستحيل». مبعتش للعميل أي رد عن…",
-   "last_epoch": 1797280837,
-   "last_activity_epoch": 1797280840,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -120,20 +134,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الأربعة اتنفذوا في بناء واحد: build 375 / Deployment Version 380. الميرور 375 وكاش الـSW v25. الصورتين على نفس المقاس 390×844 وبنفس البيانات الوهمية (14 صنف): - الأولى: قبل (build 374). التاني: بعد (build 375). اللي اتغير: 1) كثافة الموبايل - قبل: 3 أصناف ظاهرة. بعد: 7 أصناف. - الهيدر 297px ←…",
-   "last_epoch": 1797258249,
-   "last_activity_epoch": 1797258260,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
