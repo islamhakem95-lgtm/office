@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T12:21:36+02:00",
- "generated_at_epoch": 1797243696,
+ "generated_at": "2026-12-14T12:36:47+02:00",
+ "generated_at_epoch": 1797244607,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -24,11 +24,25 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for the page, last 24 hours. Quiet on the customer side: no new Messenger messages and no new comments since Saturday's (already answered). Every recent thread has the Page's reply as its last message. The three old untouched threads (يارب رضاك والجنه, Samah Rada, Salma Elkholy) got…",
+   "last_epoch": 1797234859,
+   "last_activity_epoch": 1797244572,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass, 12:08. Five more Oman schools, rows 1893 to 1897, no bounces. The unlock was a CBSE schools database that lists each Omani school with its email, so I could go past the ones whose own websites I could find. - Row 1893, Indian School Jalan Bani Bu Ali. - Row 1894, Indian School Sur. - Row…",
    "last_epoch": 1797243052,
@@ -106,20 +120,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for the page, last 24 hours. Quiet on the customer side: no new Messenger messages and no new comments since Saturday's (already answered). Every recent thread has the Page's reply as its last message. The three old untouched threads (يارب رضاك والجنه, Samah Rada, Salma Elkholy) got…",
-   "last_epoch": 1797234859,
-   "last_activity_epoch": 1797240144,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
