@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-14T06:47:45+02:00",
- "generated_at_epoch": 1797223665,
+ "generated_at": "2026-12-14T07:03:08+02:00",
+ "generated_at_epoch": 1797224588,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
+  "working": 3,
   "waiting": 17,
-  "finished": 7
+  "finished": 6
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M9SE1HSPYH8FT68CQT59ZV74",
+   "name_ar": "خطة التوصيل نسخة ٢",
+   "name_en": "Delivery plan v2",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797223161,
-   "wakes": 4,
+   "working_on": "بيعيد كتابة خطة توصيل الصيدلية بصفحة واحدة بالمصري: الطلب، المناطق والرسم، مين يوصّل.",
+   "last_output": "الخطة جاهزة، صفحة واحدة بالمصري، مرفقة PDF. مفيش حاجة اتنشرت، ولا رسالة اتبعتت، ولا بروفايل اتغير. الملخص: التوصيل يبدأ من الفرع الجديد (جنب الجمعية الشرعية) بموظف عنده موتوسيكل، بياخد رسم الرحلة زي ما هو: ١٠ جنيه لحد ٢ كم، ١٥ لحد ٤-٥ كم، ٢٠ لحد ٧-٨ كم، ومجاني فوق ٣٠٠ جنيه. خدمة توصيل بالأجرة تبقى…",
+   "last_epoch": 1797223800,
+   "last_activity_epoch": 1797223801,
+   "wakes": 0,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 1
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -36,6 +36,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
+   "name_ar": "توثيق فرع جوجل",
+   "name_en": "Google verification",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيراقب توثيق الفرع الجديد على جوجل كل ١٢ ساعة، ومش بيبلّغ غير لو اتأكد أو اترفض.",
+   "last_output": null,
+   "last_epoch": null,
+   "last_activity_epoch": 1797224119,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -136,6 +150,20 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797223161,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
    "name_ar": "برنامج الماجستير",
    "name_en": "Study program",
@@ -234,20 +262,6 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
-   "name_ar": "توثيق فرع جوجل",
-   "name_en": "Google verification",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيراقب توثيق الفرع الجديد على جوجل كل ١٢ ساعة، ومش بيبلّغ غير لو اتأكد أو اترفض.",
-   "last_output": null,
-   "last_epoch": null,
-   "last_activity_epoch": 1797180901,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
    "id": "agent-01M88WBKSC6Y7MHZBV3T8444PF",
    "name_ar": "التنسيق بين الإنستنكتس",
    "name_en": "Instinct-to-Instinct",
@@ -316,20 +330,6 @@
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M9PZ2495QA7N1QBSHBJJH483",
-   "name_ar": "توصيل الصيدلية",
-   "name_en": "Pharmacy delivery",
-   "track": "pharmacy",
-   "state": "finished",
-   "working_on": "بيجهّز خطة توصيل حقيقية للصيدلية: إزاي الطلب يوصل، المناطق والسعر، مين يوصّل، وسجل للطلبات.",
-   "last_output": "٣٦ — بوست يوم القياس اتنشر على الصفحة وهو لايف دلوقتي. اللينك: https://www.facebook.com/100078021998153/posts/1212028464741209 - الصورة: card «يوم القياس» (نفس التصميم اللي وافق عليه)، 1080×1350. - الكابشن زي ما هو: «يوم القياس عندنا ثابت: كل يوم حد من 10 الصبح لـ 2 الضهر. قياس ضغط الدم مجانًا،…",
-   "last_epoch": 1797155887,
-   "last_activity_epoch": 1797155891,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
