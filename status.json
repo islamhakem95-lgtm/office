@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-14T19:32:54+02:00",
- "generated_at_epoch": 1797269574,
+ "generated_at": "2026-12-14T19:48:27+02:00",
+ "generated_at_epoch": 1797270507,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 4,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass 19:41. 1 application, 2 exclusion rows, 1 blocked form. Sent (row 1950, no bounce): The Emirates National School (TENS), Sharjah - they advertise a Physical Education post on their own careers page asking for exactly B.P.Ed and three years, and their page publishes info@tens.ae.…",
+   "last_epoch": 1797270355,
+   "last_activity_epoch": 1797270498,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Row 760 is marked. Status is now Rejected and the notes read: \"Rejected 14 Dec 2026. Rejection email id 1a2759f65360db4b (IHG Careers, Application for the position of Telephone Operator- Semiramis Intercontinental). Plain rejection, no reason given, invites other applications.\" Verified by reading…",
+   "last_epoch": 1797269779,
+   "last_activity_epoch": 1797269781,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -28,11 +56,11 @@
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
    "last_epoch": 1797267541,
-   "last_activity_epoch": 1797267544,
+   "last_activity_epoch": 1797269577,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
@@ -50,20 +78,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Already the rule I work to: rows 1931-1933 (Mahd Al Uloom Jeddah, Alfazal Makkah, Middle East Al Khaj) are Not submitted with \"Address not found\" and the reason, and I sent nothing to any alternative address on those domains. A published address that bounces closes that school for the pass; the…",
-   "last_epoch": 1797267171,
-   "last_activity_epoch": 1797267173,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -106,20 +120,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "14 Dec 15:00 pass done. 7 confirmed submissions, 2 skipped, rows 1916-1924, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 20:00 Cairo. Submitted (site-confirmed): - 1916 Jilphar Home - HR Admin Pro Officer - Dubai, UAE - 1917 FLM Auto Spare Parts LLC - Admin…",
-   "last_epoch": 1797255037,
-   "last_activity_epoch": 1797255040,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
