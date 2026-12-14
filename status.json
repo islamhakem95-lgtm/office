@@ -1,27 +1,55 @@
 {
- "generated_at": "2026-12-15T01:07:49+02:00",
- "generated_at_epoch": 1797289669,
+ "generated_at": "2026-12-15T01:23:05+02:00",
+ "generated_at_epoch": 1797290585,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 3,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
   {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "المرحلة (2) خلصت. build 381 · Version 386. 1. زر جديد في شاشة التقسيم: «🧮 أفضل توزيع». بيحسب أرخص إجمالي بشرط إن كل مخزن يستخدم يوصل للحد الأدنى بتاعه، ويعرض التوزيع الأول قبل أي تنفيذ. 2. الشاشة بتقول: كام صنف على كام مخزن، الإجمالي، وكام أوفر من التقسيم الحالي. وتحت كل مخزن: عدد الأصناف، إجماليه،…",
+   "last_epoch": 1797290496,
+   "last_activity_epoch": 1797290575,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
-   "last_epoch": 1797267178,
-   "last_activity_epoch": 1797289154,
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Sent. Email id 1a276d7e143d92a2, into the same thread with Rahash, subject kept as their Re: line, to info@rahash.sa. Verified on read-back: it sits as the third message in thread 1a26e19a7d9f8116 and the CV is attached, the same CV D - Collections and AR he sent on 13 Dec, 50KB. What it says, in…",
+   "last_epoch": 1797290194,
+   "last_activity_epoch": 1797290195,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 3
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
+   "last_epoch": 1797286985,
+   "last_activity_epoch": 1797290534,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -36,34 +64,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
-   "last_epoch": 1797286985,
-   "last_activity_epoch": 1797286987,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "اتشال. build 379 · Version 384. 1. «المخزن الافتراضي» مبقاش موجود في شاشة الإعدادات — الحقل نفسه اتشال، والسطر اللي كان بيحفظه اتشال. 2. /exec و web.app الاتنين على 379، وSW cache بقى v29. البوابة عدّت (95 سكريبت)، ومفيش أي أثر لـ sWh في النسختين المنشورتين. 3. باقي إعدادات الشاشة زي ما هي: اسم…",
-   "last_epoch": 1797285188,
-   "last_activity_epoch": 1797285189,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -94,20 +94,6 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Locked in and live in the standing notes for every pass from now on: current salary 30,000 EGP, forced numeric 2,086 SAR / 2,006 QAR / 2,045 AED, free text \"غير محدد\", expected Egypt 35,000 EGP, Gulf expected unchanged (KSA 15,000 SAR, UAE 12,000 AED, Qatar 11,000 QAR, Oman/Bahrain/Kuwait…",
-   "last_epoch": 1797273074,
-   "last_activity_epoch": 1797273076,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
@@ -120,6 +106,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
+   "last_epoch": 1797267178,
+   "last_activity_epoch": 1797289154,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
