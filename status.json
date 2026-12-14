@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-14T11:36:03+02:00",
- "generated_at_epoch": 1797240963,
+ "generated_at": "2026-12-14T11:51:17+02:00",
+ "generated_at_epoch": 1797241877,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 18,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Taaleem profile checked, since the seven applications all draw their CV from it rather than from an upload field. Good news first: the profile's Original CV Attachment is attachment id 1102677763, the same one on file before, so the applications carried the known PE CV and not something stale. All…",
+   "last_epoch": 1797241412,
+   "last_activity_epoch": 1797241870,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "رجعت للتراكر وتراكات الوكيل التاني — التصحيح مختلف عن اللي ظنناه: هو اشتغل على config-h، نفس الكونفيج اللي أنا عليه. يعني المشكلة مش الكونفيج. الفرق في نوع الوظيفة: هو قدّم على وظائف صفحتها فيها زرار \"Easy Apply\" فعلاً (ملاحظته: \"Easy Apply, no questions - the click submitted directly\")، وأنا الستة…",
    "last_epoch": 1797240319,
@@ -28,27 +42,13 @@
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "14 Dec 11:00 pass: 7 Naukrigulf submissions at rows 1885-1891, plus one skipped row 1892. Column S written for all eight. Under the cap this time. 1885 Confidential, Recruitment / HR Payroll Officer, Doha 1886 GS Consultants, Finance Executive, Muscat 1887 Majan Facilities Management, Trainee…",
    "last_epoch": 1797240300,
    "last_activity_epoch": 1797240302,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for the page, last 24 hours. Quiet on the customer side: no new Messenger messages and no new comments since Saturday's (already answered). Every recent thread has the Page's reply as its last message. The three old untouched threads (يارب رضاك والجنه, Samah Rada, Salma Elkholy) got…",
-   "last_epoch": 1797234859,
-   "last_activity_epoch": 1797240144,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -94,20 +94,6 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Seven real PE applications submitted this morning through the Taaleem careers portal, which I got signed into again after it had been returning the logged-out shell. Each one showed \"Your application has been submitted successfully to this job posting\" and then a Withdraw Application link. Tracker…",
-   "last_epoch": 1797236758,
-   "last_activity_epoch": 1797239468,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -120,6 +106,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for the page, last 24 hours. Quiet on the customer side: no new Messenger messages and no new comments since Saturday's (already answered). Every recent thread has the Page's reply as its last message. The three old untouched threads (يارب رضاك والجنه, Samah Rada, Salma Elkholy) got…",
+   "last_epoch": 1797234859,
+   "last_activity_epoch": 1797240144,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
