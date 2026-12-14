@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T23:52:04+02:00",
- "generated_at_epoch": 1797285124,
+ "generated_at": "2026-12-15T00:07:14+02:00",
+ "generated_at_epoch": 1797286034,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -16,12 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "المسارين القديمين اتصلحوا، ولقيت مسار تالت كمان. 1. build 378 · Version 383. /exec و web.app الاتنين على 378، وSW cache بقى v28. البوابة عدّت (95 سكريبت). 2. اللي اتغيّر: ٣ مواضع بقت تحط المخزن فاضي بدل الافتراضي — تطبيق القالب، والاستيراد/الواردات بالجملة، و«إضافة صنف (ذكاء)» (اللي بيضيف من نص أو…",
-   "last_epoch": 1797284945,
-   "last_activity_epoch": 1797285113,
+   "last_output": "اتشال. build 379 · Version 384. 1. «المخزن الافتراضي» مبقاش موجود في شاشة الإعدادات — الحقل نفسه اتشال، والسطر اللي كان بيحفظه اتشال. 2. /exec و web.app الاتنين على 379، وSW cache بقى v29. البوابة عدّت (95 سكريبت)، ومفيش أي أثر لـ sWh في النسختين المنشورتين. 3. باقي إعدادات الشاشة زي ما هي: اسم…",
+   "last_epoch": 1797285188,
+   "last_activity_epoch": 1797285189,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
+   "last_epoch": 1797267541,
+   "last_activity_epoch": 1797285152,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -92,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
-   "last_epoch": 1797267541,
-   "last_activity_epoch": 1797279672,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
