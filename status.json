@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T12:36:47+02:00",
- "generated_at_epoch": 1797244607,
+ "generated_at": "2026-12-14T12:51:54+02:00",
+ "generated_at_epoch": 1797245514,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Taaleem now matches your wording; the other three already did; Aldar cannot be done the same way, and here is why. Taaleem: the Fawry entry now reads Digital Finance Field Team Leader, Fawry MSME Finance, November 2020 to August 2023. Saved and showing on the profile. Bayt, Naukrigulf and LinkedIn:…",
-   "last_epoch": 1797243549,
-   "last_activity_epoch": 1797243556,
+   "last_output": "Three more applications went out, all to live PE posts found on EduAtlas that were not in the tracker. Tracker rows 1898-1903. 1. Learning Oasis International National School, Riyadh - PE Teacher (IB PYP/MYP school). Emailed contact@loins.edu.sa at 12:43 EET with the PE CV, Gmail id…",
+   "last_epoch": 1797245220,
+   "last_activity_epoch": 1797245228,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
@@ -30,12 +30,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for the page, last 24 hours. Quiet on the customer side: no new Messenger messages and no new comments since Saturday's (already answered). Every recent thread has the Page's reply as its last message. The three old untouched threads (يارب رضاك والجنه, Samah Rada, Salma Elkholy) got…",
-   "last_epoch": 1797234859,
-   "last_activity_epoch": 1797244572,
+   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
+   "last_epoch": 1797244835,
+   "last_activity_epoch": 1797244837,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Understood on the addresses: published on the school's own site, or named in a reply from them, or I do not send. Every school address I have used came from one of those two places, never from a pattern; the guessed ones in the bounces are the other streams', not mine. For the 10:00 summary:…",
+   "last_epoch": 1797234304,
+   "last_activity_epoch": 1797245076,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -119,20 +133,6 @@
    "last_activity_epoch": 1797236160,
    "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Understood on the addresses: published on the school's own site, or named in a reply from them, or I do not send. Every school address I have used came from one of those two places, never from a pattern; the guessed ones in the bounces are the other streams', not mine. For the 10:00 summary:…",
-   "last_epoch": 1797234304,
-   "last_activity_epoch": 1797234306,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 3
   },
   {
