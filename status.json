@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T22:51:30+02:00",
- "generated_at_epoch": 1797281490,
+ "generated_at": "2026-12-14T23:06:39+02:00",
+ "generated_at_epoch": 1797282399,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,11 +10,25 @@
  },
  "agents": [
   {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "One correction to my last report, about row 1980. Indian School Al Maabela had already been contacted today. Row 1874 shows the school's admin address bounced and the letter was resent to admissions@indianschoolmaabela.com, which delivered. So my letter tonight to isamprincipal@gmail.com is a…",
+   "last_epoch": 1797281903,
+   "last_activity_epoch": 1797281905,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "اتفضل، صورتين من محادثة سامح الشبح، نزّلتهم من المحادثة كملفات: 1) sameh-photo2.jpg - علبة/شريط أقراص مكتوب عليه Chymex 250 mg، ده اللي بعته الساعة 10:15. 2) sameh-photo.jpg - ورقة مكتوب عليها بخط اليد «(سيداميكس)»، وده اللي بعته الساعة 10:17 ومعاه كلمة «العلاج المستحيل». مبعتش للعميل أي رد عن…",
    "last_epoch": 1797280837,
@@ -50,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass 21:25. Five applications, tracker rows 1968-1972, all Bahrain, all sent from the Indian Embassy Bahrain school list (eoibahrain.gov.in/indian-schools.php), which publishes each school's address and principal's name. No bounces on any of them, checked twice. 1968 The Asian School, Bahrain:…",
-   "last_epoch": 1797276423,
-   "last_activity_epoch": 1797276424,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
