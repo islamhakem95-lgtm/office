@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T16:26:36+02:00",
- "generated_at_epoch": 1797258396,
+ "generated_at": "2026-12-14T16:42:11+02:00",
+ "generated_at_epoch": 1797259331,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -24,16 +24,16 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
-   "last_epoch": 1797252767,
-   "last_activity_epoch": 1797257926,
-   "wakes": 2,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass, 15:09. Only two letters were possible in the UAE, and one of them died, so this pass is thin for a real reason worth telling you. - Row 1914, Amity Private School Sharjah, principal@amitysharjah.ae. Sent, no bounce. - Row 1915, Amled School Dubai. The address in the CBSE database is…",
+   "last_epoch": 1797253979,
+   "last_activity_epoch": 1797259325,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -80,16 +80,16 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass, 15:09. Only two letters were possible in the UAE, and one of them died, so this pass is thin for a real reason worth telling you. - Row 1914, Amity Private School Sharjah, principal@amitysharjah.ae. Sent, no bounce. - Row 1915, Amled School Dubai. The address in the CBSE database is…",
-   "last_epoch": 1797253979,
-   "last_activity_epoch": 1797253981,
-   "wakes": 7,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
+   "last_epoch": 1797252767,
+   "last_activity_epoch": 1797257926,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
   },
