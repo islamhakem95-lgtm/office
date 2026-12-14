@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T16:11:26+02:00",
- "generated_at_epoch": 1797257486,
+ "generated_at": "2026-12-14T16:26:36+02:00",
+ "generated_at_epoch": 1797258396,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
   "working": 3,
-  "waiting": 17,
-  "finished": 6
+  "waiting": 16,
+  "finished": 7
  },
  "agents": [
   {
@@ -16,19 +16,47 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "جزء «الأساس» — الخطوة الأولى خلصت. مفيش أي تغيير على الشاشة ومفيش نشر جديد: التطبيق لسه build 372 / Version 377 زي ما هو. اللي اتعمل (كله في مجلد /downloads/arak-rules): 1) سجل الحقول — FIELD-REGISTRY.md + registry.json - جدول بكل مفتاح في بيانات البرنامج (26 مفتاح): مين بيبعته، حقل الـpatch اللي…",
-   "last_epoch": 1797257292,
-   "last_activity_epoch": 1797257469,
+   "last_output": "الأربعة اتنفذوا في بناء واحد: build 375 / Deployment Version 380. الميرور 375 وكاش الـSW v25. الصورتين على نفس المقاس 390×844 وبنفس البيانات الوهمية (14 صنف): - الأولى: قبل (build 374). التاني: بعد (build 375). اللي اتغير: 1) كثافة الموبايل - قبل: 3 أصناف ظاهرة. بعد: 7 أصناف. - الهيدر 297px ←…",
+   "last_epoch": 1797258249,
+   "last_activity_epoch": 1797258260,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
+   "last_epoch": 1797252767,
+   "last_activity_epoch": 1797257926,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
+   "last_epoch": 1797244835,
+   "last_activity_epoch": 1797258145,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "تقرير 14 ديسمبر 16:00 (شوط الـ15:35) تقديم جديد اتبعت: Customer Service Manager – Freight & Logistics، Whizz HR (دبي، on-site)، منشورة من ساعة. https://www.linkedin.com/jobs/view/4501962681/ تأكيد الموقع: \"Application submitted – now\". السيرة cv_c. الأسئلة: الراتب الحالي — الخانة أرقام بس فكتبت…",
    "last_epoch": 1797256801,
@@ -36,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M9TDC5M7DBF3F0T9JFBHSVFF",
-   "name_ar": "تحليل منافسي برامج الصيدلية",
-   "name_en": "Pharmacy software rivals",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيحلّل برامج الصيدلية المنافسة (زي السهل) ويطلع اللي أراك ناقصه.",
-   "last_output": "التحليل والخطة اتبعتوا في رسالتين ورا بعض: \"الجزء الأول: التحليل التنافسي\" و\"الجزء الثاني: الخطة\". النص جاهز للعرض زي ما هو، وملمستش أي برنامج ولا عدلت حاجة في أراك. أهم 3 نتائج: 1. المنافس الحقيقي مش الأنظمة العالمية، هو \"دواي\" المصري: 5,000 ج/سنة أو 500 ج/شهر للفرع، شغال أوفلاين على ويندوز…",
-   "last_epoch": 1797256642,
-   "last_activity_epoch": 1797256643,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -78,34 +92,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
-   "last_epoch": 1797252767,
-   "last_activity_epoch": 1797256065,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
-   "last_epoch": 1797244835,
-   "last_activity_epoch": 1797254549,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
@@ -288,6 +274,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01M9TDC5M7DBF3F0T9JFBHSVFF",
+   "name_ar": "تحليل منافسي برامج الصيدلية",
+   "name_en": "Pharmacy software rivals",
+   "track": "pharmacy",
+   "state": "finished",
+   "working_on": "بيحلّل برامج الصيدلية المنافسة (زي السهل) ويطلع اللي أراك ناقصه.",
+   "last_output": "التحليل والخطة اتبعتوا في رسالتين ورا بعض: \"الجزء الأول: التحليل التنافسي\" و\"الجزء الثاني: الخطة\". النص جاهز للعرض زي ما هو، وملمستش أي برنامج ولا عدلت حاجة في أراك. أهم 3 نتائج: 1. المنافس الحقيقي مش الأنظمة العالمية، هو \"دواي\" المصري: 5,000 ج/سنة أو 500 ج/شهر للفرع، شغال أوفلاين على ويندوز…",
+   "last_epoch": 1797256642,
+   "last_activity_epoch": 1797256643,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
