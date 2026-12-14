@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T23:06:39+02:00",
- "generated_at_epoch": 1797282399,
+ "generated_at": "2026-12-14T23:21:47+02:00",
+ "generated_at_epoch": 1797283307,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 0,
+  "waiting": 19,
   "finished": 6
  },
  "agents": [
@@ -14,7 +14,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "One correction to my last report, about row 1980. Indian School Al Maabela had already been contacted today. Row 1874 shows the school's admin address bounced and the letter was resent to admissions@indianschoolmaabela.com, which delivered. So my letter tonight to isamprincipal@gmail.com is a…",
    "last_epoch": 1797281903,
