@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-14T13:24:29+02:00",
- "generated_at_epoch": 1797247469,
+ "generated_at": "2026-12-14T13:39:38+02:00",
+ "generated_at_epoch": 1797248378,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Checked row 759 and it is already recorded correctly. Column I carries the rejection itself: email 1a27455c3ff5b5b7 from IHG Talent Acquisition, 14 Dec, \"we have decided not to move forward with your application at this time\", no reason given. I appended the closing verdict to column N so it reads…",
+   "last_epoch": 1797248197,
+   "last_activity_epoch": 1797248201,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Rejection marked, no alert to him. IHG (InterContinental Hotels Group), Guest Experience Agent - Crowne Plaza West Cairo - Arkan, applied 9 Dec through the IHG careers portal. Email 1a27455c3ff5b5b7 from an Oracle workflow address for IHG Talent Acquisition, today: not moving forward, and they…",
+   "last_epoch": 1797248144,
+   "last_activity_epoch": 1797248147,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -16,26 +44,12 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One more application, and this one went through the Tes/Schrole route that I had been treating as blocked. Dar Al Marefa Private School, Dubai (Al Khawaneej) - PYP Physical Education Teacher, starting 19 August 2027, apply by 30 January. Their advert went up this week and it was not in the tracker…",
-   "last_epoch": 1797247127,
-   "last_activity_epoch": 1797247465,
+   "last_output": "تمام، مفيش تقديم تاني اتبعت لـJumeirah College — بس طلب Head of PE اللي اتقدّم 13 ديسمبر.",
+   "last_epoch": 1797247544,
+   "last_activity_epoch": 1797247545,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الستة أفكار جاهزة كمعاينات بصرية على شاشة «جرد الخزنة» الحقيقية (build 371) ببيانات وهمية، من غير أي نشر على التطبيق. صورة لكل فكرة بالترتيب: 1. قفل الجرد بعد الحفظ — cloud-browser-20261214-111315.png زرار «قفل الجرد» في نفس سطر زراير الحفظ. بعد الضغط: علامة «مقفول» + «فتح بكلمة»، والخانات بتبهت…",
-   "last_epoch": 1797246950,
-   "last_activity_epoch": 1797246953,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -52,18 +66,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
    "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass, 12:08. Five more Oman schools, rows 1893 to 1897, no bounces. The unlock was a CBSE schools database that lists each Omani school with its email, so I could go past the ones whose own websites I could find. - Row 1893, Indian School Jalan Bani Bu Ali. - Row 1894, Indian School Sur. - Row…",
-   "last_epoch": 1797243052,
-   "last_activity_epoch": 1797243054,
-   "wakes": 7,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الستة أفكار جاهزة كمعاينات بصرية على شاشة «جرد الخزنة» الحقيقية (build 371) ببيانات وهمية، من غير أي نشر على التطبيق. صورة لكل فكرة بالترتيب: 1. قفل الجرد بعد الحفظ — cloud-browser-20261214-111315.png زرار «قفل الجرد» في نفس سطر زراير الحفظ. بعد الضغط: علامة «مقفول» + «فتح بكلمة»، والخانات بتبهت…",
+   "last_epoch": 1797246950,
+   "last_activity_epoch": 1797246953,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -78,20 +92,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "14 Dec 11:00 pass: 7 Naukrigulf submissions at rows 1885-1891, plus one skipped row 1892. Column S written for all eight. Under the cap this time. 1885 Confidential, Recruitment / HR Payroll Officer, Doha 1886 GS Consultants, Finance Executive, Muscat 1887 Majan Facilities Management, Trainee…",
-   "last_epoch": 1797240300,
-   "last_activity_epoch": 1797240302,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
