@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T15:56:30+02:00",
- "generated_at_epoch": 1797256590,
+ "generated_at": "2026-12-14T16:11:26+02:00",
+ "generated_at_epoch": 1797257486,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "لسه مفيش كود اتنفذ. التنبيه وزرار «تحويل لطلب» جاهزين يبقوا أول بناء، بس انت قلت له «هبعتلك الوثيقة والخطة قبل أي كود»، فسبتهم مستنيين إشارتك: قول «ابدأ بالاتنين» وأعملهم build 372 على طول، أو نستنى موافقته على القواعد ويدخلوا أول جزء. تحت نص الوثيقة والخطة جاهز للعرض عليه. ──────────── قواعد أراك…",
-   "last_epoch": 1797256481,
-   "last_activity_epoch": 1797256577,
+   "last_output": "جزء «الأساس» — الخطوة الأولى خلصت. مفيش أي تغيير على الشاشة ومفيش نشر جديد: التطبيق لسه build 372 / Version 377 زي ما هو. اللي اتعمل (كله في مجلد /downloads/arak-rules): 1) سجل الحقول — FIELD-REGISTRY.md + registry.json - جدول بكل مفتاح في بيانات البرنامج (26 مفتاح): مين بيبعته، حقل الـpatch اللي…",
+   "last_epoch": 1797257292,
+   "last_activity_epoch": 1797257469,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
-   "last_epoch": 1797252767,
-   "last_activity_epoch": 1797256065,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -44,25 +30,11 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "رجعت للتراكر وتراكات الوكيل التاني — التصحيح مختلف عن اللي ظنناه: هو اشتغل على config-h، نفس الكونفيج اللي أنا عليه. يعني المشكلة مش الكونفيج. الفرق في نوع الوظيفة: هو قدّم على وظائف صفحتها فيها زرار \"Easy Apply\" فعلاً (ملاحظته: \"Easy Apply, no questions - the click submitted directly\")، وأنا الستة…",
-   "last_epoch": 1797240319,
-   "last_activity_epoch": 1797256579,
+   "last_output": "تقرير 14 ديسمبر 16:00 (شوط الـ15:35) تقديم جديد اتبعت: Customer Service Manager – Freight & Logistics، Whizz HR (دبي، on-site)، منشورة من ساعة. https://www.linkedin.com/jobs/view/4501962681/ تأكيد الموقع: \"Application submitted – now\". السيرة cv_c. الأسئلة: الراتب الحالي — الخانة أرقام بس فكتبت…",
+   "last_epoch": 1797256801,
+   "last_activity_epoch": 1797256803,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Understood on the addresses: published on the school's own site, or named in a reply from them, or I do not send. Every school address I have used came from one of those two places, never from a pattern; the guessed ones in the bounces are the other streams', not mine. For the 10:00 summary:…",
-   "last_epoch": 1797234304,
-   "last_activity_epoch": 1797255892,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 3
   },
   {
@@ -72,9 +44,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيحلّل برامج الصيدلية المنافسة (زي السهل) ويطلع اللي أراك ناقصه.",
-   "last_output": null,
-   "last_epoch": null,
-   "last_activity_epoch": 1797256568,
+   "last_output": "التحليل والخطة اتبعتوا في رسالتين ورا بعض: \"الجزء الأول: التحليل التنافسي\" و\"الجزء الثاني: الخطة\". النص جاهز للعرض زي ما هو، وملمستش أي برنامج ولا عدلت حاجة في أراك. أهم 3 نتائج: 1. المنافس الحقيقي مش الأنظمة العالمية، هو \"دواي\" المصري: 5,000 ج/سنة أو 500 ج/شهر للفرع، شغال أوفلاين على ويندوز…",
+   "last_epoch": 1797256642,
+   "last_activity_epoch": 1797256643,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
@@ -104,6 +76,20 @@
    "last_epoch": 1797253979,
    "last_activity_epoch": 1797253981,
    "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
+   "last_epoch": 1797252767,
+   "last_activity_epoch": 1797256065,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -147,6 +133,20 @@
    "last_activity_epoch": 1797236160,
    "wakes": 3,
    "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Understood on the addresses: published on the school's own site, or named in a reply from them, or I do not send. Every school address I have used came from one of those two places, never from a pattern; the guessed ones in the bounces are the other streams', not mine. For the 10:00 summary:…",
+   "last_epoch": 1797234304,
+   "last_activity_epoch": 1797255892,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 3
   },
   {
