@@ -10,6 +10,8 @@ CFG = {
    "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية."),
  "Arak: adopt shortages design": ("تصميم نواقص أراك", "Arak shortages design", "pharmacy",
    "بيحوّل تصميم النواقص الجديد لجوّه أراك نفسه، وبيبني الموديولات اللي تتدمج مع التطبيق."),
+ "pharmacy delivery plan v2": ("خطة التوصيل نسخة ٢", "Delivery plan v2", "pharmacy",
+   "بيعيد كتابة خطة توصيل الصيدلية بصفحة واحدة بالمصري: الطلب، المناطق والرسم، مين يوصّل."),
  "Egypt e-invoicing for pharmacies": ("الفاتورة الإلكترونية", "Egypt e-invoicing", "pharmacy",
    "بيجاوب بمصادر حاليّة: الصيدلية في المنصورة ملزمة بالفاتورة الإلكترونية ولا الإيصال، وإيه الخطوات."),
  "pharmacy delivery setup": ("توصيل الصيدلية", "Pharmacy delivery", "pharmacy",
