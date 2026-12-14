@@ -1,56 +1,14 @@
 {
- "generated_at": "2026-12-14T07:03:08+02:00",
- "generated_at_epoch": 1797224588,
+ "generated_at": "2026-12-14T07:18:02+02:00",
+ "generated_at_epoch": 1797225482,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 17,
-  "finished": 6
+  "working": 0,
+  "waiting": 19,
+  "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M9SE1HSPYH8FT68CQT59ZV74",
-   "name_ar": "خطة التوصيل نسخة ٢",
-   "name_en": "Delivery plan v2",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيعيد كتابة خطة توصيل الصيدلية بصفحة واحدة بالمصري: الطلب، المناطق والرسم، مين يوصّل.",
-   "last_output": "الخطة جاهزة، صفحة واحدة بالمصري، مرفقة PDF. مفيش حاجة اتنشرت، ولا رسالة اتبعتت، ولا بروفايل اتغير. الملخص: التوصيل يبدأ من الفرع الجديد (جنب الجمعية الشرعية) بموظف عنده موتوسيكل، بياخد رسم الرحلة زي ما هو: ١٠ جنيه لحد ٢ كم، ١٥ لحد ٤-٥ كم، ٢٠ لحد ٧-٨ كم، ومجاني فوق ٣٠٠ جنيه. خدمة توصيل بالأجرة تبقى…",
-   "last_epoch": 1797223800,
-   "last_activity_epoch": 1797223801,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
-   "last_epoch": 1797147541,
-   "last_activity_epoch": 1797223402,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
-   "name_ar": "توثيق فرع جوجل",
-   "name_en": "Google verification",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيراقب توثيق الفرع الجديد على جوجل كل ١٢ ساعة، ومش بيبلّغ غير لو اتأكد أو اترفض.",
-   "last_output": null,
-   "last_epoch": null,
-   "last_activity_epoch": 1797224119,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -206,6 +164,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
+   "last_epoch": 1797147541,
+   "last_activity_epoch": 1797223402,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
+  },
+  {
    "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
    "name_ar": "فولبرايت وإنفينيتي",
    "name_en": "Fulbright & Infinite Sports",
@@ -262,6 +234,20 @@
    "todo_count": 1
   },
   {
+   "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
+   "name_ar": "توثيق فرع جوجل",
+   "name_en": "Google verification",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيراقب توثيق الفرع الجديد على جوجل كل ١٢ ساعة، ومش بيبلّغ غير لو اتأكد أو اترفض.",
+   "last_output": null,
+   "last_epoch": null,
+   "last_activity_epoch": 1797224119,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
    "id": "agent-01M88WBKSC6Y7MHZBV3T8444PF",
    "name_ar": "التنسيق بين الإنستنكتس",
    "name_en": "Instinct-to-Instinct",
@@ -288,6 +274,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01M9SE1HSPYH8FT68CQT59ZV74",
+   "name_ar": "خطة التوصيل نسخة ٢",
+   "name_en": "Delivery plan v2",
+   "track": "pharmacy",
+   "state": "finished",
+   "working_on": "بيعيد كتابة خطة توصيل الصيدلية بصفحة واحدة بالمصري: الطلب، المناطق والرسم، مين يوصّل.",
+   "last_output": "الخطة جاهزة، صفحة واحدة بالمصري، مرفقة PDF. مفيش حاجة اتنشرت، ولا رسالة اتبعتت، ولا بروفايل اتغير. الملخص: التوصيل يبدأ من الفرع الجديد (جنب الجمعية الشرعية) بموظف عنده موتوسيكل، بياخد رسم الرحلة زي ما هو: ١٠ جنيه لحد ٢ كم، ١٥ لحد ٤-٥ كم، ٢٠ لحد ٧-٨ كم، ومجاني فوق ٣٠٠ جنيه. خدمة توصيل بالأجرة تبقى…",
+   "last_epoch": 1797223800,
+   "last_activity_epoch": 1797223801,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
