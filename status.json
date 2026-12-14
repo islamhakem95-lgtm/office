@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T01:23:05+02:00",
- "generated_at_epoch": 1797290585,
+ "generated_at": "2026-12-15T01:38:08+02:00",
+ "generated_at_epoch": 1797291488,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "المرحلة (2) خلصت. build 381 · Version 386. 1. زر جديد في شاشة التقسيم: «🧮 أفضل توزيع». بيحسب أرخص إجمالي بشرط إن كل مخزن يستخدم يوصل للحد الأدنى بتاعه، ويعرض التوزيع الأول قبل أي تنفيذ. 2. الشاشة بتقول: كام صنف على كام مخزن، الإجمالي، وكام أوفر من التقسيم الحالي. وتحت كل مخزن: عدد الأصناف، إجماليه،…",
-   "last_epoch": 1797290496,
-   "last_activity_epoch": 1797290575,
+   "last_output": "المرحلة (3) خلصت. build 382 · Version 387. 1. في كل كارت مخزن في شاشة التقسيم زر «🛒 أضف أصناف المخزن ده للسلة». 2. الضغطة الأولى بتقرأ السلة بس (مفيش كتابة) وتقول: كام صنف هيتضاف، وكام صنف موجود بالفعل وهيتخطى، وتوريك القايمة. الضغطة التانية «أضف فعلاً» هي اللي بتكتب. 3. مفيش تكرار: أي صنف موجود في…",
+   "last_epoch": 1797290734,
+   "last_activity_epoch": 1797290736,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Sent. Email id 1a276d7e143d92a2, into the same thread with Rahash, subject kept as their Re: line, to info@rahash.sa. Verified on read-back: it sits as the third message in thread 1a26e19a7d9f8116 and the CV is attached, the same CV D - Collections and AR he sent on 13 Dec, 50KB. What it says, in…",
-   "last_epoch": 1797290194,
-   "last_activity_epoch": 1797290195,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -49,6 +35,20 @@
    "last_activity_epoch": 1797290534,
    "wakes": 2,
    "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Sent. Email id 1a276d7e143d92a2, into the same thread with Rahash, subject kept as their Re: line, to info@rahash.sa. Verified on read-back: it sits as the third message in thread 1a26e19a7d9f8116 and the CV is attached, the same CV D - Collections and AR he sent on 13 Dec, 50KB. What it says, in…",
+   "last_epoch": 1797290194,
+   "last_activity_epoch": 1797290195,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
   },
   {
