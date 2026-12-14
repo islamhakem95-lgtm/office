@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-14T01:58:59+02:00",
- "generated_at_epoch": 1797206339,
+ "generated_at": "2026-12-14T02:14:07+02:00",
+ "generated_at_epoch": 1797207247,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 19,
+  "working": 1,
+  "waiting": 18,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "Follow-up on the cause, with the evidence I have. 1) Build 359 could not have changed the load path. I diffed the two files line by line: 4 changed lines in total — the version number, one comment, one return; inside the quick-add chips module, and one changelog line. The boot code, the API URL,…",
+   "last_epoch": 1797207162,
+   "last_activity_epoch": 1797207239,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
@@ -22,20 +36,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "1) The WhatsApp icon is live. Build 358, Deployment Version 361 (14 Dec, 12:21 AM). 2) What it does: one 💬 icon in the desktop header, sitting right before «الخزنة», same 40x40 size and same style as the other header icons. It opens the same WhatsApp screen the mobile bottom bar opens (the channels…",
-   "last_epoch": 1797200576,
-   "last_activity_epoch": 1797200578,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
