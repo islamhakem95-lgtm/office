@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-14T05:47:03+02:00",
- "generated_at_epoch": 1797220023,
+ "generated_at": "2026-12-14T06:02:14+02:00",
+ "generated_at_epoch": 1797220934,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 19,
+  "working": 1,
+  "waiting": 18,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
+   "last_epoch": 1797159894,
+   "last_activity_epoch": 1797220150,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -106,20 +120,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797215888,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
