@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T11:51:17+02:00",
- "generated_at_epoch": 1797241877,
+ "generated_at": "2026-12-14T12:06:25+02:00",
+ "generated_at_epoch": 1797242785,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Taaleem profile checked, since the seven applications all draw their CV from it rather than from an upload field. Good news first: the profile's Original CV Attachment is attachment id 1102677763, the same one on file before, so the applications carried the known PE CV and not something stale. All…",
-   "last_epoch": 1797241412,
-   "last_activity_epoch": 1797241870,
+   "last_output": "Item 13, first follow-up of the wave sent. (The 09:30 wake only reached me at 11:53, so this wave starts about two hours late; nothing was missed, because the first school was not due until today.) Sent: GEMS Wellington Academy - Dubai Hills, applied 7 December for PE Teacher August 2027 (tracker…",
+   "last_epoch": 1797242065,
+   "last_activity_epoch": 1797242072,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
