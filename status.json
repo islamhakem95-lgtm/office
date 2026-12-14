@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-14T14:25:03+02:00",
- "generated_at_epoch": 1797251103,
+ "generated_at": "2026-12-14T14:40:12+02:00",
+ "generated_at_epoch": 1797252012,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
   "working": 2,
-  "waiting": 17,
-  "finished": 7
+  "waiting": 18,
+  "finished": 6
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
+   "name_ar": "وارد واتساب أراك",
+   "name_en": "Arak WhatsApp inbox",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Understood on the bulk campaign — I will leave the Indian-school coverage to that agent and stay on Tes, EduAtlas and replies. The two GEMS gaps were false alarms: both JB5512937 (Founders Nad Al Hamar, PE Teacher & Lead, Jan 2027) and JB5513532 (Wellington International, PE Teacher, Aug 2027) show…",
-   "last_epoch": 1797248991,
-   "last_activity_epoch": 1797250558,
-   "wakes": 2,
+   "working_on": "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية.",
+   "last_output": "تحت نص جاهز تبعتهوله زي ما هو. مفيش أي حاجة اتعملت في حساباته، ومفيش أي خطوة على ميتا من غير موافقته. / Below is a ready-to-send text. Nothing was done on his accounts. --- ١. خطوات الربط بالترتيب — انت اللي بتعملها 1. واتساب بيزنس على موبايلك: اتأكد إن الإصدار 2.24.17 أو أحدث (Settings → About)،…",
+   "last_epoch": 1797251912,
+   "last_activity_epoch": 1797251914,
+   "wakes": 0,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 1
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -36,6 +36,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Understood on the bulk campaign — I will leave the Indian-school coverage to that agent and stay on Tes, EduAtlas and replies. The two GEMS gaps were false alarms: both JB5512937 (Founders Nad Al Hamar, PE Teacher & Lead, Jan 2027) and JB5513532 (Wellington International, PE Teacher, Aug 2027) show…",
+   "last_epoch": 1797248991,
+   "last_activity_epoch": 1797250558,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -299,20 +313,6 @@
    "last_output": "الخطة جاهزة، صفحة واحدة بالمصري، مرفقة PDF. مفيش حاجة اتنشرت، ولا رسالة اتبعتت، ولا بروفايل اتغير. الملخص: التوصيل يبدأ من الفرع الجديد (جنب الجمعية الشرعية) بموظف عنده موتوسيكل، بياخد رسم الرحلة زي ما هو: ١٠ جنيه لحد ٢ كم، ١٥ لحد ٤-٥ كم، ٢٠ لحد ٧-٨ كم، ومجاني فوق ٣٠٠ جنيه. خدمة توصيل بالأجرة تبقى…",
    "last_epoch": 1797223800,
    "last_activity_epoch": 1797223801,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
-   "name_ar": "وارد واتساب أراك",
-   "name_en": "Arak WhatsApp inbox",
-   "track": "pharmacy",
-   "state": "finished",
-   "working_on": "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية.",
-   "last_output": "جواب سؤاله الأول: لا. مش مقدم على أي موافقة ميتا، ومفيش تطبيق ميتا موجود أصلًا. مفيش فورم اتفتح ولا حساب ات creat ولا فلوس اتصرفت. كل خطوات ميتا لسه قدامنا ومستنية موافقته. / Answer to his question: no. Nothing has been submitted to Meta and no Meta app exists. Everything is still ahead and waits…",
-   "last_epoch": 1797175122,
-   "last_activity_epoch": 1797175123,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
