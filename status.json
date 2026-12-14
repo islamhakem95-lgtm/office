@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-14T20:51:06+02:00",
- "generated_at_epoch": 1797274266,
+ "generated_at": "2026-12-14T21:15:44+02:00",
+ "generated_at_epoch": 1797275744,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 18,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "j4 scan, 21:15. Two live advertised PE vacancies were new, and I applied to both tonight rather than writing another speculative letter. 1. The New Indian School, Bahrain (CBSE, Isa Town). PE Teacher, 2 posts open, 2-4 years, joining immediate or on notice. Emailed the school's own HR address…",
+   "last_epoch": 1797275638,
+   "last_activity_epoch": 1797275707,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "Locked in and live in the standing notes for every pass from now on: current salary 30,000 EGP, forced numeric 2,086 SAR / 2,006 QAR / 2,045 AED, free text \"غير محدد\", expected Egypt 35,000 EGP, Gulf expected unchanged (KSA 15,000 SAR, UAE 12,000 AED, Qatar 11,000 QAR, Oman/Bahrain/Kuwait…",
    "last_epoch": 1797273074,
@@ -22,34 +36,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
-   "last_epoch": 1797267541,
-   "last_activity_epoch": 1797273325,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Scheduled for tomorrow 09:00 Cairo: requests to Hridhya and Anusha, then the direct email to hridhya.subash@ihsdubai.org, kept clear of tonight's ihs.hr@ email. Tracker rows will go in with each one.",
-   "last_epoch": 1797271259,
-   "last_activity_epoch": 1797271266,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -64,6 +50,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
+   "last_epoch": 1797267541,
+   "last_activity_epoch": 1797274372,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
