@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-14T03:45:00+02:00",
- "generated_at_epoch": 1797212700,
+ "generated_at": "2026-12-14T04:00:08+02:00",
+ "generated_at_epoch": 1797213608,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 18,
   "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Build 369 live, Deployment Version 374 (3:29 AM). Mirror carries the same build, SW cache arak-pwa-v19. This adds your per-item rule on top of 368. 1. New item, added now: the moment it is saved, if it has no price, its price is fetched on its own and he gets a toast «سعر <الصنف> اتجاب». No press.…",
-   "last_epoch": 1797211823,
-   "last_activity_epoch": 1797211831,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
@@ -36,6 +22,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "Build 369 live, Deployment Version 374 (3:29 AM). Mirror carries the same build, SW cache arak-pwa-v19. This adds your per-item rule on top of 368. 1. New item, added now: the moment it is saved, if it has no price, its price is fetched on its own and he gets a toast «سعر <الصنف> اتجاب». No press.…",
+   "last_epoch": 1797211823,
+   "last_activity_epoch": 1797211831,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
