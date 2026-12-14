@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T11:05:24+02:00",
- "generated_at_epoch": 1797239124,
+ "generated_at": "2026-12-14T11:20:47+02:00",
+ "generated_at_epoch": 1797240047,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 3,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
@@ -16,12 +16,40 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "تصحيح لآخر سطر في الرسالة اللي فاتت: مش فيه Easy Apply على Naukrigulf أصلاً النهاردة — فحصت 6 وظائف (CS/operations في مصر والخليج) وكلها \"Apply\" عادي، وكلها بتودّي على نفس صفحة simJobs الفاضية. وm.naukrigulf.com بيعمل redirect للـwww، فمفيش نسخة موبايل. يعني نوكري جلف مقفول بالكامل في الـrun ده، مش…",
-   "last_epoch": 1797236196,
-   "last_activity_epoch": 1797239061,
+   "last_output": "تقرير 14 ديسمبر 11:20 — LinkedIn اشتغل، وفيه تقديمين اتبعتوا. config-b فتح الساعة 11:00 (التاسك التاني سابه). LinkedIn Easy Apply شغال. تقديم 1: Branch Manager — COA Holding Company، القاهرة (On-site، ZenATS). https://www.linkedin.com/jobs/view/4493815777/ اتبعت وأنا شفت تأكيد \"Your application was…",
+   "last_epoch": 1797240023,
+   "last_activity_epoch": 1797240036,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Seven real PE applications submitted this morning through the Taaleem careers portal, which I got signed into again after it had been returning the logged-out shell. Each one showed \"Your application has been submitted successfully to this job posting\" and then a Withdraw Application link. Tracker…",
+   "last_epoch": 1797236758,
+   "last_activity_epoch": 1797239468,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "One-line count item, no action: Indian School Sohar (Oman) declined the PE application. The principal, Sanchita Verma, replied with a single word, \"Regret\", to the speculative PET email sent this morning (message 1a273739f291ccd5). No reason, no question, nothing to answer. This is the school…",
+   "last_epoch": 1797233305,
+   "last_activity_epoch": 1797240006,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -66,20 +94,6 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Seven real PE applications submitted this morning through the Taaleem careers portal, which I got signed into again after it had been returning the logged-out shell. Each one showed \"Your application has been submitted successfully to this job posting\" and then a Withdraw Application link. Tracker…",
-   "last_epoch": 1797236758,
-   "last_activity_epoch": 1797236766,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -120,20 +134,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "One-line count item, no action: Indian School Sohar (Oman) declined the PE application. The principal, Sanchita Verma, replied with a single word, \"Regret\", to the speculative PET email sent this morning (message 1a273739f291ccd5). No reason, no question, nothing to answer. This is the school…",
-   "last_epoch": 1797233305,
-   "last_activity_epoch": 1797233307,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
