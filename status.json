@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T00:37:31+02:00",
- "generated_at_epoch": 1797287851,
+ "generated_at": "2026-12-15T00:52:41+02:00",
+ "generated_at_epoch": 1797288761,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 0,
+  "waiting": 19,
   "finished": 6
  },
  "agents": [
@@ -14,7 +14,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass 00:25. Ten letters to UAE CBSE schools, tracker rows 1981-1990. Eight delivered, two bounced. Delivered (Submitted): 1982 Gulf Model School Dubai, 1983 Delta English School Sharjah, 1984 Al-Ain Juniors School, 1986 Gems Heritage Indian School, 1987 Gems Legacy School, 1988 GEMS New…",
    "last_epoch": 1797287306,
@@ -28,7 +28,7 @@
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
    "last_epoch": 1797286985,
@@ -36,20 +36,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
-   "last_epoch": 1797267541,
-   "last_activity_epoch": 1797286914,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -106,6 +92,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
+   "last_epoch": 1797267541,
+   "last_activity_epoch": 1797286914,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
