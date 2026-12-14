@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-14T08:49:01+02:00",
- "generated_at_epoch": 1797230941,
+ "generated_at": "2026-12-14T09:04:09+02:00",
+ "generated_at_epoch": 1797231849,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 3,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
+   "track": "masters",
+   "state": "working",
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": "Dec 14 portal check completed. First read after login hung; recovered on the same tab, no form data was changed. Student dashboard message box remains empty. Similarity form is still blank and shows no request/result/status/percentage/download. Student result page only shows 2025-2026, second…",
+   "last_epoch": 1797231296,
+   "last_activity_epoch": 1797231300,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Two schools answered the speculative CV emails by redirecting to their HR mailbox, and his CV went to both. 1. American International School of Yanbu (Saudi) - tracker 1324, row 1857. Admissions replied at 09:46 EET: send the CV to the HR manager at haggad@aisj.edu.sa. Sent 08:50 EET with the PE…",
+   "last_epoch": 1797231029,
+   "last_activity_epoch": 1797231032,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -18,7 +46,7 @@
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Both done. LinkedIn: the master's was already on the profile, Mansoura University, Master's degree, Nov 2025 to Nov 2027. What was missing was the research itself, so I edited that entry and added a description: \"Master's in progress, Faculty of Sports Science, Mansoura University, Department of…",
    "last_epoch": 1797229742,
-   "last_activity_epoch": 1797229749,
+   "last_activity_epoch": 1797231840,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -50,20 +78,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "ens.sch.ae is still unresolved, and the coverage watch is back to 30 minutes. Emirates National School (tracker row 1291, #1155): the 10 Dec message to Inforak@ens.sch.ae has had two delay notices. The latest (13 Dec 15:51 EET) said Gmail would retry for 16 more hours, so that window closed around…",
-   "last_epoch": 1797228672,
-   "last_activity_epoch": 1797228673,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -190,20 +204,6 @@
    "wakes": 0,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "Dec 13 check complete. The student dashboard message box is empty. The similarity form is still a blank request form, with no submitted request, result, percentage, status or download. Student result page still contains only the term heading 2025-2026, second semester, first round, with no result…",
-   "last_epoch": 1797145003,
-   "last_activity_epoch": 1797145007,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
