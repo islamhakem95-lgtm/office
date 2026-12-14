@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T12:06:25+02:00",
- "generated_at_epoch": 1797242785,
+ "generated_at": "2026-12-14T12:21:36+02:00",
+ "generated_at_epoch": 1797243696,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
@@ -16,10 +16,24 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Item 13, first follow-up of the wave sent. (The 09:30 wake only reached me at 11:53, so this wave starts about two hours late; nothing was missed, because the first school was not due until today.) Sent: GEMS Wellington Academy - Dubai Hills, applied 7 December for PE Teacher August 2027 (tracker…",
-   "last_epoch": 1797242065,
-   "last_activity_epoch": 1797242072,
+   "last_output": "Taaleem now matches your wording; the other three already did; Aldar cannot be done the same way, and here is why. Taaleem: the Fawry entry now reads Digital Finance Field Team Leader, Fawry MSME Finance, November 2020 to August 2023. Saved and showing on the profile. Bayt, Naukrigulf and LinkedIn:…",
+   "last_epoch": 1797243549,
+   "last_activity_epoch": 1797243556,
    "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass, 12:08. Five more Oman schools, rows 1893 to 1897, no bounces. The unlock was a CBSE schools database that lists each Omani school with its email, so I could go past the ones whose own websites I could find. - Row 1893, Indian School Jalan Bani Bu Ali. - Row 1894, Indian School Sur. - Row…",
+   "last_epoch": 1797243052,
+   "last_activity_epoch": 1797243054,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -78,20 +92,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass, 10:38. Seven Oman letters, rows 1874 to 1880, first batch of the 22-school CBSE network there. These are the first letters written with the corrected licence line: it states only that he does not hold an Omani licence, nothing about completing or paying for one. - Row 1874, Indian School…",
-   "last_epoch": 1797237697,
-   "last_activity_epoch": 1797237699,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
