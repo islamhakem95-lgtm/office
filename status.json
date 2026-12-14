@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T21:15:44+02:00",
- "generated_at_epoch": 1797275744,
+ "generated_at": "2026-12-14T21:46:20+02:00",
+ "generated_at_epoch": 1797277580,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -16,12 +16,26 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "j4 scan, 21:15. Two live advertised PE vacancies were new, and I applied to both tonight rather than writing another speculative letter. 1. The New Indian School, Bahrain (CBSE, Isa Town). PE Teacher, 2 posts open, 2-4 years, joining immediate or on notice. Emailed the school's own HR address…",
-   "last_epoch": 1797275638,
-   "last_activity_epoch": 1797275707,
+   "last_output": "Push pass 21:25. Five applications, tracker rows 1968-1972, all Bahrain, all sent from the Indian Embassy Bahrain school list (eoibahrain.gov.in/indian-schools.php), which publishes each school's address and principal's name. No bounces on any of them, checked twice. 1968 The Asian School, Bahrain:…",
+   "last_epoch": 1797276423,
+   "last_activity_epoch": 1797276424,
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Sent, exactly those words, nothing added: «أهلاً بيك. ابعتلي صورة العلاج أو اسمه وأنا أقولك متوفر ولا لأ وسعره.» It shows in the thread as sent by the Page (Sent by Eslam Abd El-Hakim, the admin attribution Facebook uses for page messages). No medical wording, no price, no address. Now waiting on…",
+   "last_epoch": 1797269311,
+   "last_activity_epoch": 1797277048,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -35,20 +49,6 @@
    "last_activity_epoch": 1797273076,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Sent, exactly those words, nothing added: «أهلاً بيك. ابعتلي صورة العلاج أو اسمه وأنا أقولك متوفر ولا لأ وسعره.» It shows in the thread as sent by the Page (Sent by Eslam Abd El-Hakim, the admin attribution Facebook uses for page messages). No medical wording, no price, no address. Now waiting on…",
-   "last_epoch": 1797269311,
-   "last_activity_epoch": 1797272581,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
