@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-14T13:09:26+02:00",
- "generated_at_epoch": 1797246566,
+ "generated_at": "2026-12-14T13:24:29+02:00",
+ "generated_at_epoch": 1797247469,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 19,
-  "finished": 6
+  "working": 3,
+  "waiting": 16,
+  "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M9QZ3M18SZ07DS668T6NRZJ5",
-   "name_ar": "الفاتورة الإلكترونية",
-   "name_en": "Egypt e-invoicing",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيجاوب بمصادر حاليّة: الصيدلية في المنصورة ملزمة بالفاتورة الإلكترونية ولا الإيصال، وإيه الخطوات.",
-   "last_output": "الخلاصة النهائية: 1) ملزمة دلوقتي، أيوه. الإيصال الإلكتروني (B2C) للصيدليات اللي بتتعامل مع الجمهور بدأ 1 يوليو 2025 (مرحلة الصحة والعناية الشخصية)، وباقي الأنشطة في باقي المحافظات اتغطت من 31 ديسمبر 2025، فمفيش تاريخ جاي تستناه. 2) الفاتورة الإلكترونية (B2B) لكل ممول مسجل في المصلحة من 2022، وبرضه…",
-   "last_epoch": 1797245846,
-   "last_activity_epoch": 1797245847,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Three more applications went out, all to live PE posts found on EduAtlas that were not in the tracker. Tracker rows 1898-1903. 1. Learning Oasis International National School, Riyadh - PE Teacher (IB PYP/MYP school). Emailed contact@loins.edu.sa at 12:43 EET with the PE CV, Gmail id…",
-   "last_epoch": 1797245220,
-   "last_activity_epoch": 1797245228,
+   "last_output": "One more application, and this one went through the Tes/Schrole route that I had been treating as blocked. Dar Al Marefa Private School, Dubai (Al Khawaneej) - PYP Physical Education Teacher, starting 19 August 2027, apply by 30 January. Their advert went up this week and it was not in the tracker…",
+   "last_epoch": 1797247127,
+   "last_activity_epoch": 1797247465,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الستة أفكار جاهزة كمعاينات بصرية على شاشة «جرد الخزنة» الحقيقية (build 371) ببيانات وهمية، من غير أي نشر على التطبيق. صورة لكل فكرة بالترتيب: 1. قفل الجرد بعد الحفظ — cloud-browser-20261214-111315.png زرار «قفل الجرد» في نفس سطر زراير الحفظ. بعد الضغط: علامة «مقفول» + «فتح بكلمة»، والخانات بتبهت…",
+   "last_epoch": 1797246950,
+   "last_activity_epoch": 1797246953,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
    "track": "pharmacy",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
    "last_epoch": 1797244835,
-   "last_activity_epoch": 1797244837,
+   "last_activity_epoch": 1797247347,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
@@ -92,20 +92,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Build 371 live, Deployment Version 376 (10:42 AM). Mirror carries the same build, SW cache arak-pwa-v21. 1. The camera button is gone. There is no button and no icon next to «المتوقع» any more. 2. Paste is the only way in: Ctrl+V on the computer, long-press then paste on the phone. The field is now…",
-   "last_epoch": 1797237797,
-   "last_activity_epoch": 1797237799,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
@@ -288,6 +274,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01M9QZ3M18SZ07DS668T6NRZJ5",
+   "name_ar": "الفاتورة الإلكترونية",
+   "name_en": "Egypt e-invoicing",
+   "track": "pharmacy",
+   "state": "finished",
+   "working_on": "بيجاوب بمصادر حاليّة: الصيدلية في المنصورة ملزمة بالفاتورة الإلكترونية ولا الإيصال، وإيه الخطوات.",
+   "last_output": "الخلاصة النهائية: 1) ملزمة دلوقتي، أيوه. الإيصال الإلكتروني (B2C) للصيدليات اللي بتتعامل مع الجمهور بدأ 1 يوليو 2025 (مرحلة الصحة والعناية الشخصية)، وباقي الأنشطة في باقي المحافظات اتغطت من 31 ديسمبر 2025، فمفيش تاريخ جاي تستناه. 2) الفاتورة الإلكترونية (B2B) لكل ممول مسجل في المصلحة من 2022، وبرضه…",
+   "last_epoch": 1797245846,
+   "last_activity_epoch": 1797245847,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9SE1HSPYH8FT68CQT59ZV74",
