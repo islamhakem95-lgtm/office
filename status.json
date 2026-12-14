@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T14:09:55+02:00",
- "generated_at_epoch": 1797250195,
+ "generated_at": "2026-12-14T14:25:03+02:00",
+ "generated_at_epoch": 1797251103,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 19,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
@@ -14,14 +14,28 @@
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Understood on the bulk campaign — I will leave the Indian-school coverage to that agent and stay on Tes, EduAtlas and replies. The two GEMS gaps were false alarms: both JB5512937 (Founders Nad Al Hamar, PE Teacher & Lead, Jan 2027) and JB5513532 (Wellington International, PE Teacher, Aug 2027) show…",
    "last_epoch": 1797248991,
-   "last_activity_epoch": 1797248992,
+   "last_activity_epoch": 1797250558,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
+   "last_epoch": 1797244835,
+   "last_activity_epoch": 1797250955,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -64,20 +78,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
-   "last_epoch": 1797244835,
-   "last_activity_epoch": 1797247347,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
