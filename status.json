@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T08:18:39+02:00",
- "generated_at_epoch": 1797229119,
+ "generated_at": "2026-12-14T08:33:50+02:00",
+ "generated_at_epoch": 1797230030,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Confirmed, and it is my row. Row 1378, Alghanim Industries, Customer Service Representative - Credit, Kuwait/Jahra, applied 11 Dec at 09:33 on their careers portal (requisition 22126, LinkedIn job 4499247307). It is already recorded correctly, not just flipped to Rejected. Column I carries the…",
-   "last_epoch": 1797228868,
-   "last_activity_epoch": 1797228872,
+   "last_output": "Both done. LinkedIn: the master's was already on the profile, Mansoura University, Master's degree, Nov 2025 to Nov 2027. What was missing was the research itself, so I edited that entry and added a description: \"Master's in progress, Faculty of Sports Science, Mansoura University, Department of…",
+   "last_epoch": 1797229742,
+   "last_activity_epoch": 1797229749,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -38,11 +38,25 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
+   "last_epoch": 1797187258,
+   "last_activity_epoch": 1797229331,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": "١) المسكن على معدة فاضية أول سطر: «مسكن وجع الراس اللي بتاخده على معدة فاضية ممكن يعمل أكتر من اللي بيعمله الوجع نفسه.» ٢) قبل ما تقيس الضغط أول سطر: «رقم الضغط اللي بيطلع غلط غالبًا سببه إنك قست وانت لسه طالع السلم أو شارب قهوة.» ٣) الكحة: امتى تروح للدكتور أول سطر: «الكحة العادية بتمشي لوحدها، بس…",
    "last_epoch": 1797228688,
@@ -56,7 +70,7 @@
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "ens.sch.ae is still unresolved, and the coverage watch is back to 30 minutes. Emirates National School (tracker row 1291, #1155): the 10 Dec message to Inforak@ens.sch.ae has had two delay notices. The latest (13 Dec 15:51 EET) said Gmail would retry for 16 more hours, so that window closed around…",
    "last_epoch": 1797228672,
@@ -92,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
-   "last_epoch": 1797187258,
-   "last_activity_epoch": 1797225747,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
