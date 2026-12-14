@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T08:03:31+02:00",
- "generated_at_epoch": 1797228211,
+ "generated_at": "2026-12-14T08:18:39+02:00",
+ "generated_at_epoch": 1797229119,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 19,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
@@ -14,12 +14,54 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass, 07:37. Nine more Kuwaiti school letters, rows 1847 to 1855, no bounces. All named principals, all addresses from the Indian Embassy Kuwait list. - Row 1847, Al Amal Indian School, Mr. Arul Dharmaraj Thomas. - Row 1848, Carmel School, Sister Christy Maria. - Row 1849, New Indian School,…",
-   "last_epoch": 1797226733,
-   "last_activity_epoch": 1797226734,
+   "last_output": "Confirmed, and it is my row. Row 1378, Alghanim Industries, Customer Service Representative - Credit, Kuwait/Jahra, applied 11 Dec at 09:33 on their careers portal (requisition 22126, LinkedIn job 4499247307). It is already recorded correctly, not just flipped to Rejected. Column I carries the…",
+   "last_epoch": 1797228868,
+   "last_activity_epoch": 1797228872,
    "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Rejection marked, no alert to him. Alghanim Industries, Customer Service Representative - Credit, Kuwait (Jahra), applied 11 Dec through the Alghanim careers portal. Email 1a2732f1612c2f43 from talenthub@alghanim.com, today: not shortlisted in their initial screening, and they invite him to apply…",
+   "last_epoch": 1797228840,
+   "last_activity_epoch": 1797228841,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "١) المسكن على معدة فاضية أول سطر: «مسكن وجع الراس اللي بتاخده على معدة فاضية ممكن يعمل أكتر من اللي بيعمله الوجع نفسه.» ٢) قبل ما تقيس الضغط أول سطر: «رقم الضغط اللي بيطلع غلط غالبًا سببه إنك قست وانت لسه طالع السلم أو شارب قهوة.» ٣) الكحة: امتى تروح للدكتور أول سطر: «الكحة العادية بتمشي لوحدها، بس…",
+   "last_epoch": 1797228688,
+   "last_activity_epoch": 1797228690,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "ens.sch.ae is still unresolved, and the coverage watch is back to 30 minutes. Emirates National School (tracker row 1291, #1155): the 10 Dec message to Inforak@ens.sch.ae has had two delay notices. The latest (13 Dec 15:51 EET) said Gmail would retry for 16 more hours, so that window closed around…",
+   "last_epoch": 1797228672,
+   "last_activity_epoch": 1797228673,
+   "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -36,20 +78,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Takedown done and the schedule is pulled. No checkpoint anywhere. WHAT CAME DOWN (expiry card, post 1212377528039636) 1. Story: deleted from the page's story. Proof: the page's story entry lost its \"1 new\" badge and the story still standing is the 12:30 card. 2. Page post: deleted. Proof: opening…",
-   "last_epoch": 1797204950,
-   "last_activity_epoch": 1797204953,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -80,20 +108,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "13 Dec 20:00 pass: 9 Naukrigulf submissions at rows 1790-1798 (one over the cap, flagged), plus one skipped row 1799. Column S written for all ten. 1790 Meeza QSTP, Fixed Asset Accountant, Doha 1791 Ramzi Abu Bshit Contracting, Administrative Assistant, Saudi Arabia 1792 Confidential, Accountant,…",
-   "last_epoch": 1797186243,
-   "last_activity_epoch": 1797186246,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -106,20 +120,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Second application today: Horizon Private School, American Branch, Khalifa City, Abu Dhabi - Head of Physical Education. Found it on Teach Away, posted 7 December for the 2026-2027 year, and the advert itself gives the route: send the CV to careers@hpsbranch.com with the position in the subject…",
-   "last_epoch": 1797159894,
-   "last_activity_epoch": 1797223161,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
