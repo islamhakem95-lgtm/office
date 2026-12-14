@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T00:07:14+02:00",
- "generated_at_epoch": 1797286034,
+ "generated_at": "2026-12-15T00:22:23+02:00",
+ "generated_at_epoch": 1797286943,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "اتشال. build 379 · Version 384. 1. «المخزن الافتراضي» مبقاش موجود في شاشة الإعدادات — الحقل نفسه اتشال، والسطر اللي كان بيحفظه اتشال. 2. /exec و web.app الاتنين على 379، وSW cache بقى v29. البوابة عدّت (95 سكريبت)، ومفيش أي أثر لـ sWh في النسختين المنشورتين. 3. باقي إعدادات الشاشة زي ما هي: اسم…",
-   "last_epoch": 1797285188,
-   "last_activity_epoch": 1797285189,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "سامح الشبح رد الساعة 12:14 صباحًا بسطر واحد: «ياريت بالله عليكى». مفيش سؤال جديد فيه، هو بس بيستعجل على الصنف. مبعتش حاجة، ومش هبعت من غير كلام من المالك. لو عايز أرد عليه بجملة قصيرة من غير أي وعد بوقت، زي «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول» - ابعتلي الموافقة والكلام وأنا…",
+   "last_epoch": 1797286932,
+   "last_activity_epoch": 1797286937,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 6
+   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -32,24 +32,24 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
    "last_epoch": 1797267541,
-   "last_activity_epoch": 1797285152,
+   "last_activity_epoch": 1797286914,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
    "track": "pharmacy",
    "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت لسامح الشبح بالحرف، من صفحة الصيدلية، من غير أي إضافة: «أهلاً بيك. الصنف ده مش متوفر عندنا دلوقتي، بس بنحاول نجيبهولك، وأول ما يبقى متوفر هنكلمك على طول.» ظهر في المحادثة الساعة 11:22 مساءً باسم الصفحة. مفيش أي كلام تاني مني ولا سعر ولا عنوان. لو رد تاني هبلغك بكل حاجة يقولها. باقي الصندوق…",
-   "last_epoch": 1797283359,
-   "last_activity_epoch": 1797283361,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "اتشال. build 379 · Version 384. 1. «المخزن الافتراضي» مبقاش موجود في شاشة الإعدادات — الحقل نفسه اتشال، والسطر اللي كان بيحفظه اتشال. 2. /exec و web.app الاتنين على 379، وSW cache بقى v29. البوابة عدّت (95 سكريبت)، ومفيش أي أثر لـ sWh في النسختين المنشورتين. 3. باقي إعدادات الشاشة زي ما هي: اسم…",
+   "last_epoch": 1797285188,
+   "last_activity_epoch": 1797285189,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 6
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
