@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T13:39:38+02:00",
- "generated_at_epoch": 1797248378,
+ "generated_at": "2026-12-14T13:54:47+02:00",
+ "generated_at_epoch": 1797249287,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,15 +10,29 @@
  },
  "agents": [
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Understood on the bulk campaign — I will leave the Indian-school coverage to that agent and stay on Tes, EduAtlas and replies. The two GEMS gaps were false alarms: both JB5512937 (Founders Nad Al Hamar, PE Teacher & Lead, Jan 2027) and JB5513532 (Wellington International, PE Teacher, Aug 2027) show…",
+   "last_epoch": 1797248991,
+   "last_activity_epoch": 1797248992,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Checked row 759 and it is already recorded correctly. Column I carries the rejection itself: email 1a27455c3ff5b5b7 from IHG Talent Acquisition, 14 Dec, \"we have decided not to move forward with your application at this time\", no reason given. I appended the closing verdict to column N so it reads…",
-   "last_epoch": 1797248197,
-   "last_activity_epoch": 1797248201,
+   "last_output": "Push pass, 13:39. Four more Oman schools, rows 1908 to 1911, no bounces. Oman is now twenty of the 22-school network. - Row 1908, Indian School Khasab, principal@indianschoolkhasab.com. - Row 1909, Indian School Rustaq, isrustaq@gmail.com. - Row 1910, Indian School Saham, to Mrs Suchithra by name,…",
+   "last_epoch": 1797248466,
+   "last_activity_epoch": 1797248468,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -38,32 +52,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "تمام، مفيش تقديم تاني اتبعت لـJumeirah College — بس طلب Head of PE اللي اتقدّم 13 ديسمبر.",
-   "last_epoch": 1797247544,
-   "last_activity_epoch": 1797247545,
-   "wakes": 2,
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "Checked both at 09:11 today, official pages only. Hungarian side: not open, no published date. https://stipendiumhungaricum.hu/ still reads \"Application for the 2027/28 academic year will open soon\", and https://stipendiumhungaricum.hu/apply/ still shows the 2026/27 timeline (submission 15 January…",
+   "last_epoch": 1796973062,
+   "last_activity_epoch": 1797248439,
+   "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
-   "last_epoch": 1797244835,
-   "last_activity_epoch": 1797247347,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 1
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -78,6 +78,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
+   "last_epoch": 1797244835,
+   "last_activity_epoch": 1797247347,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -218,20 +232,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "Checked both at 09:11 today, official pages only. Hungarian side: not open, no published date. https://stipendiumhungaricum.hu/ still reads \"Application for the 2027/28 academic year will open soon\", and https://stipendiumhungaricum.hu/apply/ still shows the 2026/27 timeline (submission 15 January…",
-   "last_epoch": 1796973062,
-   "last_activity_epoch": 1797226788,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M9FTAQRTT15YFJ34MZK7SPJB",
