@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T09:04:09+02:00",
- "generated_at_epoch": 1797231849,
+ "generated_at": "2026-12-14T09:19:17+02:00",
+ "generated_at_epoch": 1797232757,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,32 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "Dec 14 portal check completed. First read after login hung; recovered on the same tab, no form data was changed. Student dashboard message box remains empty. Similarity form is still blank and shows no request/result/status/percentage/download. Student result page only shows 2025-2026, second…",
-   "last_epoch": 1797231296,
-   "last_activity_epoch": 1797231300,
-   "wakes": 1,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "جرد الخزنة بعد التنضيف. مش منشور — مستني كلمتك. الصورتين على نفس الأرقام (المتوقع 1400، المحسوب 1392، عجز 8): 071612 في الثيم الغامق، 071621 في الفاتح. اللي اتغيّر: 1. الزراير بقت حجم عادي مش بعرض الصفحة: سجّل الجرد 104px، طباعة 78px، تصفير 77px، كلهم 32px ارتفاع وفي صف واحد محاذي لتحت الملخص. 2.…",
+   "last_epoch": 1797232586,
+   "last_activity_epoch": 1797232603,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Two schools answered the speculative CV emails by redirecting to their HR mailbox, and his CV went to both. 1. American International School of Yanbu (Saudi) - tracker 1324, row 1857. Admissions replied at 09:46 EET: send the CV to the HR manager at haggad@aisj.edu.sa. Sent 08:50 EET with the PE…",
-   "last_epoch": 1797231029,
-   "last_activity_epoch": 1797231032,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 6
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -44,12 +30,40 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Both done. LinkedIn: the master's was already on the profile, Mansoura University, Master's degree, Nov 2025 to Nov 2027. What was missing was the research itself, so I edited that entry and added a description: \"Master's in progress, Faculty of Sports Science, Mansoura University, Department of…",
-   "last_epoch": 1797229742,
-   "last_activity_epoch": 1797231840,
+   "last_output": "Push pass, 09:07. Six letters, rows 1860 to 1865, no bounces. That finishes Kuwait: every Indian school on the embassy list has now been written to. - Row 1860, Indian Learners Own Academy, Mrs. Asha Sharma. - Row 1861, Kuwait Indian School, Mrs. Sabahat Khan. - Row 1862, United Indian School, Mr.…",
+   "last_epoch": 1797232161,
+   "last_activity_epoch": 1797232163,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "ens.sch.ae is settled, and his CV did reach Emirates National Schools by another route. The 11 Dec message to Inforak@ens.sch.ae never delivered. Their mail server (83.111.47.8) timed out, Gmail sent two delay notices, and the 16-hour retry window that opened at 13 Dec 15:51 EET expired this…",
+   "last_epoch": 1797232066,
+   "last_activity_epoch": 1797232094,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": "Dec 14 portal check completed. First read after login hung; recovered on the same tab, no form data was changed. Student dashboard message box remains empty. Similarity form is still blank and shows no request/result/status/percentage/download. Student result page only shows 2025-2026, second…",
+   "last_epoch": 1797231296,
+   "last_activity_epoch": 1797231300,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -78,20 +92,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Build 369 live, Deployment Version 374 (3:29 AM). Mirror carries the same build, SW cache arak-pwa-v19. This adds your per-item rule on top of 368. 1. New item, added now: the moment it is saved, if it has no price, its price is fetched on its own and he gets a toast «سعر <الصنف> اتجاب». No press.…",
-   "last_epoch": 1797211823,
-   "last_activity_epoch": 1797211831,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
