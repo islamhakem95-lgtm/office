@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-14T10:50:11+02:00",
- "generated_at_epoch": 1797238211,
+ "generated_at": "2026-12-14T11:05:24+02:00",
+ "generated_at_epoch": 1797239124,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 15,
+  "working": 1,
+  "waiting": 18,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "تصحيح لآخر سطر في الرسالة اللي فاتت: مش فيه Easy Apply على Naukrigulf أصلاً النهاردة — فحصت 6 وظائف (CS/operations في مصر والخليج) وكلها \"Apply\" عادي، وكلها بتودّي على نفس صفحة simJobs الفاضية. وm.naukrigulf.com بيعمل redirect للـwww، فمفيش نسخة موبايل. يعني نوكري جلف مقفول بالكامل في الـrun ده، مش…",
+   "last_epoch": 1797236196,
+   "last_activity_epoch": 1797239061,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "Build 371 live, Deployment Version 376 (10:42 AM). Mirror carries the same build, SW cache arak-pwa-v21. 1. The camera button is gone. There is no button and no icon next to «المتوقع» any more. 2. Paste is the only way in: Ctrl+V on the computer, long-press then paste on the phone. The field is now…",
    "last_epoch": 1797237797,
@@ -28,7 +42,7 @@
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
    "last_output": "Confirmed from the live todo and app conversation: today's summary already went at 10:06, the three job picks with links followed around 10:16, and seven Taaleem applications were reported at 10:26. No additional 10:00 summary is needed.",
    "last_epoch": 1797237756,
@@ -42,7 +56,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass, 10:38. Seven Oman letters, rows 1874 to 1880, first batch of the 22-school CBSE network there. These are the first letters written with the corrected licence line: it states only that he does not hold an Omani licence, nothing about completing or paying for one. - Row 1874, Indian School…",
    "last_epoch": 1797237697,
@@ -50,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
-   "name_ar": "فولبرايت وإنفينيتي",
-   "name_en": "Fulbright & Infinite Sports",
-   "track": "masters",
-   "state": "working",
-   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
-   "last_output": "Fulbright Commission, first thing this morning: Bassant (Assistant Programs Officer) replied at 09:28 Cairo to my Friday question about the field classification, and instead of answering in writing she asked for his phone number \"to better assist you\". I replied in the same thread at 09:28 with his…",
-   "last_epoch": 1797146934,
-   "last_activity_epoch": 1797237610,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -78,20 +78,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "تصحيح لآخر سطر في الرسالة اللي فاتت: مش فيه Easy Apply على Naukrigulf أصلاً النهاردة — فحصت 6 وظائف (CS/operations في مصر والخليج) وكلها \"Apply\" عادي، وكلها بتودّي على نفس صفحة simJobs الفاضية. وm.naukrigulf.com بيعمل redirect للـwww، فمفيش نسخة موبايل. يعني نوكري جلف مقفول بالكامل في الـrun ده، مش…",
-   "last_epoch": 1797236196,
-   "last_activity_epoch": 1797236196,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -201,6 +187,20 @@
    "last_output": "تقرير في ملف مرفق (msg6.txt)",
    "last_epoch": 1797148903,
    "last_activity_epoch": 1797148907,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
+   "name_ar": "فولبرايت وإنفينيتي",
+   "name_en": "Fulbright & Infinite Sports",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
+   "last_output": "Fulbright Commission, first thing this morning: Bassant (Assistant Programs Officer) replied at 09:28 Cairo to my Friday question about the field classification, and instead of answering in writing she asked for his phone number \"to better assist you\". I replied in the same thread at 09:28 with his…",
+   "last_epoch": 1797146934,
+   "last_activity_epoch": 1797237610,
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
@@ -329,7 +329,7 @@
    "last_activity_epoch": 1797172639,
    "wakes": 0,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 0
   },
   {
    "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
