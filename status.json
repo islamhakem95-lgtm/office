@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-14T15:10:45+02:00",
- "generated_at_epoch": 1797253845,
+ "generated_at": "2026-12-14T15:25:56+02:00",
+ "generated_at_epoch": 1797254756,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass, 15:09. Only two letters were possible in the UAE, and one of them died, so this pass is thin for a real reason worth telling you. - Row 1914, Amity Private School Sharjah, principal@amitysharjah.ae. Sent, no bounce. - Row 1915, Amled School Dubai. The address in the CBSE database is…",
+   "last_epoch": 1797253979,
+   "last_activity_epoch": 1797253981,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -18,22 +32,8 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "One correction to a note we have been carrying. GEMS Founders Nad Al Hamar \"PE Teacher & Lead - January 2027\" (JB5512937) and GEMS Wellington International \"PE Teacher - August 2027\" (JB5513532) are recorded in our skip list as blocked on a qualification he lacks, but the GEMS portal says…",
    "last_epoch": 1797252767,
-   "last_activity_epoch": 1797252774,
+   "last_activity_epoch": 1797254223,
    "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass, 13:39. Four more Oman schools, rows 1908 to 1911, no bounces. Oman is now twenty of the 22-school network. - Row 1908, Indian School Khasab, principal@indianschoolkhasab.com. - Row 1909, Indian School Rustaq, isrustaq@gmail.com. - Row 1910, Indian School Saham, to Mrs Suchithra by name,…",
-   "last_epoch": 1797248466,
-   "last_activity_epoch": 1797253838,
-   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -42,13 +42,27 @@
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "Rejection marked, no alert to him. IHG (InterContinental Hotels Group), Guest Experience Agent - Crowne Plaza West Cairo - Arkan, applied 9 Dec through the IHG careers portal. Email 1a27455c3ff5b5b7 from an Oracle workflow address for IHG Talent Acquisition, today: not moving forward, and they…",
    "last_epoch": 1797248144,
-   "last_activity_epoch": 1797248147,
+   "last_activity_epoch": 1797254751,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
+   "last_epoch": 1797244835,
+   "last_activity_epoch": 1797254549,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -64,20 +78,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
-   "last_epoch": 1797244835,
-   "last_activity_epoch": 1797250955,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
