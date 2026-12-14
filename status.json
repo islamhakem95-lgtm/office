@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-14T18:34:10+02:00",
- "generated_at_epoch": 1797266050,
+ "generated_at": "2026-12-14T18:55:05+02:00",
+ "generated_at_epoch": 1797267305,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 4,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
+   "last_epoch": 1797267178,
+   "last_activity_epoch": 1797267180,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -16,12 +30,26 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass 18:10: this one went after live advertised PE vacancies rather than more speculative letters. 3 applications sent, 2 exclusion rows recorded. Applications (rows 1942-1944, no bounces on any of the three addresses): - Noble International School, Doha - PET (Male) vacancy advertised on…",
-   "last_epoch": 1797265359,
-   "last_activity_epoch": 1797265360,
+   "last_output": "Already the rule I work to: rows 1931-1933 (Mahd Al Uloom Jeddah, Alfazal Makkah, Middle East Al Khaj) are Not submitted with \"Address not found\" and the reason, and I sent nothing to any alternative address on those domains. A published address that bounces closes that school for the pass; the…",
+   "last_epoch": 1797267171,
+   "last_activity_epoch": 1797267173,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "Drip piece 3, for the 19:00 slot. No ask in it, per your rule. --- الرد التالت: What is your weakness? النهاردة صفحة واحدة و٨ دقايق في اليوم، ومفيش حاجة مطلوبة منك غير إنك تقولها بصوتك. النص: \"My weakness is that I take the difficult cases myself instead of giving them to my team. I want the…",
+   "last_epoch": 1797266849,
+   "last_activity_epoch": 1797266854,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -30,10 +58,10 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"غسيل الإيدين بالماية السخنة هو السبب الأول، الترطيب الطبيعي بيروح...\" - Page story plus the same 17 groups as yesterday, as the Page, no added caption, no warnings or checkpoints. Inbox and comments remain quiet: no unread Messenger conversations, no new…",
-   "last_epoch": 1797244835,
-   "last_activity_epoch": 1797265352,
-   "wakes": 3,
+   "last_output": "Today's 6:30 PM card is out and shared: \"ينفع آخد مضاد حيوي من غير روشتة؟ لأ...\" (an awareness card from the approved set, no advice to anyone individually). Page story plus the same 17 groups as the other cards, as the Page, no added caption, no warnings. Inbox and comments stayed quiet all…",
+   "last_epoch": 1797266574,
+   "last_activity_epoch": 1797266576,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
   },
@@ -106,34 +134,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Picks for 12-14. This is the best day in a while on pay. 1) \"قائد تجربة العملاء — Schneider Electric، الرياض. تحسين جودة الردود وتقصير وقت الحل، وتسليم مكتوب للتسليم بين الفرق. مطلوب ٣ سنين خبرة قيادة في تجربة العملاء، وإنجليزي مكتوب واضح، وحق عمل في السعودية أو خطة للحصول عليه. الراتب من ٢٧٠ لـ٣٦٨…",
-   "last_epoch": 1797236159,
-   "last_activity_epoch": 1797236160,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Understood on the addresses: published on the school's own site, or named in a reply from them, or I do not send. Every school address I have used came from one of those two places, never from a pattern; the guessed ones in the bounces are the other streams', not mine. For the 10:00 summary:…",
-   "last_epoch": 1797234304,
-   "last_activity_epoch": 1797255892,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
