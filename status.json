@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T20:35:05+02:00",
- "generated_at_epoch": 1797273305,
+ "generated_at": "2026-12-14T20:51:06+02:00",
+ "generated_at_epoch": 1797274266,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -24,18 +24,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Sent, exactly those words, nothing added: «أهلاً بيك. ابعتلي صورة العلاج أو اسمه وأنا أقولك متوفر ولا لأ وسعره.» It shows in the thread as sent by the Page (Sent by Eslam Abd El-Hakim, the admin attribution Facebook uses for page messages). No medical wording, no price, no address. Now waiting on…",
-   "last_epoch": 1797269311,
-   "last_activity_epoch": 1797272581,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
+   "last_epoch": 1797267541,
+   "last_activity_epoch": 1797273325,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -52,18 +52,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
    "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
-   "last_epoch": 1797267541,
-   "last_activity_epoch": 1797269577,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Sent, exactly those words, nothing added: «أهلاً بيك. ابعتلي صورة العلاج أو اسمه وأنا أقولك متوفر ولا لأ وسعره.» It shows in the thread as sent by the Page (Sent by Eslam Abd El-Hakim, the admin attribution Facebook uses for page messages). No medical wording, no price, no address. Now waiting on…",
+   "last_epoch": 1797269311,
+   "last_activity_epoch": 1797272581,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
