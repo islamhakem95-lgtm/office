@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T03:29:50+02:00",
- "generated_at_epoch": 1797211790,
+ "generated_at": "2026-12-14T03:45:00+02:00",
+ "generated_at_epoch": 1797212700,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,26 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Build 368 live, Deployment Version 373 (3:24 AM). Public mirror carries the same build, SW cache arak-pwa-v18. 1. «تحديث الأسعار» now sits inside «تقسيم تلقائي», at the top of the screen above the groups, and stays where it was in the single row above the table. Screenshot attached: the split…",
-   "last_epoch": 1797211529,
-   "last_activity_epoch": 1797211761,
+   "last_output": "Build 369 live, Deployment Version 374 (3:29 AM). Mirror carries the same build, SW cache arak-pwa-v19. This adds your per-item rule on top of 368. 1. New item, added now: the moment it is saved, if it has no price, its price is fetched on its own and he gets a toast «سعر <الصنف> اتجاب». No press.…",
+   "last_epoch": 1797211823,
+   "last_activity_epoch": 1797211831,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
-   "last_epoch": 1797187258,
-   "last_activity_epoch": 1797211342,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
+   "last_epoch": 1797147541,
+   "last_activity_epoch": 1797212573,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -78,6 +78,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Evening check and one more share done. The 6:30 PM card (\"الدوا اللي في البيت من سنة، ينفع؟ بص على تاريخ الانتهاء\") went out on its own and had not been shared, so I shared it: Page story + the same 17 groups as the other two posts, no new caption, nothing else added. No 20:30 reel tonight: the…",
+   "last_epoch": 1797187258,
+   "last_activity_epoch": 1797211342,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -162,20 +176,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Two things this sweep, both worth your eyes. 1. A bounce burst overnight, 15 hard failures in about ten minutes around 06:28-06:38 Cairo, from a Qatar/Gulf cold-email run on his account. All of these are dead, drop them: career@oxyprint.com.qa (blocked), info@durableme.com, info@meezab.ae,…",
-   "last_epoch": 1797147541,
-   "last_activity_epoch": 1797190917,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 3
   },
   {
    "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
