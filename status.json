@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-15T10:13:19+02:00",
- "generated_at_epoch": 1797322399,
+ "generated_at": "2026-12-15T10:28:30+02:00",
+ "generated_at_epoch": 1797323310,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 6,
-  "waiting": 12,
+  "working": 5,
+  "waiting": 13,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "Picks for 12-15. 1) \"مدير خدمة العملاء وعمليات الأعمال — Maseera، دبي. إدارة تسليم الخدمة والعمليات اليومية وقيادة الفريق وتحسين رضا العملاء وتطوير الإجراءات. مطلوب ٥ لـ٨ سنين خبرة في خدمة العملاء أو العمليات أو إدارة الأعمال. الراتب من ١٨٠ لـ٢٦٠ ألف درهم في السنة. اللينك:…",
+   "last_epoch": 1797322532,
+   "last_activity_epoch": 1797322533,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
@@ -35,14 +49,42 @@
    "last_activity_epoch": 1797322134,
    "wakes": 2,
    "subscriptions": 1,
-   "todo_count": 3
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for the page, last 24 hours. One real customer thread, and it is closed on our reply. سامح الشبح wrote at 6:53 PM yesterday asking where to find a medicine. I sent the holding line the owner approved, he sent two photos (a Chymex 250 mg blister and a handwritten note saying…",
+   "last_epoch": 1797321247,
+   "last_activity_epoch": 1797322958,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
+   "last_epoch": 1797319418,
+   "last_activity_epoch": 1797322895,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
    "last_output": "لقيت ٣ خيارات لسه مش مسجلين كتقديمات في الشيت. استبعدت HungerStation وAlSaif لأنهم اتقدموا بالفعل ١١ ديسمبر. ١) Supy — Customer Support Manager، ريموت من دبي. صفحة الشركة الرسمية لسه عارضة الوظيفة، والإعلان يطلب ٥+ سنين دعم SaaS و٢+ قيادة فريق. الراتب ١٨٠–٣٠٠ ألف درهم سنويًا حسب موقع وظائف وسيط، مش…",
    "last_epoch": 1797322085,
@@ -56,7 +98,7 @@
    "name_ar": "برنامج الماجستير",
    "name_en": "Study program",
    "track": "masters",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
    "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
    "last_epoch": 1797321854,
@@ -70,7 +112,7 @@
    "name_ar": "منح وكورسات رياضية",
    "name_en": "Funded sports courses",
    "track": "masters",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
    "last_output": null,
    "last_epoch": 1797321787,
@@ -78,20 +120,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for the page, last 24 hours. One real customer thread, and it is closed on our reply. سامح الشبح wrote at 6:53 PM yesterday asking where to find a medicine. I sent the holding line the owner approved, he sent two photos (a Chymex 250 mg blister and a handwritten note saying…",
-   "last_epoch": 1797321247,
-   "last_activity_epoch": 1797321248,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -104,20 +132,6 @@
    "last_epoch": 1797320007,
    "last_activity_epoch": 1797320009,
    "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
-   "last_epoch": 1797319418,
-   "last_activity_epoch": 1797321059,
-   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -178,20 +192,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Drip piece 3, for the 19:00 slot. No ask in it, per your rule. --- الرد التالت: What is your weakness? النهاردة صفحة واحدة و٨ دقايق في اليوم، ومفيش حاجة مطلوبة منك غير إنك تقولها بصوتك. النص: \"My weakness is that I take the difficult cases myself instead of giving them to my team. I want the…",
-   "last_epoch": 1797266849,
-   "last_activity_epoch": 1797266854,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
    "name_ar": "أوراق الحياة اليومية",
    "name_en": "Life admin",
@@ -203,7 +203,7 @@
    "last_activity_epoch": 1797148907,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
+   "todo_count": 1
   },
   {
    "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
