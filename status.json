@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T01:37:42+02:00",
- "generated_at_epoch": 1797377862,
+ "generated_at": "2026-12-16T01:52:50+02:00",
+ "generated_at_epoch": 1797378770,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -18,24 +18,24 @@
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "لقيت السبب الجذري، وده مش تخمين — ده سطر واحد في كود السيرفر. 1. دالة twFill_ (اللي بتبني عروض توريد لكل صنف، واللي التطبيق بيعتمد عليها في سعر ومخزن كل صنف) كانت بتبني كل عرض من غير حقل spid — يعني من غير رقم المنتج في المخزن. الكود بيقول: store, qty, retail, disc, sale, min … ومفيش spid. 2. معنى…",
    "last_epoch": 1797377523,
-   "last_activity_epoch": 1797377527,
+   "last_activity_epoch": 1797378556,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797376930,
-   "wakes": 2,
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": null,
+   "last_epoch": 1797321787,
+   "last_activity_epoch": 1797378431,
+   "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 1
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -136,6 +136,20 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797376930,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -162,20 +176,6 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": null,
-   "last_epoch": 1797321787,
-   "last_activity_epoch": 1797321791,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
