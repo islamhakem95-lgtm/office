@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-15T18:18:22+02:00",
- "generated_at_epoch": 1797351502,
+ "generated_at": "2026-12-15T18:33:30+02:00",
+ "generated_at_epoch": 1797352410,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "باص 5:00: 8 تقديمات و4 تسقيبات، الصفوف 2082-2093. وُزّف خلص فعلياً: قوائم الريموت والسعودية والدقهلية والدول التانية ما اتغيرتش من باص 3:30، والوظيفة الجديدة الوحيدة كانت: 2082 Inforise Computer - Managing Director/CEO Secretary، المنامة، ريموت (60-90 دينار بحريني). فنقلت على بيت.كوم (Bayt) وفيه…",
+   "last_epoch": 1797347326,
+   "last_activity_epoch": 1797352386,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -18,24 +32,24 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
    "last_epoch": 1797336935,
-   "last_activity_epoch": 1797350555,
+   "last_activity_epoch": 1797352399,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "باص 5:00: 8 تقديمات و4 تسقيبات، الصفوف 2082-2093. وُزّف خلص فعلياً: قوائم الريموت والسعودية والدقهلية والدول التانية ما اتغيرتش من باص 3:30، والوظيفة الجديدة الوحيدة كانت: 2082 Inforise Computer - Managing Director/CEO Secretary، المنامة، ريموت (60-90 دينار بحريني). فنقلت على بيت.كوم (Bayt) وفيه…",
-   "last_epoch": 1797347326,
-   "last_activity_epoch": 1797347334,
-   "wakes": 7,
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
+   "last_epoch": 1797331672,
+   "last_activity_epoch": 1797351734,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -91,20 +105,6 @@
    "last_activity_epoch": 1797343313,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
-   "last_epoch": 1797331672,
-   "last_activity_epoch": 1797348133,
-   "wakes": 3,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
