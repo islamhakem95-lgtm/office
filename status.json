@@ -1,14 +1,56 @@
 {
- "generated_at": "2026-12-15T21:50:26+02:00",
- "generated_at_epoch": 1797364226,
+ "generated_at": "2026-12-15T22:05:36+02:00",
+ "generated_at_epoch": 1797365136,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 5,
+  "waiting": 13,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "فحصت تاني دلوقتي (10:04 مساءً). مفيش حاجة جديدة بعد 6:17 مساءً — اللي وصله هو نفس رسالة Sara Bazzan/Humanloop، مفيش حاجة تانية. الدليل: - الإشعارات: أحدث إشعار عنده لسه هو نفسه اللي كان موجود الساعة 6:44 (منشور من Penta Consulting، دلوقتي مكتوب عليه \"4h\"). مفيش أي إشعار رسالة أو InMail أحدث من كده.…",
+   "last_epoch": 1797365084,
+   "last_activity_epoch": 1797365091,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Al-Noor: found and used a third route. Both school addresses are dead as you saw, so I went to the organisation that runs the school. Indian Islamic Centre Abu Dhabi founded Al Noor Indian Islamic School in 1986 and still runs it; its own current site (iicabudhabi.org/contact-us/) publishes…",
+   "last_epoch": 1797365031,
+   "last_activity_epoch": 1797365032,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Interview invitation, and it needs him personally. Humanloop, Call Center Representative: \"You're invited to interview\". It is a 10-15 minute introductory conversation with an AI interviewer, available any time in the next 72 hours, from jj@withjj.com at 20:50 Cairo tonight. What it demands, so he…",
+   "last_epoch": 1797364980,
+   "last_activity_epoch": 1797364981,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
@@ -34,20 +76,6 @@
    "last_epoch": 1797363988,
    "last_activity_epoch": 1797363989,
    "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "The second six are done too (I had the bounce details in hand, so I ran them now rather than waiting for the wake). Two more schools reached, two are gone, two have no working route. Re-sent today: - Al Moktashef International School (MIS), Jeddah: principal@misjeddah.edu.sa does not exist as a…",
-   "last_epoch": 1797363124,
-   "last_activity_epoch": 1797363126,
-   "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -80,20 +108,6 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "اتقدّم — Humanloop Call Center Representative (من لينك Sara Bazzan). البوابة أكّدت: \"Submitted — Thank you, Eslam Abd El-Hakim … Received At 12/15/2026, 6:47:03 PM\"، والإيميل islamhakem95@gmail.com، والسيرة 1-cv_c-b60221b1.pdf (cv_c). الشروط اللي في الإعلان: - مكان العمل: Remote — مكتوب \"Workplace:…",
-   "last_epoch": 1797353261,
-   "last_activity_epoch": 1797353263,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -119,20 +133,6 @@
    "last_activity_epoch": 1797362533,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Recorded: any application that needs a voice recording is marked \"Skipped — waiting for the recording\" and I move to the next one. No substitute voice, no TTS, and nothing goes out with a recording he has not heard first. It is in my state file next to the apply-to-everything rule. If a…",
-   "last_epoch": 1797342529,
-   "last_activity_epoch": 1797354150,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
