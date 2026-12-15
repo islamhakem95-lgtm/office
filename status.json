@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-15T08:42:27+02:00",
- "generated_at_epoch": 1797316947,
+ "generated_at": "2026-12-15T08:57:35+02:00",
+ "generated_at_epoch": 1797317855,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One lead closed, no action needed from you. The \"Secondary PE Teacher, Al Ain\" post that appears on aggregators under Teaching Nomad (tracker 1303) is not one he can apply to: Teaching Nomad's own UAE intake page, which is what the Al Ain ad is a copy of, requires a passport from the USA, UK,…",
+   "last_epoch": 1797317683,
+   "last_activity_epoch": 1797317691,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
+   "track": "masters",
+   "state": "working",
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": "Dec 15 morning check complete. Student dashboard's message box is empty. Similarity form remains a blank request form with no request/result/status/percentage/download. Student result page displays only the term 2025-2026, second semester, first round, without results. No portal notice, council…",
+   "last_epoch": 1797317549,
+   "last_activity_epoch": 1797317552,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -20,20 +48,6 @@
    "last_epoch": 1797314476,
    "last_activity_epoch": 1797314478,
    "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Submitted: Physical Education Teacher, Bateen World Academy (Aldar Education), Abu Dhabi, AY 2027/2028. Aldar job 3328, apply by 31 January 2027. What the site said: the form ended on \"You're all set, Eslam!\" and the post now appears under Active Job Applications on his Aldar profile. Tracker row…",
-   "last_epoch": 1797310662,
-   "last_activity_epoch": 1797315527,
-   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -148,20 +162,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "Dec 14 portal check completed. First read after login hung; recovered on the same tab, no form data was changed. Student dashboard message box remains empty. Similarity form is still blank and shows no request/result/status/percentage/download. Student result page only shows 2025-2026, second…",
-   "last_epoch": 1797231296,
-   "last_activity_epoch": 1797231300,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
