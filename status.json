@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T22:05:36+02:00",
- "generated_at_epoch": 1797365136,
+ "generated_at": "2026-12-15T22:20:46+02:00",
+ "generated_at_epoch": 1797366046,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 13,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -18,7 +18,7 @@
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "فحصت تاني دلوقتي (10:04 مساءً). مفيش حاجة جديدة بعد 6:17 مساءً — اللي وصله هو نفس رسالة Sara Bazzan/Humanloop، مفيش حاجة تانية. الدليل: - الإشعارات: أحدث إشعار عنده لسه هو نفسه اللي كان موجود الساعة 6:44 (منشور من Penta Consulting، دلوقتي مكتوب عليه \"4h\"). مفيش أي إشعار رسالة أو InMail أحدث من كده.…",
    "last_epoch": 1797365084,
-   "last_activity_epoch": 1797365091,
+   "last_activity_epoch": 1797366010,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
@@ -56,7 +56,7 @@
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": "Bio: two lines for him to pick from, exact wording below. I have not touched the bio. Option 1, no delivery at all (91 characters): صيدليات الدكتورة هديل — أدوية ومستحضرات تجميل ومستلزمات البيت. اسأل الصيدلي عن اللي يناسبك. Option 2, mentions delivery without promising it (100 characters): صيدليات…",
    "last_epoch": 1797364056,
@@ -70,7 +70,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "تشخيصك كان صح في الجزء الأول، ووصلت لحل للرفع، بس الفورم نفسه لسه بيرفض. اللي اكتشفته: 1. upload-file العادي بيحط الملف في input لكن الـwidget بتاع SuccessFactors مش بيشوفه، فالخانة تبان متملية وما بتترفعش. ده سبب الفشل اللي شفناه قبل كده. 2. اللي بيشتغل فعلاً: أرفع الملف بـupload-file، أقرا…",
    "last_epoch": 1797363988,
