@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T05:10:13+02:00",
- "generated_at_epoch": 1797304213,
+ "generated_at": "2026-12-15T05:25:23+02:00",
+ "generated_at_epoch": 1797305123,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,11 +10,25 @@
  },
  "agents": [
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
+   "last_epoch": 1797286985,
+   "last_activity_epoch": 1797304931,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Remote tier opened, first application done and it is a real dollar-paying one. Coalition Technologies, Remote Office Assistant, worldwide remote, posting says $35.3k-$52k a year, full time. Applied through the employer's own ATS (TestedRecruits, the link the posting gives), confirmation page ref…",
    "last_epoch": 1797303615,
@@ -49,20 +63,6 @@
    "last_activity_epoch": 1797291625,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
-   "last_epoch": 1797286985,
-   "last_activity_epoch": 1797301328,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
