@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-15T21:05:06+02:00",
- "generated_at_epoch": 1797361506,
+ "generated_at": "2026-12-15T21:20:14+02:00",
+ "generated_at_epoch": 1797362414,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 1,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "مفهوم، ومطبّق على طول: - LinkedIn ممنوع عندي، مسجّل في تعليمات الباص إن حد تاني شغال عليه. - التوسيع بقى على البوردات المتخصصة (إداري/أوبريشنز/مكتب/HR في الخليج) وصفحات التوظيف للجروبات الكبيرة اللي سمّيتها. - قاعدة الفورم الميت: أول مرة ألاقي الوظيفة من غير فورم أو بتحول لموقع الشركة، بتتسجل…",
+   "last_epoch": 1797362106,
+   "last_activity_epoch": 1797362395,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "An interview invitation came in, so this is an instant alert. Humanloop, Call Center Representative (donor outreach and fundraising), the remote role he applied to today through the WithJJ portal. The shape of it: a 10 to 15 minute introductory conversation with \"JJ\", which is an AI interviewer,…",
    "last_epoch": 1797360693,
@@ -28,7 +42,7 @@
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "اتصلح — Version 404 / build 400 أول حاجة: ما قدرتش أتأكد إذا كان 84115713 موجود في كتالوج الفرع. حاولت أقرا الشيت من ناحية جوجل شيتس ورجع 403 (الحساب المتوصل مالوش صلاحية على الشيت؛ البرنامج بيقراه بحساب اسلام جوه Apps Script). فمش هقولك موجود ولا مش موجود — ده محتاج يتشاف من الشيت نفسه. بس لقيت 5…",
    "last_epoch": 1797360635,
@@ -36,34 +50,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
-   "last_epoch": 1797336935,
-   "last_activity_epoch": 1797360906,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "باص 8:00: 10 تقديم و9 تسقيبات، الصفوف 2119-2137. كله بيت.كوم Easy Apply. أحسن اللي اتقدّم: 2128 Business Enhancers - Executive Assistant، الدوحة، 10,920-14,560 ريال قطري (أعلى راتب في الدفعة، وإداري/مكتب تنفيذي وده بالظبط مجاله). 2119 Shape restaurant - Operations Manager، 7,345-11,018 درهم. 2123…",
-   "last_epoch": 1797358124,
-   "last_activity_epoch": 1797358126,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -134,6 +120,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
+   "last_epoch": 1797336935,
+   "last_activity_epoch": 1797360906,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
