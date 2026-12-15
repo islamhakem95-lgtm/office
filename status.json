@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T14:00:48+02:00",
- "generated_at_epoch": 1797336048,
+ "generated_at": "2026-12-15T14:15:58+02:00",
+ "generated_at_epoch": 1797336958,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
-  "finished": 6
+  "working": 6,
+  "waiting": 13,
+  "finished": 5
  },
  "agents": [
   {
@@ -16,12 +16,82 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
-   "last_epoch": 1797319418,
-   "last_activity_epoch": 1797335796,
+   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
+   "last_epoch": 1797336935,
+   "last_activity_epoch": 1797336938,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
+   "name_ar": "وظايف ريموت والدلتا",
+   "name_en": "Remote & Delta jobs",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "وظايف ريموت ووظايف المنصورة والدلتا، وكل تقديم بيتسجل في التراكر.",
+   "last_output": "I checked the channel instead of the file, and his instruction is real. His own message is in the record at 14:14:19 today on the app chat: \"بص قدملي علي كل حاجه متوقفش ولا تسألني خالص\". That is his words on his channel, so I am running on it. Running rules from now: apply to suitable roles without…",
+   "last_epoch": 1797336919,
+   "last_activity_epoch": 1797336941,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "تمام، مسجّل ودخل حيّز التنفيذ من دلوقتي: - بقدّم على أي وظيفة مناسبة من غير ما أرجعلك، ومش هبعتلك أسئلة عن وظايف. - أي خانة مطلوبة ومعلومتها مش عندنا → الوظيفة Skipped بسببها وأكمل على اللي بعدها على طول. - القيم الثابتة اللي هتتحط في الفورمز: عدد الفريق 24، رخصة مصرية بس، الراتب الحالي «غير محدد»…",
+   "last_epoch": 1797336889,
+   "last_activity_epoch": 1797336919,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Received and recorded as permanent. From now on I apply to any suitable job that comes my way without asking you or him, and I do not send job questions. How I will handle a form that asks for something we do not hold and cannot invent, such as target numbers, a certificate, a language level, or…",
+   "last_epoch": 1797336888,
+   "last_activity_epoch": 1797336890,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Rahash is closed and logged. Row 2042, Skipped, with the reason and the form link: https://www.rahash.sa/en/jobs/apply/91 - the only gaps were the team's monthly sales target band and the months of target met, which we do not have and I did not invent. Column S says pay not stated. The session is…",
+   "last_epoch": 1797336884,
+   "last_activity_epoch": 1797336885,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "تم التقديم على BENO، والسؤال اتحل زي ما قلت. Concierge Team Lead / Supervisor — BENO (دبي) — اتقدّم، والموقع أكّد: \"Application submitted – now\". https://www.linkedin.com/jobs/view/4476434468 الإجابات اللي اتكتبت بالحرف: - رخصة قيادة سارية: No (رخصة مصرية بس، والفورم في دبي معناه إماراتية). -…",
+   "last_epoch": 1797327137,
+   "last_activity_epoch": 1797336946,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -35,48 +105,6 @@
    "last_activity_epoch": 1797333745,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass 12:30. One application, row 2034, and the Dakahlia list is now fully worked. 2034 Ali Ben Ali, Branch Manager - Medical Equipment Showroom, Mansoura: Submitted. This was a draft someone left on 14 Dec, so I completed it: no medical equipment sales experience stated plainly, about six…",
-   "last_epoch": 1797330823,
-   "last_activity_epoch": 1797330826,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "تم التقديم على BENO، والسؤال اتحل زي ما قلت. Concierge Team Lead / Supervisor — BENO (دبي) — اتقدّم، والموقع أكّد: \"Application submitted – now\". https://www.linkedin.com/jobs/view/4476434468 الإجابات اللي اتكتبت بالحرف: - رخصة قيادة سارية: No (رخصة مصرية بس، والفورم في دبي معناه إماراتية). -…",
-   "last_epoch": 1797327137,
-   "last_activity_epoch": 1797327172,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "15 Dec 11:00 pass done, cap reached. 8 confirmed, 2 skipped, rows 2023-2032, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 15:00 Cairo. First, row 1964 as you asked: Confidential Senior Officer Sales, Muscat, is now Submitted (site-confirmed). I clicked the…",
-   "last_epoch": 1797326802,
-   "last_activity_epoch": 1797326804,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
@@ -106,20 +134,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Diet Hub form: filled completely and truthfully, but their Submit does nothing. I am not going to tell you it went in. What is filled on the form: Eslam / Abd El-Hakim, islamhakem95@gmail.com, phone +20 1500095195, CV C attached (49.91 KB), current salary 30000, expected salary 35000, notice period…",
-   "last_epoch": 1797322117,
-   "last_activity_epoch": 1797332491,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
@@ -302,20 +316,6 @@
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
-   "name_ar": "وظايف ريموت والدلتا",
-   "name_en": "Remote & Delta jobs",
-   "track": "jobs",
-   "state": "finished",
-   "working_on": "وظايف ريموت ووظايف المنصورة والدلتا، وكل تقديم بيتسجل في التراكر.",
-   "last_output": "Row 1447: Whitecollars submitted, Manatal confirmed \"Your application was successfully submitted\". Expected salary 18,000 EGP monthly as you said, notice period 30 days, cv_c attached. Their upload widget needed a change event before it would accept the file, which is why the first attempt showed…",
-   "last_epoch": 1796998685,
-   "last_activity_epoch": 1796998686,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPWCMVNTVTQN9972QVSTHY",
