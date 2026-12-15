@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T23:06:11+02:00",
- "generated_at_epoch": 1797368771,
+ "generated_at": "2026-12-15T23:21:20+02:00",
+ "generated_at_epoch": 1797369680,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "تشخيصك كان صح في الجزء الأول، ووصلت لحل للرفع، بس الفورم نفسه لسه بيرفض. اللي اكتشفته: 1. upload-file العادي بيحط الملف في input لكن الـwidget بتاع SuccessFactors مش بيشوفه، فالخانة تبان متملية وما بتترفعش. ده سبب الفشل اللي شفناه قبل كده. 2. اللي بيشتغل فعلاً: أرفع الملف بـupload-file، أقرا…",
-   "last_epoch": 1797363988,
-   "last_activity_epoch": 1797368707,
+   "last_output": "Bayt HR batch finished. 15 listings worked, tracker rows 2177-2191. 8 submitted (Bayt Easy Apply, CV on file): - HR & Government Relations Officer - Dubai (2177) - مسؤول الموارد البشرية والشؤون الإدارية - Riyadh (2178) - HR & Administration Officer - Jezoor General Trading, Dammam (2179) -…",
+   "last_epoch": 1797368842,
+   "last_activity_epoch": 1797368843,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -28,11 +28,11 @@
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "اتبعتت. الرسالة وصلت لـ Mohamed Lashen الساعة 10:30 مساءً. config-h فتح صفحة الرسائل فورًا (عكس config-b)، وفتحت المحادثة معاه وكتبت النص بالحرف زي ما هو موافق عليه وبعتّ. المحادثة دلوقتي بتقول: \"Mohamed Lashen 10:30 PM — You: وعليكم السلام ورحمة الله، أستاذ محمد...\" والنص ظاهر كامل في الترد…",
    "last_epoch": 1797366632,
-   "last_activity_epoch": 1797366634,
+   "last_activity_epoch": 1797369668,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
