@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T01:07:41+02:00",
- "generated_at_epoch": 1797376061,
+ "generated_at": "2026-12-16T01:22:33+02:00",
+ "generated_at_epoch": 1797376953,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 4,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "التصدير جاهز، مرفق: arak_items_export_2026-12-16.csv — 2,073 صف، UTF-8، والأعمدة: set, name, name_en, official, barcode, branch, price, qty, unit, status, category. 1. التقسيم: branch_catalogue 1,477 (الفروع التلاتة: هديل الجديده 524 · هديل 771 · عبدالقادر 182) · medicines 217 · shortage 379 (صفوف…",
-   "last_epoch": 1797375940,
-   "last_activity_epoch": 1797375951,
+   "last_output": "ضغط «جهّز الطلبية» فعلاً على النسخة الجديدة. اللي في الشيت دلوقتي: 1. سجل النشاط فيه «تجهيز طلبيات» الساعة 01:10:46 (بتوقيت القاهرة) — بعد ما نزّلت نسخة الدفعات (409) بـ5 دقايق. يعني أول ضغطة حقيقية كانت على النسخة اللي بتقسّم الإضافة. 2. الناتج: مخزنين · 27 صنف · 3,803.18 ج.م. المسودتين اتحفظوا:…",
+   "last_epoch": 1797376697,
+   "last_activity_epoch": 1797376943,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
@@ -30,9 +30,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
-   "last_output": "Started on the enrichment build. One thing I need from the build agent to test against his real data (everything else I can source myself): An export of his item names as CSV, one row per item: item name exactly as he types it, branch, barcode if the row has one, and any official name/price already…",
-   "last_epoch": 1797375642,
-   "last_activity_epoch": 1797376045,
+   "last_output": "Correction to the numbers in my last message, plus better files. I found a parsing bug while checking a random sample of matches, fixed it, and re-ran the full set. The bug: in names like \"Augmentin 1000 mg Tab\" the matcher read the 1000 as a pack of 1000 tablets, so it settled for a name-only…",
+   "last_epoch": 1797376336,
+   "last_activity_epoch": 1797376378,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
@@ -49,6 +49,20 @@
    "last_activity_epoch": 1797375795,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797376930,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -134,20 +148,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797373330,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
