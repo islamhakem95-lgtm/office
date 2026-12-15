@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T04:09:38+02:00",
- "generated_at_epoch": 1797300578,
+ "generated_at": "2026-12-15T04:24:46+02:00",
+ "generated_at_epoch": 1797301486,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,40 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "اتعملت كلها. النسخة 392 (بناء 387)، شغالة على /exec وعلى web.app، والكاش v38. 1) الجلسة بقت تفضل مسجلة: التوكن بيتجدد مع كل استخدام (sliding) بدل ما ينتهي بعد 30 يوم من إصداره. الحاجة الوحيدة اللي بتنهيها: إنه يعمل خروج بنفسه، أو ميستخدمش البرنامج 30 يوم متواصلين (سقف أمان). الجلسة محفوظة في…",
-   "last_epoch": 1797298216,
-   "last_activity_epoch": 1797300539,
+   "last_output": "تقرير شغل الليل — 3 فيرجنات، كلها على /exec وعلى web.app. النسخة 393 (بناء 388) — شاشة البيع افتراضي + مصدر السعر - البرنامج بقى يفتح على شاشة البيع (الكاشير) بدل تقرير المبيعات. - السعر بقى: آخر سعر اتباع بيه نفس الصنف في نفس الفرع، ولو مفيش، سعر الكتالوج وعليه شارة «مش مؤكد». اللي بيكتب السعر…",
+   "last_epoch": 1797300713,
+   "last_activity_epoch": 1797300715,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
   },
   {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
+   "last_epoch": 1797286985,
+   "last_activity_epoch": 1797301328,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
-   "last_epoch": 1797267178,
-   "last_activity_epoch": 1797299989,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 3
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
+   "last_epoch": 1797267541,
+   "last_activity_epoch": 1797301399,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -63,20 +77,6 @@
    "last_activity_epoch": 1797291625,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
-   "last_epoch": 1797286985,
-   "last_activity_epoch": 1797297728,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -108,18 +108,18 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
-   "last_epoch": 1797267541,
-   "last_activity_epoch": 1797295980,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
+   "last_epoch": 1797267178,
+   "last_activity_epoch": 1797299989,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
