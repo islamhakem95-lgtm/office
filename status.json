@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-15T23:51:38+02:00",
- "generated_at_epoch": 1797371498,
+ "generated_at": "2026-12-16T00:06:47+02:00",
+ "generated_at_epoch": 1797372407,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "اتصلح — Version 406 / build 402 1. كل قوايم الكارت بقى فيها اختيار فاضي «— اختر —»، ومش بيتحفظ أي اختيار هو ماختارهوش. جربت: فتحت كارت صنف جديد من غير ما ألمس أي قايمة ودوست «حفظ الكارت» — الحقول المحفوظة طلعت فاضية تماماً (مفيش محلي ولا نشط ولا دواء). 2. الحقول اللي ليها قيمة فعلاً بتظهر زي ما هي،…",
+   "last_epoch": 1797372298,
+   "last_activity_epoch": 1797372301,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Al-Noor: found and used a third route. Both school addresses are dead as you saw, so I went to the organisation that runs the school. Indian Islamic Centre Abu Dhabi founded Al Noor Indian Islamic School in 1986 and still runs it; its own current site (iicabudhabi.org/contact-us/) publishes…",
+   "last_epoch": 1797365031,
+   "last_activity_epoch": 1797371742,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -36,20 +64,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Al-Noor: found and used a third route. Both school addresses are dead as you saw, so I went to the organisation that runs the school. Indian Islamic Centre Abu Dhabi founded Al Noor Indian Islamic School in 1986 and still runs it; its own current site (iicabudhabi.org/contact-us/) publishes…",
-   "last_epoch": 1797365031,
-   "last_activity_epoch": 1797366473,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -92,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "اتصلح — Version 404 / build 400 أول حاجة: ما قدرتش أتأكد إذا كان 84115713 موجود في كتالوج الفرع. حاولت أقرا الشيت من ناحية جوجل شيتس ورجع 403 (الحساب المتوصل مالوش صلاحية على الشيت؛ البرنامج بيقراه بحساب اسلام جوه Apps Script). فمش هقولك موجود ولا مش موجود — ده محتاج يتشاف من الشيت نفسه. بس لقيت 5…",
-   "last_epoch": 1797360635,
-   "last_activity_epoch": 1797360639,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
