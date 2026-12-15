@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T22:20:46+02:00",
- "generated_at_epoch": 1797366046,
+ "generated_at": "2026-12-15T22:35:54+02:00",
+ "generated_at_epoch": 1797366954,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,10 +16,10 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "فحصت تاني دلوقتي (10:04 مساءً). مفيش حاجة جديدة بعد 6:17 مساءً — اللي وصله هو نفس رسالة Sara Bazzan/Humanloop، مفيش حاجة تانية. الدليل: - الإشعارات: أحدث إشعار عنده لسه هو نفسه اللي كان موجود الساعة 6:44 (منشور من Penta Consulting، دلوقتي مكتوب عليه \"4h\"). مفيش أي إشعار رسالة أو InMail أحدث من كده.…",
-   "last_epoch": 1797365084,
-   "last_activity_epoch": 1797366010,
-   "wakes": 1,
+   "last_output": "اتبعتت. الرسالة وصلت لـ Mohamed Lashen الساعة 10:30 مساءً. config-h فتح صفحة الرسائل فورًا (عكس config-b)، وفتحت المحادثة معاه وكتبت النص بالحرف زي ما هو موافق عليه وبعتّ. المحادثة دلوقتي بتقول: \"Mohamed Lashen 10:30 PM — You: وعليكم السلام ورحمة الله، أستاذ محمد...\" والنص ظاهر كامل في الترد…",
+   "last_epoch": 1797366632,
+   "last_activity_epoch": 1797366634,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
   },
@@ -32,17 +32,31 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Al-Noor: found and used a third route. Both school addresses are dead as you saw, so I went to the organisation that runs the school. Indian Islamic Centre Abu Dhabi founded Al Noor Indian Islamic School in 1986 and still runs it; its own current site (iicabudhabi.org/contact-us/) publishes…",
    "last_epoch": 1797365031,
-   "last_activity_epoch": 1797365032,
+   "last_activity_epoch": 1797366473,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797366132,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
    "name_en": "Inbox replies",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
    "last_output": "Interview invitation, and it needs him personally. Humanloop, Call Center Representative: \"You're invited to interview\". It is a 10-15 minute introductory conversation with an AI interviewer, available any time in the next 72 hours, from jj@withjj.com at 20:50 Cairo tonight. What it demands, so he…",
    "last_epoch": 1797364980,
@@ -120,20 +134,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797362533,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
