@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T16:32:19+02:00",
- "generated_at_epoch": 1797345139,
+ "generated_at": "2026-12-15T16:47:28+02:00",
+ "generated_at_epoch": 1797346048,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -9,6 +9,20 @@
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "العدّاد اتصلح — Version 401 / build 397 1. اللي كان بيحصل: العدّاد «5 صنف» كان بيجمع الكميات مش عدد السطور — 4 + 1 = 5. كان بيعدّ الوحدات اللي في السلة، مش الأصناف. 2. بقى بيعدّ سطور السلة نفسها: صنفين = «2 صنف». الصورة المرفقة نفس الاختبار: سطرين، كمية 4 وكمية 1، العدّاد «2 صنف»، والإجمالي 142.25…",
+   "last_epoch": 1797345798,
+   "last_activity_epoch": 1797345801,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -38,20 +52,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "طلب اسلام الأخير نزل لايف: Version 398 / build 394 — تكتب الاسم + الجرعة + عدد الأقراص والباقي بيقترح لوحده. 1. في تاب الأدوية بقى فوق فيه سطر سريع: «اسم الصنف» + «الجرعة» + «عدد» + زرار «اقترح الباقي». تكتب التلاتة وتدوس، الصنف يتضاف ويتفتح كارتّه مليان اقتراحات. 2. اللي بيتقترح منين: الشركة…",
-   "last_epoch": 1797344946,
-   "last_activity_epoch": 1797344950,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
@@ -66,17 +66,17 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
+   "name_ar": "فولبرايت وإنفينيتي",
+   "name_en": "Fulbright & Infinite Sports",
+   "track": "masters",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
-   "last_epoch": 1797331672,
-   "last_activity_epoch": 1797344533,
-   "wakes": 3,
-   "subscriptions": 0,
+   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
+   "last_output": "Fulbright Commission, first thing this morning: Bassant (Assistant Programs Officer) replied at 09:28 Cairo to my Friday question about the field classification, and instead of answering in writing she asked for his phone number \"to better assist you\". I replied in the same thread at 09:28 with his…",
+   "last_epoch": 1797146934,
+   "last_activity_epoch": 1797345733,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
   },
   {
@@ -105,6 +105,20 @@
    "last_activity_epoch": 1797343313,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
+   "last_epoch": 1797331672,
+   "last_activity_epoch": 1797344533,
+   "wakes": 3,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -204,20 +218,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
-   "name_ar": "فولبرايت وإنفينيتي",
-   "name_en": "Fulbright & Infinite Sports",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
-   "last_output": "Fulbright Commission, first thing this morning: Bassant (Assistant Programs Officer) replied at 09:28 Cairo to my Friday question about the field classification, and instead of answering in writing she asked for his phone number \"to better assist you\". I replied in the same thread at 09:28 with his…",
-   "last_epoch": 1797146934,
-   "last_activity_epoch": 1797259381,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
