@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T03:39:20+02:00",
- "generated_at_epoch": 1797298760,
+ "generated_at": "2026-12-15T03:54:29+02:00",
+ "generated_at_epoch": 1797299669,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 0,
+  "waiting": 19,
   "finished": 6
  },
  "agents": [
@@ -14,7 +14,7 @@
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "اتعملت كلها. النسخة 392 (بناء 387)، شغالة على /exec وعلى web.app، والكاش v38. 1) الجلسة بقت تفضل مسجلة: التوكن بيتجدد مع كل استخدام (sliding) بدل ما ينتهي بعد 30 يوم من إصداره. الحاجة الوحيدة اللي بتنهيها: إنه يعمل خروج بنفسه، أو ميستخدمش البرنامج 30 يوم متواصلين (سقف أمان). الجلسة محفوظة في…",
    "last_epoch": 1797298216,
@@ -28,7 +28,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass 03:25, follow-ups this time. No new school addresses were left to approach, so I worked the stale applications instead. Three follow-ups delivered, one address is dead. 662 Bloom American Private School, PE Teacher applied 8 Dec: follow-up sent to admissions@bais.ae, no bounce. 663 Royal…",
    "last_epoch": 1797298121,
@@ -36,20 +36,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
-   "last_epoch": 1797286985,
-   "last_activity_epoch": 1797297728,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -63,6 +49,20 @@
    "last_activity_epoch": 1797291625,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
+   "last_epoch": 1797286985,
+   "last_activity_epoch": 1797297728,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
