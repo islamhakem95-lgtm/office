@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-15T15:16:58+02:00",
- "generated_at_epoch": 1797340618,
+ "generated_at": "2026-12-15T15:32:00+02:00",
+ "generated_at_epoch": 1797341520,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 6,
+  "waiting": 13,
   "finished": 6
  },
  "agents": [
-  {
-   "id": "agent-01M9WXH06RX1TBTXD4AGMB8BA4",
-   "name_ar": "كارت الصنف في أراك",
-   "name_en": "Arak item card spec",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيحدّد كل خانة في كارت الصنف جوّه أراك: الاسم، السعر، الباركود، التصنيف، وإزاي الإدخال يفضل سريع.",
-   "last_output": null,
-   "last_epoch": 1797340581,
-   "last_activity_epoch": 1797340608,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -30,12 +16,40 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تصحيح رقم صغير في رسالتي اللي فاتت عن الدفعة التانية: قلت 14 مطابقة قوية + 2 مقترح — ده كان غلط، وكان فيه مطابقتين خطرين (معطر جو فريدا شيكادى و عود اتحسبوا مطابقة لـ«معطر جو روز اير اسود» وده صنف تاني). بعد ما شدّدت الشرط (الاسم لازم يطابق بالكامل، ومفيش كلمة زيادة أو ناقصة): 7 مطابقة قوية + 7…",
-   "last_epoch": 1797340124,
-   "last_activity_epoch": 1797340604,
+   "last_output": "المرحلة 1 من كارت الصنف — الحالة: 1. البناء 390 جاهز وعدّى البوابة (99 سكريبت). السكرين المرفق من الهارنس ببيانات تجريبية: وش الكارت = اسم أراك، الاسمين الرسميين، الشركة، العبوة، وحدة البيع، سعر البيع في الفرع، وتحتها «تفاصيل أكتر (59 حقل)» مقسّمة على الـ8 أقسام. 2. مش نازل لايف لسه: محاولة النشر…",
+   "last_epoch": 1797341467,
+   "last_activity_epoch": 1797341506,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "15 Dec 15:00 pass done. 9 confirmed, no skips, rows 2063-2071, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 20:00 Cairo. Submitted: - 2063 Key One Realty LLC - Receptionist and HR Admin - Dubai (the carried one; expected salary 12000 AED, notice Immediate)…",
+   "last_epoch": 1797340985,
+   "last_activity_epoch": 1797340987,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "باص الريموت خلص: 6 تقديمات + 7 تسقيبات، الصفوف 2037-2054 (2042-2046 مش بتوعي، حد تاني كتبهم). اتقدّم: 2037 فزعة الكاف (السعودية) - Operations Manager/Chief of Staff 2038 Goldentex - Sales Operations Specialist، العاشر من رمضان 2047 UTUBooking Egypt - Senior Business Development، ريموت، 14-20 ألف…",
+   "last_epoch": 1797337191,
+   "last_activity_epoch": 1797341513,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -46,10 +60,38 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
    "last_epoch": 1797336935,
-   "last_activity_epoch": 1797339482,
+   "last_activity_epoch": 1797341317,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
+   "last_epoch": 1797331672,
+   "last_activity_epoch": 1797340950,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M9WYCC8GYX9XZ3BQA8X4DR5A",
+   "name_ar": "موك أب كارت الصنف",
+   "name_en": "Arak item card mockup",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرسم شكل كارت الصنف الجديد جوه أراك (دارك، عربي، موبايل) عشان إسلام يشوفه قبل التنفيذ.",
+   "last_output": null,
+   "last_epoch": null,
+   "last_activity_epoch": 1797341508,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -66,20 +108,6 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "باص الريموت خلص: 6 تقديمات + 7 تسقيبات، الصفوف 2037-2054 (2042-2046 مش بتوعي، حد تاني كتبهم). اتقدّم: 2037 فزعة الكاف (السعودية) - Operations Manager/Chief of Staff 2038 Goldentex - Sales Operations Specialist، العاشر من رمضان 2047 UTUBooking Egypt - Senior Business Development، ريموت، 14-20 ألف…",
-   "last_epoch": 1797337191,
-   "last_activity_epoch": 1797337193,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
    "name_en": "Inbox replies",
@@ -91,34 +119,6 @@
    "last_activity_epoch": 1797336890,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Rahash is closed and logged. Row 2042, Skipped, with the reason and the form link: https://www.rahash.sa/en/jobs/apply/91 - the only gaps were the team's monthly sales target band and the months of target met, which we do not have and I did not invent. Column S says pay not stated. The session is…",
-   "last_epoch": 1797336884,
-   "last_activity_epoch": 1797336885,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
-   "last_epoch": 1797331672,
-   "last_activity_epoch": 1797337331,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
