@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T17:48:04+02:00",
- "generated_at_epoch": 1797349684,
+ "generated_at": "2026-12-15T18:03:13+02:00",
+ "generated_at_epoch": 1797350593,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -18,7 +18,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
    "last_epoch": 1797336935,
-   "last_activity_epoch": 1797348707,
+   "last_activity_epoch": 1797350555,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
