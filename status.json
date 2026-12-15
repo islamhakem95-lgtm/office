@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T21:35:18+02:00",
- "generated_at_epoch": 1797363318,
+ "generated_at": "2026-12-15T21:50:26+02:00",
+ "generated_at_epoch": 1797364226,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -9,6 +9,34 @@
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "Bio: two lines for him to pick from, exact wording below. I have not touched the bio. Option 1, no delivery at all (91 characters): صيدليات الدكتورة هديل — أدوية ومستحضرات تجميل ومستلزمات البيت. اسأل الصيدلي عن اللي يناسبك. Option 2, mentions delivery without promising it (100 characters): صيدليات…",
+   "last_epoch": 1797364056,
+   "last_activity_epoch": 1797364066,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "تشخيصك كان صح في الجزء الأول، ووصلت لحل للرفع، بس الفورم نفسه لسه بيرفض. اللي اكتشفته: 1. upload-file العادي بيحط الملف في input لكن الـwidget بتاع SuccessFactors مش بيشوفه، فالخانة تبان متملية وما بتترفعش. ده سبب الفشل اللي شفناه قبل كده. 2. اللي بيشتغل فعلاً: أرفع الملف بـupload-file، أقرا…",
+   "last_epoch": 1797363988,
+   "last_activity_epoch": 1797363989,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -22,34 +50,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "الرقم مش قابل للتعديل على البورتال، فمشيت على الخيار التاني وبعتّ تصحيح. التفاصيل: 1. دخلت تاني على حساب المرشح بتاع DAMAC (بالكود اللي على جيميله)، وفتحت البروفايل. مفيش أي تعديل متاح: الصفحة فيها MY APPLICATIONS و INFO AND ALERTS بس، والقائمة فيها Sign Out لوحده. مفيش قسم contact details ولا زرار…",
-   "last_epoch": 1797363018,
-   "last_activity_epoch": 1797363309,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797362533,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -80,20 +80,6 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Queue cleaned up, one correction to my last message. The blood-pressure card was queued twice: the plan's original copy sat on Thu 17 Dec, 6:30 PM, and mine on Wed 16 Dec, 6:30 PM. I deleted the 17 Dec copy (post ID 1523819069606177, confirmed \"December 17 at 6:30 PM\" in its details before…",
-   "last_epoch": 1797354542,
-   "last_activity_epoch": 1797354573,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
@@ -120,6 +106,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797362533,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
