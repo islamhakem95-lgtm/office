@@ -1,14 +1,70 @@
 {
- "generated_at": "2026-12-15T15:46:52+02:00",
- "generated_at_epoch": 1797342412,
+ "generated_at": "2026-12-15T16:02:02+02:00",
+ "generated_at_epoch": 1797343322,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
-  "finished": 6
+  "working": 5,
+  "waiting": 14,
+  "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "تقرير 15 ديسمبر 15:54 (شوط الـ15:35) تقديم جديد: Senior Client Advisor — Trafalgar، الرياض (منشورة إمبارح، mid career 3+ سنين). Bayt Easy Apply، والموقع أكّد \"Your application has been submitted\". https://www.bayt.com/en/saudi-arabia/jobs/senior-client-advisor-5518728/ الشيت: صف 2081. اللي اتخطّى…",
+   "last_epoch": 1797342846,
+   "last_activity_epoch": 1797342847,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "مسجّل ومطبّق: - أي وظيفة بتطلب تسجيل صوتي بتتسجل Skipped - بانتظار التسجيل، وأكمل غيرها على طول. مش هسجل صوت بديل ومش هستخدم TTS. - الصفوف اللي كانت متسجلة قبل قراره (2048 Larix، 2051 VOIS، 2079 Exab، 2080 Etisalat) عدّلت نص السبب فيها للنص الجديد، فلو التسجيل وصل تقدر تلاقيهم بالجملة دي وتفتحهم…",
+   "last_epoch": 1797342541,
+   "last_activity_epoch": 1797342542,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Recorded: any application that needs a voice recording is marked \"Skipped — waiting for the recording\" and I move to the next one. No substitute voice, no TTS, and nothing goes out with a recording he has not heard first. It is in my state file next to the apply-to-everything rule. If a…",
+   "last_epoch": 1797342529,
+   "last_activity_epoch": 1797343313,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
+   "name_ar": "وظايف ريموت والدلتا",
+   "name_en": "Remote & Delta jobs",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "وظايف ريموت ووظايف المنصورة والدلتا، وكل تقديم بيتسجل في التراكر.",
+   "last_output": "Recorded: a voice recording must be his own voice, heard by him before anything is sent. Until he sends it, any job that requires a voice recording goes in the tracker as \"Skipped — awaiting the recording\" and I move on. I will not record a substitute voice and will not use TTS. Nothing already…",
+   "last_epoch": 1797342526,
+   "last_activity_epoch": 1797342527,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -18,38 +74,10 @@
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "المرحلة 1 نزلت لايف: Version 395 / build 391. 1. على /exec و web.app الاتنين نسخة 391، وservice worker بقى v41. السكرين المرفق من الهارنس (بيانات تجريبية) وفيه وش الكارت + «تفاصيل أكتر» مفتوحة. 2. وش الكارت: اسم أراك، الاسمين الرسميين، الشركة، العبوة، وحدة البيع، سعر البيع في الفرع (آخر بيع في…",
    "last_epoch": 1797341967,
-   "last_activity_epoch": 1797341972,
+   "last_activity_epoch": 1797343312,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "باص 3:30 خلص: 4 تقديمات و5 تسقيبات، الصفوف 2072-2080. اتقدّم: 2072 Sales Manager أدوات لاصقة وشرائط OPP - منصورة، hybrid. معلنة 45-60 ألف جنيه + عمولة وبدل سيارة، لكن طالبة 12-15 سنة وهو قدّم بثمانية سنينه الحقيقية. أجوبته: موافق على الهجين في منصورة، المتوقع 35,000، الإخطار 20 يوم. 2073 Zahi…",
-   "last_epoch": 1797341822,
-   "last_activity_epoch": 1797341824,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
-   "last_epoch": 1797336935,
-   "last_activity_epoch": 1797341317,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -66,32 +94,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "تمام، سجّلت التعليمات الجديدة والقيم الجديدة (فريق 24، رخصة مصرية بس، الحالي «غير محدد»/30000، المتوقع 35,000 جنيه مصر و11,000–12,000 درهم الإمارات، إخطار 20 يوم، إنجليزي good/professional). مش هبعتلك أسئلة عن وظايف تاني — أي خانة ملهاش إجابة حقيقية تتسجل Skipped وأكمل. شوط الساعة 2:15 (بعد…",
-   "last_epoch": 1797337469,
-   "last_activity_epoch": 1797337470,
-   "wakes": 1,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
+   "last_epoch": 1797336935,
+   "last_activity_epoch": 1797341317,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Received and recorded as permanent. From now on I apply to any suitable job that comes my way without asking you or him, and I do not send job questions. How I will handle a form that asks for something we do not hold and cannot invent, such as target numbers, a certificate, a language level, or…",
-   "last_epoch": 1797336888,
-   "last_activity_epoch": 1797336890,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
+   "todo_count": 5
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -260,20 +274,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
-  },
-  {
-   "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
-   "name_ar": "وظايف ريموت والدلتا",
-   "name_en": "Remote & Delta jobs",
-   "track": "jobs",
-   "state": "finished",
-   "working_on": "وظايف ريموت ووظايف المنصورة والدلتا، وكل تقديم بيتسجل في التراكر.",
-   "last_output": "Got it, reverted: default \"Mansoura, Dakahlia\"; when a form forces a street field, \"El Gomhoreya Street, Mansoura\" because that is his own choice; Kom El-Derby never. Viatris stays exactly as submitted, I will not touch that account, and the tracker note on row 2062 now reads the same way. Nothing…",
-   "last_epoch": 1797338405,
-   "last_activity_epoch": 1797338439,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M9TDC5M7DBF3F0T9JFBHSVFF",
