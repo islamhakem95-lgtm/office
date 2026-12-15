@@ -1,42 +1,14 @@
 {
- "generated_at": "2026-12-15T06:41:16+02:00",
- "generated_at_epoch": 1797309676,
+ "generated_at": "2026-12-15T06:56:25+02:00",
+ "generated_at_epoch": 1797310585,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 18,
   "finished": 6
  },
  "agents": [
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "مفهوم ومقفول: حساب khloudyassen1234@gmail.com مش حسابه، ومش هفتحه ولا أقدّم أو أسجّل منه تاني. Credit Wellness سايبه خلاص. Delta pass done, three applications completed and confirmed on Wuzzuf, tracker rows 1995-1997. 1995 OPPO Egypt, Sales Representative (OPPO Advisor), Mall of Mansoura. Expected…",
-   "last_epoch": 1797309319,
-   "last_activity_epoch": 1797309320,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
-   "last_epoch": 1797286985,
-   "last_activity_epoch": 1797308528,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -44,10 +16,24 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
-   "last_epoch": 1797267541,
-   "last_activity_epoch": 1797309621,
+   "last_output": "New Aldar post found this morning and I am part-way through applying: Physical Education Teacher, Bateen World Academy, AY 2027/2028 (Aldar job 3328, apply by 31 Jan 2027). The ad asks for a Bachelor's in the subject with PGCE or another teacher qualification, so it is the same footing as the other…",
+   "last_epoch": 1797309880,
+   "last_activity_epoch": 1797310557,
    "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "مفهوم ومقفول: حساب khloudyassen1234@gmail.com مش حسابه، ومش هفتحه ولا أقدّم أو أسجّل منه تاني. Credit Wellness سايبه خلاص. Delta pass done, three applications completed and confirmed on Wuzzuf, tracker rows 1995-1997. 1995 OPPO Egypt, Sales Representative (OPPO Advisor), Mall of Mansoura. Expected…",
+   "last_epoch": 1797309319,
+   "last_activity_epoch": 1797309320,
+   "wakes": 8,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -77,6 +63,20 @@
    "last_activity_epoch": 1797291625,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
+   "last_epoch": 1797286985,
+   "last_activity_epoch": 1797308528,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
