@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-15T10:58:47+02:00",
- "generated_at_epoch": 1797325127,
+ "generated_at": "2026-12-15T11:13:57+02:00",
+ "generated_at_epoch": 1797326037,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass 11:00, rows 2019-2022. One application, one skip, two that would not go through. 2019 OPPO Egypt, Store Manager at Mall of Mansoura: Submitted. A title step up in his own city, one question only, expected salary, answered 18,000 EGP. Wuzzuf confirms Application Successful. 2020 Concept…",
+   "last_epoch": 1797325496,
+   "last_activity_epoch": 1797325498,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
    "last_output": "This duplicate 10:00 wake is already covered. The live todo says you sent the email summary at 10:02 and Gulf jobs at 10:08 and 10:15; your latest instruction also said not to repeat the summary. I am sending nothing further.",
    "last_epoch": 1797324157,
@@ -22,20 +36,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
-   "last_epoch": 1797319418,
-   "last_activity_epoch": 1797324743,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -122,16 +122,16 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Daily follow-up check 09:00: nothing due today, 0 follow-ups sent. The 7-9 Dec batch was already followed up last night (rows 656, 662, 663, 735), and the large 13-15 Dec batch only reaches its seven-day mark on 20-22 Dec.",
-   "last_epoch": 1797320007,
-   "last_activity_epoch": 1797320009,
-   "wakes": 7,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
+   "last_epoch": 1797319418,
+   "last_activity_epoch": 1797324743,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
   },
