@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T00:06:47+02:00",
- "generated_at_epoch": 1797372407,
+ "generated_at": "2026-12-16T00:21:56+02:00",
+ "generated_at_epoch": 1797373316,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,26 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "اتصلح — Version 406 / build 402 1. كل قوايم الكارت بقى فيها اختيار فاضي «— اختر —»، ومش بيتحفظ أي اختيار هو ماختارهوش. جربت: فتحت كارت صنف جديد من غير ما ألمس أي قايمة ودوست «حفظ الكارت» — الحقول المحفوظة طلعت فاضية تماماً (مفيش محلي ولا نشط ولا دواء). 2. الحقول اللي ليها قيمة فعلاً بتظهر زي ما هي،…",
-   "last_epoch": 1797372298,
-   "last_activity_epoch": 1797372301,
+   "last_output": "اتأكدت من التلاتة. النتيجة: الرابط مش مقفول على حساب اسلام، والميرور بيفتح من غير أي جلسة. يعني سبب «مش بيفتح» مش صلاحيات جوجل. ١. صلاحيات النشر في Apps Script (قرأتها من نافذة الـDeployment الحالية، Version 406): • Execute as: Me (islamhakem95@std.mans.edu.eg) • Who has access: Anyone يعني أي حد…",
+   "last_epoch": 1797372765,
+   "last_activity_epoch": 1797373309,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Al-Noor: found and used a third route. Both school addresses are dead as you saw, so I went to the organisation that runs the school. Indian Islamic Centre Abu Dhabi founded Al Noor Indian Islamic School in 1986 and still runs it; its own current site (iicabudhabi.org/contact-us/) publishes…",
-   "last_epoch": 1797365031,
-   "last_activity_epoch": 1797371742,
-   "wakes": 3,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797373307,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -64,6 +64,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Al-Noor: found and used a third route. Both school addresses are dead as you saw, so I went to the organisation that runs the school. Indian Islamic Centre Abu Dhabi founded Al Noor Indian Islamic School in 1986 and still runs it; its own current site (iicabudhabi.org/contact-us/) publishes…",
+   "last_epoch": 1797365031,
+   "last_activity_epoch": 1797371742,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -120,20 +134,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797369730,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
