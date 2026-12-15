@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T00:37:05+02:00",
- "generated_at_epoch": 1797374225,
+ "generated_at": "2026-12-16T00:52:15+02:00",
+ "generated_at_epoch": 1797375135,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 13,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الاتنين اتعملوا — Version 407 / build 403 ١. «استخدم» مش بيحط القيمة السبب الحقيقي: الاقتراح كان بيتكتب في نسخة الصنف اللي الكارت اتفتح بيها، والكارت بيرجع يجيب الصنف من القايمة تاني عند الرسم — فلو القايمة اتحدثت (مزامنة/حفظ) القيمة تتكتب في نسخة قديمة وتضيع. وكمان معظم المقترحات (التركيز، الشكل،…",
-   "last_epoch": 1797373376,
-   "last_activity_epoch": 1797373380,
+   "last_output": "قاعدة السعر دخلت — Version 409 / build 405 1. السعر في أي اقتراح بقى من الكتالوج بس. سعر النواقص مايتاخدش خالص لو فيه سعر في الكتالوج. 2. لو الصنف مسعّر في أكتر من فرع: فرعه الأول، وبعدين الأحدث تحديثاً في الكتالوج. 3. لو الصنف مالوش سعر في الكتالوج أصلاً، وقتها بس ممكن يبان سعر النواقص (وبيفضل…",
+   "last_epoch": 1797374776,
+   "last_activity_epoch": 1797374779,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
@@ -30,9 +30,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Bayt HR batch finished. 15 listings worked, tracker rows 2177-2191. 8 submitted (Bayt Easy Apply, CV on file): - HR & Government Relations Officer - Dubai (2177) - مسؤول الموارد البشرية والشؤون الإدارية - Riyadh (2178) - HR & Administration Officer - Jezoor General Trading, Dammam (2179) -…",
-   "last_epoch": 1797368842,
-   "last_activity_epoch": 1797374181,
+   "last_output": "Push pass (00:33-00:45). 18 new applications submitted, all on Bayt Easy Apply with the primary CV on file. Tracker rows: - Submitted: 2192-2206 and 2215-2217 (18 rows). Secretary, Executive Assistant, Executive Secretary, Personal Assistant, Bilingual Secretary, HR Coordinator and HR Specialist…",
+   "last_epoch": 1797374699,
+   "last_activity_epoch": 1797374700,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -42,7 +42,7 @@
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "اتبعتت. الرسالة وصلت لـ Mohamed Lashen الساعة 10:30 مساءً. config-h فتح صفحة الرسائل فورًا (عكس config-b)، وفتحت المحادثة معاه وكتبت النص بالحرف زي ما هو موافق عليه وبعتّ. المحادثة دلوقتي بتقول: \"Mohamed Lashen 10:30 PM — You: وعليكم السلام ورحمة الله، أستاذ محمد...\" والنص ظاهر كامل في الترد…",
    "last_epoch": 1797366632,
@@ -56,7 +56,7 @@
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Al-Noor: found and used a third route. Both school addresses are dead as you saw, so I went to the organisation that runs the school. Indian Islamic Centre Abu Dhabi founded Al Noor Indian Islamic School in 1986 and still runs it; its own current site (iicabudhabi.org/contact-us/) publishes…",
    "last_epoch": 1797365031,
@@ -64,20 +64,6 @@
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797373330,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -134,6 +120,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797373330,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
