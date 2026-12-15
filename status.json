@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-15T09:43:03+02:00",
- "generated_at_epoch": 1797320583,
+ "generated_at": "2026-12-15T09:58:13+02:00",
+ "generated_at_epoch": 1797321493,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Daily follow-up check 09:00: nothing due today, 0 follow-ups sent. The 7-9 Dec batch was already followed up last night (rows 656, 662, 663, 735), and the large 13-15 Dec batch only reaches its seven-day mark on 20-22 Dec.",
-   "last_epoch": 1797320007,
-   "last_activity_epoch": 1797320009,
-   "wakes": 7,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for the page, last 24 hours. One real customer thread, and it is closed on our reply. سامح الشبح wrote at 6:53 PM yesterday asking where to find a medicine. I sent the holding line the owner approved, he sent two photos (a Chymex 250 mg blister and a handwritten note saying…",
+   "last_epoch": 1797321247,
+   "last_activity_epoch": 1797321248,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -32,8 +32,36 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
    "last_epoch": 1797319418,
-   "last_activity_epoch": 1797319420,
+   "last_activity_epoch": 1797321059,
    "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "تقرير 14 ديسمبر 22:05 (شوط الـ21:35) تقديمين جداد على نوكري جلف، والاتنين متأكدين من الموقع (\"Already Applied\"): 1. Operations Supervisor (Babysitting/Nanny Services) — Happy Helpers، دبي، منشورة 8 ديسمبر.…",
+   "last_epoch": 1797278583,
+   "last_activity_epoch": 1797321488,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Daily follow-up check 09:00: nothing due today, 0 follow-ups sent. The 7-9 Dec batch was already followed up last night (rows 656, 662, 663, 735), and the large 13-15 Dec batch only reaches its seven-day mark on 20-22 Dec.",
+   "last_epoch": 1797320007,
+   "last_activity_epoch": 1797320009,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -80,20 +108,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
-   "last_epoch": 1797286985,
-   "last_activity_epoch": 1797319334,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
@@ -106,20 +120,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "تقرير 14 ديسمبر 22:05 (شوط الـ21:35) تقديمين جداد على نوكري جلف، والاتنين متأكدين من الموقع (\"Already Applied\"): 1. Operations Supervisor (Babysitting/Nanny Services) — Happy Helpers، دبي، منشورة 8 ديسمبر.…",
-   "last_epoch": 1797278583,
-   "last_activity_epoch": 1797278598,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
