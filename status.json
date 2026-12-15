@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T13:45:25+02:00",
- "generated_at_epoch": 1797335125,
+ "generated_at": "2026-12-15T14:00:48+02:00",
+ "generated_at_epoch": 1797336048,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -18,7 +18,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
    "last_epoch": 1797319418,
-   "last_activity_epoch": 1797333952,
+   "last_activity_epoch": 1797335796,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
