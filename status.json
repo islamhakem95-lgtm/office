@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-15T11:29:05+02:00",
- "generated_at_epoch": 1797326945,
+ "generated_at": "2026-12-15T11:44:13+02:00",
+ "generated_at_epoch": 1797327853,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 14,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "تم التقديم على BENO، والسؤال اتحل زي ما قلت. Concierge Team Lead / Supervisor — BENO (دبي) — اتقدّم، والموقع أكّد: \"Application submitted – now\". https://www.linkedin.com/jobs/view/4476434468 الإجابات اللي اتكتبت بالحرف: - رخصة قيادة سارية: No (رخصة مصرية بس، والفورم في دبي معناه إماراتية). -…",
+   "last_epoch": 1797327137,
+   "last_activity_epoch": 1797327172,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
@@ -21,48 +35,6 @@
    "last_activity_epoch": 1797326804,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "تقرير 15 ديسمبر 10:10 (شوط الصبح) تقديمين اتبعتوا، الاتنين متأكدين من LinkedIn (\"Application submitted – now\"): 1. Operations Manager — شركة Confidential (مجموعة رعاية صحية)، أبوظبي، منشورة إمبارح. https://www.linkedin.com/jobs/view/4499944492 الأسئلة: الراتب الحالي — الخانة أرقام بس فكتبت 30000؛…",
-   "last_epoch": 1797322156,
-   "last_activity_epoch": 1797326941,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Diet Hub form: filled completely and truthfully, but their Submit does nothing. I am not going to tell you it went in. What is filled on the form: Eslam / Abd El-Hakim, islamhakem95@gmail.com, phone +20 1500095195, CV C attached (49.91 KB), current salary 30000, expected salary 35000, notice period…",
-   "last_epoch": 1797322117,
-   "last_activity_epoch": 1797326600,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for the page, last 24 hours. One real customer thread, and it is closed on our reply. سامح الشبح wrote at 6:53 PM yesterday asking where to find a medicine. I sent the holding line the owner approved, he sent two photos (a Chymex 250 mg blister and a handwritten note saying…",
-   "last_epoch": 1797321247,
-   "last_activity_epoch": 1797326553,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -108,6 +80,20 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Diet Hub form: filled completely and truthfully, but their Submit does nothing. I am not going to tell you it went in. What is filled on the form: Eslam / Abd El-Hakim, islamhakem95@gmail.com, phone +20 1500095195, CV C attached (49.91 KB), current salary 30000, expected salary 35000, notice period…",
+   "last_epoch": 1797322117,
+   "last_activity_epoch": 1797326600,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
    "name_ar": "برنامج الماجستير",
    "name_en": "Study program",
@@ -134,6 +120,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for the page, last 24 hours. One real customer thread, and it is closed on our reply. سامح الشبح wrote at 6:53 PM yesterday asking where to find a medicine. I sent the holding line the owner approved, he sent two photos (a Chymex 250 mg blister and a handwritten note saying…",
+   "last_epoch": 1797321247,
+   "last_activity_epoch": 1797326553,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
