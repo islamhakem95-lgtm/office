@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T09:12:46+02:00",
- "generated_at_epoch": 1797318766,
+ "generated_at": "2026-12-15T09:27:56+02:00",
+ "generated_at_epoch": 1797319676,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One lead closed, no action needed from you. The \"Secondary PE Teacher, Al Ain\" post that appears on aggregators under Teaching Nomad (tracker 1303) is not one he can apply to: Teaching Nomad's own UAE intake page, which is what the Al Ain ad is a copy of, requires a passport from the USA, UK,…",
-   "last_epoch": 1797317683,
-   "last_activity_epoch": 1797317691,
+   "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
+   "last_epoch": 1797319418,
+   "last_activity_epoch": 1797319420,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
@@ -30,12 +30,26 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Delta pass, four rows, tracker 2000-2003. Two more applications went through, one skipped on an honest answer, one posting would not open its form. 2000 Aldoly (الدولية للعطور), Digital Marketing Coordinator, Mansoura: Submitted. No screening questions, 67 applicants for the vacancy. 2001 Brandnew,…",
-   "last_epoch": 1797314476,
-   "last_activity_epoch": 1797318752,
-   "wakes": 8,
+   "last_output": "Indian High School follow-up, both parts came back negative, and I want to be exact about it. The email to hridhya.subash@ihsdubai.org bounced. Sent at 09:15 with the PE CV, addressed to her by name, and the reply was 550 5.4.1 Recipient address rejected: Access denied from their Exchange server.…",
+   "last_epoch": 1797319117,
+   "last_activity_epoch": 1797319119,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
+   "last_epoch": 1797286985,
+   "last_activity_epoch": 1797319334,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -77,20 +91,6 @@
    "last_activity_epoch": 1797291625,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
-   "last_epoch": 1797286985,
-   "last_activity_epoch": 1797315733,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
