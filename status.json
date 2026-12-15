@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T08:57:35+02:00",
- "generated_at_epoch": 1797317855,
+ "generated_at": "2026-12-15T09:12:46+02:00",
+ "generated_at_epoch": 1797318766,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -24,11 +24,25 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Delta pass, four rows, tracker 2000-2003. Two more applications went through, one skipped on an honest answer, one posting would not open its form. 2000 Aldoly (الدولية للعطور), Digital Marketing Coordinator, Mansoura: Submitted. No screening questions, 67 applicants for the vacancy. 2001 Brandnew,…",
+   "last_epoch": 1797314476,
+   "last_activity_epoch": 1797318752,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
    "track": "masters",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
    "last_output": "Dec 15 morning check complete. Student dashboard's message box is empty. Similarity form remains a blank request form with no request/result/status/percentage/download. Student result page displays only the term 2025-2026, second semester, first round, without results. No portal notice, council…",
    "last_epoch": 1797317549,
@@ -36,20 +50,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Delta pass, four rows, tracker 2000-2003. Two more applications went through, one skipped on an honest answer, one posting would not open its form. 2000 Aldoly (الدولية للعطور), Digital Marketing Coordinator, Mansoura: Submitted. No screening questions, 67 applicants for the vacancy. 2001 Brandnew,…",
-   "last_epoch": 1797314476,
-   "last_activity_epoch": 1797314478,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
