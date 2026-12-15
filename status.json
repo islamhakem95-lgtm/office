@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-15T20:49:56+02:00",
- "generated_at_epoch": 1797360596,
+ "generated_at": "2026-12-15T21:05:06+02:00",
+ "generated_at_epoch": 1797361506,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "An interview invitation came in, so this is an instant alert. Humanloop, Call Center Representative (donor outreach and fundraising), the remote role he applied to today through the WithJJ portal. The shape of it: a 10 to 15 minute introductory conversation with \"JJ\", which is an AI interviewer,…",
+   "last_epoch": 1797360693,
+   "last_activity_epoch": 1797360695,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -16,9 +30,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "آخر مكان من الأربعة خلص — Version 403 / build 399 (كارت الصنف من صفوف شاشة التوزيع) 1. في «تقسيم تلقائي» و«أفضل توزيع» و«بالترتيب»: الضغط على اسم أي صنف بيفتح كارت الصنف. 2. رجوع لمكانك: بعد ما تقفل الكارت (حفظ أو إلغاء) شاشة التقسيم ترجع زي ما كانت. اتأكدت من ده في الهارنس: فتحت التقسيم → ضغطت صنف…",
-   "last_epoch": 1797354069,
-   "last_activity_epoch": 1797360583,
+   "last_output": "اتصلح — Version 404 / build 400 أول حاجة: ما قدرتش أتأكد إذا كان 84115713 موجود في كتالوج الفرع. حاولت أقرا الشيت من ناحية جوجل شيتس ورجع 403 (الحساب المتوصل مالوش صلاحية على الشيت؛ البرنامج بيقراه بحساب اسلام جوه Apps Script). فمش هقولك موجود ولا مش موجود — ده محتاج يتشاف من الشيت نفسه. بس لقيت 5…",
+   "last_epoch": 1797360635,
+   "last_activity_epoch": 1797360639,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
@@ -32,24 +46,10 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
    "last_epoch": 1797336935,
-   "last_activity_epoch": 1797359777,
+   "last_activity_epoch": 1797360906,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "15 Dec 20:00 pass done. 8 confirmed, 1 skipped, rows 2138-2146, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 16 Dec 11:00 Cairo. Submitted: - 2138 Confidential - Executive Secretary - Abu Dhabi - 2139 Soul Senses Spa & Wellness - Accountant - Dubai (modal:…",
-   "last_epoch": 1797359071,
-   "last_activity_epoch": 1797359072,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
