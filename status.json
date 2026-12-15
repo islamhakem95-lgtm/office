@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-15T12:29:41+02:00",
- "generated_at_epoch": 1797330581,
+ "generated_at": "2026-12-15T12:44:49+02:00",
+ "generated_at_epoch": 1797331489,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass 12:30. One application, row 2034, and the Dakahlia list is now fully worked. 2034 Ali Ben Ali, Branch Manager - Medical Equipment Showroom, Mansoura: Submitted. This was a draft someone left on 14 Dec, so I completed it: no medical equipment sales experience stated plainly, about six…",
+   "last_epoch": 1797330823,
+   "last_activity_epoch": 1797330826,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -18,8 +32,8 @@
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "Morning summary for the page, last 24 hours. One real customer thread, and it is closed on our reply. سامح الشبح wrote at 6:53 PM yesterday asking where to find a medicine. I sent the holding line the owner approved, he sent two photos (a Chymex 250 mg blister and a handwritten note saying…",
    "last_epoch": 1797321247,
-   "last_activity_epoch": 1797330142,
-   "wakes": 3,
+   "last_activity_epoch": 1797331446,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
   },
@@ -64,20 +78,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass 11:00, rows 2019-2022. One application, one skip, two that would not go through. 2019 OPPO Egypt, Store Manager at Mall of Mansoura: Submitted. A title step up in his own city, one question only, expected salary, answered 18,000 EGP. Wuzzuf confirms Application Successful. 2020 Concept…",
-   "last_epoch": 1797325496,
-   "last_activity_epoch": 1797325498,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
