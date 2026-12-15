@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T16:47:28+02:00",
- "generated_at_epoch": 1797346048,
+ "generated_at": "2026-12-15T17:02:38+02:00",
+ "generated_at_epoch": 1797346958,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 13,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -32,24 +32,10 @@
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "تمام، row 765 مسيبها زي ما هي. قريتها للتأكيد بس: Rejected بالإيميل 1a27a1b0461ed5c6، ومفيش عليها أي متابعة مني (أعمدة P وQ فاضية)، وRejected = رد، فمش هبعتلهم متابعة ولا هلمس الصف.",
    "last_epoch": 1797344958,
-   "last_activity_epoch": 1797344959,
+   "last_activity_epoch": 1797346906,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Row 765 is marked. Status Rejected, notes: \"Rejected 15 Dec 2026. Rejection email id 1a27a1b0461ed5c6 (FARFETCH Talent Acquisition, sent via Lever, subject: Your application to the role of Customer Service Advisor (English Speaker) - Cairo at FARFETCH). Plain rejection: high volume of applications,…",
-   "last_epoch": 1797344949,
-   "last_activity_epoch": 1797344950,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -60,21 +46,21 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
    "last_epoch": 1797336935,
-   "last_activity_epoch": 1797345001,
+   "last_activity_epoch": 1797346877,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
   },
   {
-   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
-   "name_ar": "فولبرايت وإنفينيتي",
-   "name_en": "Fulbright & Infinite Sports",
-   "track": "masters",
-   "state": "working",
-   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
-   "last_output": "Fulbright Commission, first thing this morning: Bassant (Assistant Programs Officer) replied at 09:28 Cairo to my Friday question about the field classification, and instead of answering in writing she asked for his phone number \"to better assist you\". I replied in the same thread at 09:28 with his…",
-   "last_epoch": 1797146934,
-   "last_activity_epoch": 1797345733,
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Row 765 is marked. Status Rejected, notes: \"Rejected 15 Dec 2026. Rejection email id 1a27a1b0461ed5c6 (FARFETCH Talent Acquisition, sent via Lever, subject: Your application to the role of Customer Service Advisor (English Speaker) - Cairo at FARFETCH). Plain rejection: high volume of applications,…",
+   "last_epoch": 1797344949,
+   "last_activity_epoch": 1797344950,
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
@@ -218,6 +204,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
+   "name_ar": "فولبرايت وإنفينيتي",
+   "name_en": "Fulbright & Infinite Sports",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
+   "last_output": "Fulbright Commission, first thing this morning: Bassant (Assistant Programs Officer) replied at 09:28 Cairo to my Friday question about the field classification, and instead of answering in writing she asked for his phone number \"to better assist you\". I replied in the same thread at 09:28 with his…",
+   "last_epoch": 1797146934,
+   "last_activity_epoch": 1797345733,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
