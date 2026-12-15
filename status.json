@@ -1,14 +1,56 @@
 {
- "generated_at": "2026-12-15T18:33:30+02:00",
- "generated_at_epoch": 1797352410,
+ "generated_at": "2026-12-15T18:48:38+02:00",
+ "generated_at_epoch": 1797353318,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 6,
+  "waiting": 12,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "اتقدّم — Humanloop Call Center Representative (من لينك Sara Bazzan). البوابة أكّدت: \"Submitted — Thank you, Eslam Abd El-Hakim … Received At 12/15/2026, 6:47:03 PM\"، والإيميل islamhakem95@gmail.com، والسيرة 1-cv_c-b60221b1.pdf (cv_c). الشروط اللي في الإعلان: - مكان العمل: Remote — مكتوب \"Workplace:…",
+   "last_epoch": 1797353261,
+   "last_activity_epoch": 1797353263,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "Drip piece 4, for the 19:00 slot. No ask. --- الرد الرابع: Why do you want to work here? صفحة واحدة، ٨ دقايق في اليوم. النص: \"I want to work in a company that serves customers every day and measures service with numbers, because that is where I am strong. I read about your company, and I see the…",
+   "last_epoch": 1797352876,
+   "last_activity_epoch": 1797352891,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797352767,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -16,9 +58,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "باص 5:00: 8 تقديمات و4 تسقيبات، الصفوف 2082-2093. وُزّف خلص فعلياً: قوائم الريموت والسعودية والدقهلية والدول التانية ما اتغيرتش من باص 3:30، والوظيفة الجديدة الوحيدة كانت: 2082 Inforise Computer - Managing Director/CEO Secretary، المنامة، ريموت (60-90 دينار بحريني). فنقلت على بيت.كوم (Bayt) وفيه…",
-   "last_epoch": 1797347326,
-   "last_activity_epoch": 1797352386,
+   "last_output": "باص 6:30: 16 تقديم و7 تسقيبات، الصفوف 2095-2117. كله على بيت.كوم Easy Apply، يعني ضغطة واحدة بالـCV المخزّن من غير أي فورم. أحسن اللي اتقدّم: 2106 KAFAAT RECRUITMENT - CEO Office Manager، المنطقة الشرقية، 5,625-7,500 ريال. 2105 مدير الشؤون الإدارية والموارد البشرية، الرياض (مستوى مدير). 2097 amnco…",
+   "last_epoch": 1797352744,
+   "last_activity_epoch": 1797352746,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -38,18 +80,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
-   "last_epoch": 1797331672,
-   "last_activity_epoch": 1797351734,
-   "wakes": 3,
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "14 Dec evening check: both cards live, one each, no duplicates. 17 group shares sent as the page. No checkpoint. Posts: - 12:30 dry-hands card https://www.facebook.com/100078021998153/posts/1213100341300688/ - 6:30pm antibiotic card https://www.facebook.com/100078021998153/posts/1213431871267535/…",
+   "last_epoch": 1797279377,
+   "last_activity_epoch": 1797353251,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 4
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -80,20 +122,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "تقرير 15 ديسمبر 15:54 (شوط الـ15:35) تقديم جديد: Senior Client Advisor — Trafalgar، الرياض (منشورة إمبارح، mid career 3+ سنين). Bayt Easy Apply، والموقع أكّد \"Your application has been submitted\". https://www.bayt.com/en/saudi-arabia/jobs/senior-client-advisor-5518728/ الشيت: صف 2081. اللي اتخطّى…",
-   "last_epoch": 1797342846,
-   "last_activity_epoch": 1797342847,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
    "name_en": "Inbox replies",
@@ -120,20 +148,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Picks for 12-15. 1) \"مدير خدمة العملاء وعمليات الأعمال — Maseera، دبي. إدارة تسليم الخدمة والعمليات اليومية وقيادة الفريق وتحسين رضا العملاء وتطوير الإجراءات. مطلوب ٥ لـ٨ سنين خبرة في خدمة العملاء أو العمليات أو إدارة الأعمال. الراتب من ١٨٠ لـ٢٦٠ ألف درهم في السنة. اللينك:…",
-   "last_epoch": 1797322532,
-   "last_activity_epoch": 1797322533,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
@@ -176,20 +190,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "14 Dec evening check: both cards live, one each, no duplicates. 17 group shares sent as the page. No checkpoint. Posts: - 12:30 dry-hands card https://www.facebook.com/100078021998153/posts/1213100341300688/ - 6:30pm antibiotic card https://www.facebook.com/100078021998153/posts/1213431871267535/…",
-   "last_epoch": 1797279377,
-   "last_activity_epoch": 1797279382,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
