@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T15:32:00+02:00",
- "generated_at_epoch": 1797341520,
+ "generated_at": "2026-12-15T15:46:52+02:00",
+ "generated_at_epoch": 1797342412,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 6,
-  "waiting": 13,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "المرحلة 1 من كارت الصنف — الحالة: 1. البناء 390 جاهز وعدّى البوابة (99 سكريبت). السكرين المرفق من الهارنس ببيانات تجريبية: وش الكارت = اسم أراك، الاسمين الرسميين، الشركة، العبوة، وحدة البيع، سعر البيع في الفرع، وتحتها «تفاصيل أكتر (59 حقل)» مقسّمة على الـ8 أقسام. 2. مش نازل لايف لسه: محاولة النشر…",
-   "last_epoch": 1797341467,
-   "last_activity_epoch": 1797341506,
+   "last_output": "المرحلة 1 نزلت لايف: Version 395 / build 391. 1. على /exec و web.app الاتنين نسخة 391، وservice worker بقى v41. السكرين المرفق من الهارنس (بيانات تجريبية) وفيه وش الكارت + «تفاصيل أكتر» مفتوحة. 2. وش الكارت: اسم أراك، الاسمين الرسميين، الشركة، العبوة، وحدة البيع، سعر البيع في الفرع (آخر بيع في…",
+   "last_epoch": 1797341967,
+   "last_activity_epoch": 1797341972,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "15 Dec 15:00 pass done. 9 confirmed, no skips, rows 2063-2071, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 20:00 Cairo. Submitted: - 2063 Key One Realty LLC - Receptionist and HR Admin - Dubai (the carried one; expected salary 12000 AED, notice Immediate)…",
-   "last_epoch": 1797340985,
-   "last_activity_epoch": 1797340987,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -44,9 +30,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "باص الريموت خلص: 6 تقديمات + 7 تسقيبات، الصفوف 2037-2054 (2042-2046 مش بتوعي، حد تاني كتبهم). اتقدّم: 2037 فزعة الكاف (السعودية) - Operations Manager/Chief of Staff 2038 Goldentex - Sales Operations Specialist، العاشر من رمضان 2047 UTUBooking Egypt - Senior Business Development، ريموت، 14-20 ألف…",
-   "last_epoch": 1797337191,
-   "last_activity_epoch": 1797341513,
+   "last_output": "باص 3:30 خلص: 4 تقديمات و5 تسقيبات، الصفوف 2072-2080. اتقدّم: 2072 Sales Manager أدوات لاصقة وشرائط OPP - منصورة، hybrid. معلنة 45-60 ألف جنيه + عمولة وبدل سيارة، لكن طالبة 12-15 سنة وهو قدّم بثمانية سنينه الحقيقية. أجوبته: موافق على الهجين في منصورة، المتوقع 35,000، الإخطار 20 يوم. 2073 Zahi…",
+   "last_epoch": 1797341822,
+   "last_activity_epoch": 1797341824,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -66,32 +52,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
-   "last_epoch": 1797331672,
-   "last_activity_epoch": 1797340950,
-   "wakes": 3,
-   "subscriptions": 0,
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "15 Dec 15:00 pass done. 9 confirmed, no skips, rows 2063-2071, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 20:00 Cairo. Submitted: - 2063 Key One Realty LLC - Receptionist and HR Admin - Dubai (the carried one; expected salary 12000 AED, notice Immediate)…",
+   "last_epoch": 1797340985,
+   "last_activity_epoch": 1797340987,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M9WYCC8GYX9XZ3BQA8X4DR5A",
-   "name_ar": "موك أب كارت الصنف",
-   "name_en": "Arak item card mockup",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرسم شكل كارت الصنف الجديد جوه أراك (دارك، عربي، موبايل) عشان إسلام يشوفه قبل التنفيذ.",
-   "last_output": null,
-   "last_epoch": null,
-   "last_activity_epoch": 1797341508,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -119,6 +91,20 @@
    "last_activity_epoch": 1797336890,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
+   "last_epoch": 1797331672,
+   "last_activity_epoch": 1797340950,
+   "wakes": 3,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
