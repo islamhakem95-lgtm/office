@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T12:59:58+02:00",
- "generated_at_epoch": 1797332398,
+ "generated_at": "2026-12-15T13:15:07+02:00",
+ "generated_at_epoch": 1797333307,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,17 +10,17 @@
  },
  "agents": [
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
-   "last_epoch": 1797331672,
-   "last_activity_epoch": 1797331674,
-   "wakes": 2,
-   "subscriptions": 0,
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Diet Hub form: filled completely and truthfully, but their Submit does nothing. I am not going to tell you it went in. What is filled on the form: Eslam / Abd El-Hakim, islamhakem95@gmail.com, phone +20 1500095195, CV C attached (49.91 KB), current salary 30000, expected salary 35000, notice period…",
+   "last_epoch": 1797322117,
+   "last_activity_epoch": 1797332491,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
   },
   {
@@ -36,6 +36,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
+   "last_epoch": 1797331672,
+   "last_activity_epoch": 1797331674,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -106,20 +120,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Diet Hub form: filled completely and truthfully, but their Submit does nothing. I am not going to tell you it went in. What is filled on the form: Eslam / Abd El-Hakim, islamhakem95@gmail.com, phone +20 1500095195, CV C attached (49.91 KB), current salary 30000, expected salary 35000, notice period…",
-   "last_epoch": 1797322117,
-   "last_activity_epoch": 1797326600,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
