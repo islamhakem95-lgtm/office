@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-15T15:01:26+02:00",
- "generated_at_epoch": 1797339686,
+ "generated_at": "2026-12-15T15:16:58+02:00",
+ "generated_at_epoch": 1797340618,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M9WXH06RX1TBTXD4AGMB8BA4",
+   "name_ar": "كارت الصنف في أراك",
+   "name_en": "Arak item card spec",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيحدّد كل خانة في كارت الصنف جوّه أراك: الاسم، السعر، الباركود، التصنيف، وإزاي الإدخال يفضل سريع.",
+   "last_output": null,
+   "last_epoch": 1797340581,
+   "last_activity_epoch": 1797340608,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "تصحيح رقم صغير في رسالتي اللي فاتت عن الدفعة التانية: قلت 14 مطابقة قوية + 2 مقترح — ده كان غلط، وكان فيه مطابقتين خطرين (معطر جو فريدا شيكادى و عود اتحسبوا مطابقة لـ«معطر جو روز اير اسود» وده صنف تاني). بعد ما شدّدت الشرط (الاسم لازم يطابق بالكامل، ومفيش كلمة زيادة أو ناقصة): 7 مطابقة قوية + 7…",
+   "last_epoch": 1797340124,
+   "last_activity_epoch": 1797340604,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -162,20 +190,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تقرير شغل الليل — 3 فيرجنات، كلها على /exec وعلى web.app. النسخة 393 (بناء 388) — شاشة البيع افتراضي + مصدر السعر - البرنامج بقى يفتح على شاشة البيع (الكاشير) بدل تقرير المبيعات. - السعر بقى: آخر سعر اتباع بيه نفس الصنف في نفس الفرع، ولو مفيش، سعر الكتالوج وعليه شارة «مش مؤكد». اللي بيكتب السعر…",
-   "last_epoch": 1797300713,
-   "last_activity_epoch": 1797300715,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
