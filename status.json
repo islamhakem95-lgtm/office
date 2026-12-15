@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-15T06:26:06+02:00",
- "generated_at_epoch": 1797308766,
+ "generated_at": "2026-12-15T06:41:16+02:00",
+ "generated_at_epoch": 1797309676,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "مفهوم ومقفول: حساب khloudyassen1234@gmail.com مش حسابه، ومش هفتحه ولا أقدّم أو أسجّل منه تاني. Credit Wellness سايبه خلاص. Delta pass done, three applications completed and confirmed on Wuzzuf, tracker rows 1995-1997. 1995 OPPO Egypt, Sales Representative (OPPO Advisor), Mall of Mansoura. Expected…",
+   "last_epoch": 1797309319,
+   "last_activity_epoch": 1797309320,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -32,22 +46,8 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
    "last_epoch": 1797267541,
-   "last_activity_epoch": 1797308763,
+   "last_activity_epoch": 1797309621,
    "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Remote tier opened, first application done and it is a real dollar-paying one. Coalition Technologies, Remote Office Assistant, worldwide remote, posting says $35.3k-$52k a year, full time. Applied through the employer's own ATS (TestedRecruits, the link the posting gives), confirmation page ref…",
-   "last_epoch": 1797303615,
-   "last_activity_epoch": 1797303619,
-   "wakes": 8,
    "subscriptions": 0,
    "todo_count": 5
   },
