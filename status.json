@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-15T12:44:49+02:00",
- "generated_at_epoch": 1797331489,
+ "generated_at": "2026-12-15T12:59:58+02:00",
+ "generated_at_epoch": 1797332398,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass 12:30. One application, row 2034, and the Dakahlia list is now fully worked. 2034 Ali Ben Ali, Branch Manager - Medical Equipment Showroom, Mansoura: Submitted. This was a draft someone left on 14 Dec, so I completed it: no medical equipment sales experience stated plainly, about six…",
-   "last_epoch": 1797330823,
-   "last_activity_epoch": 1797330826,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -30,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for the page, last 24 hours. One real customer thread, and it is closed on our reply. سامح الشبح wrote at 6:53 PM yesterday asking where to find a medicine. I sent the holding line the owner approved, he sent two photos (a Chymex 250 mg blister and a handwritten note saying…",
-   "last_epoch": 1797321247,
-   "last_activity_epoch": 1797331446,
+   "last_output": "Today's 12:30 card is out and shared: \"القشرة والهرش بيزيدوا في الشتا لسببين...\" - Page story plus 14 groups, as the Page, no added caption, no warnings. Two groups that worked yesterday did not appear in the share picker today: أهل كوم الدربى and الناس فى المنصورة. I checked أهل كوم الدربى…",
+   "last_epoch": 1797331672,
+   "last_activity_epoch": 1797331674,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
@@ -46,8 +32,22 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
    "last_epoch": 1797319418,
-   "last_activity_epoch": 1797330321,
+   "last_activity_epoch": 1797332139,
    "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Push pass 12:30. One application, row 2034, and the Dakahlia list is now fully worked. 2034 Ali Ben Ali, Branch Manager - Medical Equipment Showroom, Mansoura: Submitted. This was a draft someone left on 14 Dec, so I completed it: no medical equipment sales experience stated plainly, about six…",
+   "last_epoch": 1797330823,
+   "last_activity_epoch": 1797330826,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
