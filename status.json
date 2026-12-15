@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-15T17:02:38+02:00",
- "generated_at_epoch": 1797346958,
+ "generated_at": "2026-12-15T17:17:46+02:00",
+ "generated_at_epoch": 1797347866,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "العدّاد اتصلح — Version 401 / build 397 1. اللي كان بيحصل: العدّاد «5 صنف» كان بيجمع الكميات مش عدد السطور — 4 + 1 = 5. كان بيعدّ الوحدات اللي في السلة، مش الأصناف. 2. بقى بيعدّ سطور السلة نفسها: صنفين = «2 صنف». الصورة المرفقة نفس الاختبار: سطرين، كمية 4 وكمية 1، العدّاد «2 صنف»، والإجمالي 142.25…",
-   "last_epoch": 1797345798,
-   "last_activity_epoch": 1797345801,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -30,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "تمام، row 765 مسيبها زي ما هي. قريتها للتأكيد بس: Rejected بالإيميل 1a27a1b0461ed5c6، ومفيش عليها أي متابعة مني (أعمدة P وQ فاضية)، وRejected = رد، فمش هبعتلهم متابعة ولا هلمس الصف.",
-   "last_epoch": 1797344958,
-   "last_activity_epoch": 1797346906,
+   "last_output": "باص 5:00: 8 تقديمات و4 تسقيبات، الصفوف 2082-2093. وُزّف خلص فعلياً: قوائم الريموت والسعودية والدقهلية والدول التانية ما اتغيرتش من باص 3:30، والوظيفة الجديدة الوحيدة كانت: 2082 Inforise Computer - Managing Director/CEO Secretary، المنامة، ريموت (60-90 دينار بحريني). فنقلت على بيت.كوم (Bayt) وفيه…",
+   "last_epoch": 1797347326,
+   "last_activity_epoch": 1797347334,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -50,6 +36,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "العدّاد اتصلح — Version 401 / build 397 1. اللي كان بيحصل: العدّاد «5 صنف» كان بيجمع الكميات مش عدد السطور — 4 + 1 = 5. كان بيعدّ الوحدات اللي في السلة، مش الأصناف. 2. بقى بيعدّ سطور السلة نفسها: صنفين = «2 صنف». الصورة المرفقة نفس الاختبار: سطرين، كمية 4 وكمية 1، العدّاد «2 صنف»، والإجمالي 142.25…",
+   "last_epoch": 1797345798,
+   "last_activity_epoch": 1797345801,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
