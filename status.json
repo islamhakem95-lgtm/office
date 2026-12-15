@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-15T14:46:19+02:00",
- "generated_at_epoch": 1797338779,
+ "generated_at": "2026-12-15T15:01:26+02:00",
+ "generated_at_epoch": 1797339686,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
+  "working": 1,
   "waiting": 17,
-  "finished": 5
+  "finished": 6
  },
  "agents": [
-  {
-   "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
-   "name_ar": "وظايف ريموت والدلتا",
-   "name_en": "Remote & Delta jobs",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "وظايف ريموت ووظايف المنصورة والدلتا، وكل تقديم بيتسجل في التراكر.",
-   "last_output": "Got it, reverted: default \"Mansoura, Dakahlia\"; when a form forces a street field, \"El Gomhoreya Street, Mansoura\" because that is his own choice; Kom El-Derby never. Viatris stays exactly as submitted, I will not touch that account, and the tracker note on row 2062 now reads the same way. Nothing…",
-   "last_epoch": 1797338405,
-   "last_activity_epoch": 1797338439,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -32,7 +18,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
    "last_epoch": 1797336935,
-   "last_activity_epoch": 1797337639,
+   "last_activity_epoch": 1797339482,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
@@ -274,6 +260,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
+   "name_ar": "وظايف ريموت والدلتا",
+   "name_en": "Remote & Delta jobs",
+   "track": "jobs",
+   "state": "finished",
+   "working_on": "وظايف ريموت ووظايف المنصورة والدلتا، وكل تقديم بيتسجل في التراكر.",
+   "last_output": "Got it, reverted: default \"Mansoura, Dakahlia\"; when a form forces a street field, \"El Gomhoreya Street, Mansoura\" because that is his own choice; Kom El-Derby never. Viatris stays exactly as submitted, I will not touch that account, and the tracker note on row 2062 now reads the same way. Nothing…",
+   "last_epoch": 1797338405,
+   "last_activity_epoch": 1797338439,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M9TDC5M7DBF3F0T9JFBHSVFF",
