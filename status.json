@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T10:43:38+02:00",
- "generated_at_epoch": 1797324218,
+ "generated_at": "2026-12-15T10:58:47+02:00",
+ "generated_at_epoch": 1797325127,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
@@ -22,6 +22,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
+   "last_epoch": 1797319418,
+   "last_activity_epoch": 1797324743,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -118,20 +132,6 @@
    "last_epoch": 1797320007,
    "last_activity_epoch": 1797320009,
    "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Everything that does not need his decision is ready. Nothing has been sent to the school. The package, sitting as an unsent Gmail draft on his account, threaded on the school's email, addressed to sharene.alcid@saissharjah.com, subject \"Re: Mr. Eslam Abd El-Hakim - PE Teacher\". Draft link:…",
-   "last_epoch": 1797319418,
-   "last_activity_epoch": 1797322895,
-   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
   },
