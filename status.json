@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T19:03:47+02:00",
- "generated_at_epoch": 1797354227,
+ "generated_at": "2026-12-15T19:18:58+02:00",
+ "generated_at_epoch": 1797355138,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Scheduled: the free blood-pressure card (set_service.jpg) for Wed 16 Dec, 6:30 PM. Facebook confirmed it: \"Your post is scheduled\", and the post preview in the confirmation showed the card with \"Dec 16, 2026, 6:30 PM\". The Planner now shows it in the Wed 16 column as \"in ٢٣ hours\". Caption as…",
-   "last_epoch": 1797354105,
-   "last_activity_epoch": 1797354198,
+   "last_output": "Queue cleaned up, one correction to my last message. The blood-pressure card was queued twice: the plan's original copy sat on Thu 17 Dec, 6:30 PM, and mine on Wed 16 Dec, 6:30 PM. I deleted the 17 Dec copy (post ID 1523819069606177, confirmed \"December 17 at 6:30 PM\" in its details before…",
+   "last_epoch": 1797354542,
+   "last_activity_epoch": 1797354573,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
@@ -38,20 +38,6 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "اتقدّم — Humanloop Call Center Representative (من لينك Sara Bazzan). البوابة أكّدت: \"Submitted — Thank you, Eslam Abd El-Hakim … Received At 12/15/2026, 6:47:03 PM\"، والإيميل islamhakem95@gmail.com، والسيرة 1-cv_c-b60221b1.pdf (cv_c). الشروط اللي في الإعلان: - مكان العمل: Remote — مكتوب \"Workplace:…",
-   "last_epoch": 1797353261,
-   "last_activity_epoch": 1797353263,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
    "name_en": "Inbox replies",
@@ -64,6 +50,34 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
+   "last_epoch": 1797336935,
+   "last_activity_epoch": 1797354241,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "اتقدّم — Humanloop Call Center Representative (من لينك Sara Bazzan). البوابة أكّدت: \"Submitted — Thank you, Eslam Abd El-Hakim … Received At 12/15/2026, 6:47:03 PM\"، والإيميل islamhakem95@gmail.com، والسيرة 1-cv_c-b60221b1.pdf (cv_c). الشروط اللي في الإعلان: - مكان العمل: Remote — مكتوب \"Workplace:…",
+   "last_epoch": 1797353261,
+   "last_activity_epoch": 1797353263,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -120,20 +134,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
-   "last_epoch": 1797336935,
-   "last_activity_epoch": 1797352399,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
