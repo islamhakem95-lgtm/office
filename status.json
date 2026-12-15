@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T02:38:44+02:00",
- "generated_at_epoch": 1797295124,
+ "generated_at": "2026-12-15T02:53:54+02:00",
+ "generated_at_epoch": 1797296034,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "شاشة البيع (الكاشير) نزلت. build 383 · Version 388. 1. زر 🛒 في الهيدر جنب الخزنة يفتح شاشة «بيع سريع» كاملة الشاشة. 2. بحث واحد: اسم الصنف أو الباركود. لو كتب رقم باركود 6 أرقام أو أكتر بيضيف على طول؛ غير كده بيوري أقرب ٧ أسماء من أصنافه وكتالوجه، واللي اسمه بيبدأ بالكلمة اللي كتبها الأول. 3. جنب…",
-   "last_epoch": 1797292960,
-   "last_activity_epoch": 1797295116,
+   "last_output": "اتنفذت قاعدة التوزيع بالترتيب + أولوية الدولية. النسخة 389 (بناء 384)، شغالة على /exec وعلى arak-pharmacy-chat.web.app، وكاش الـSW اتزود لـv34. 1) المنطق اللي بقى شغال في «🎯 بالترتيب»: - مرحلة 1: الدولية الأول — بتاخد كل الأصناف اللي هي بتوفرها، مش بس لحد الحد الأدنى. - بعدها كل مخزن بالترتيب يوصل…",
+   "last_epoch": 1797295601,
+   "last_activity_epoch": 1797296019,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
-   "last_epoch": 1797286985,
-   "last_activity_epoch": 1797294135,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -46,7 +32,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "A receipt came in that changes one line of our record. Al-Bayan International School in Kuwait (BIS) acknowledged an application at 18:20 EET for \"MS/HS Physical Education Teacher SY2027-2028\": under review, valid for a year, shortlist within two weeks. Our notes had that post down as skipped, so…",
    "last_epoch": 1797267541,
-   "last_activity_epoch": 1797294162,
+   "last_activity_epoch": 1797295980,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
@@ -77,6 +63,20 @@
    "last_activity_epoch": 1797291625,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "اتبعت بالحرف: «إن شاء الله يا أستاذ سامح، أول ما يبقى متوفر هنكلمك على طول.» ظاهر في المحادثة من صفحة الصيدلية، ومفيش أي إضافة مني. كده المحادثة مقفولة على رد لينا لحد ما هو يرد تاني.",
+   "last_epoch": 1797286985,
+   "last_activity_epoch": 1797294135,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
