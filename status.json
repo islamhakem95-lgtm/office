@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T03:54:29+02:00",
- "generated_at_epoch": 1797299669,
+ "generated_at": "2026-12-15T04:09:38+02:00",
+ "generated_at_epoch": 1797300578,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 19,
+  "working": 2,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -14,14 +14,28 @@
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "اتعملت كلها. النسخة 392 (بناء 387)، شغالة على /exec وعلى web.app، والكاش v38. 1) الجلسة بقت تفضل مسجلة: التوكن بيتجدد مع كل استخدام (sliding) بدل ما ينتهي بعد 30 يوم من إصداره. الحاجة الوحيدة اللي بتنهيها: إنه يعمل خروج بنفسه، أو ميستخدمش البرنامج 30 يوم متواصلين (سقف أمان). الجلسة محفوظة في…",
    "last_epoch": 1797298216,
-   "last_activity_epoch": 1797298218,
+   "last_activity_epoch": 1797300539,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
+   "last_epoch": 1797267178,
+   "last_activity_epoch": 1797299989,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 3
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -106,20 +120,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "You are right and I was wrong. I checked it myself: the cbseschool.org page for Middle East International School lists vprincipal@meiskharj.com as its published address. So that stream used a published address and the school left the mailbox dead. That is not a guessed pattern and I should not have…",
-   "last_epoch": 1797267178,
-   "last_activity_epoch": 1797289154,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
