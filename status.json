@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-15T04:55:04+02:00",
- "generated_at_epoch": 1797303304,
+ "generated_at": "2026-12-15T05:10:13+02:00",
+ "generated_at_epoch": 1797304213,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 19,
+  "working": 1,
+  "waiting": 18,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Remote tier opened, first application done and it is a real dollar-paying one. Coalition Technologies, Remote Office Assistant, worldwide remote, posting says $35.3k-$52k a year, full time. Applied through the employer's own ATS (TestedRecruits, the link the posting gives), confirmation page ref…",
+   "last_epoch": 1797303615,
+   "last_activity_epoch": 1797303619,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -22,20 +36,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Push pass 03:25, follow-ups this time. No new school addresses were left to approach, so I worked the stale applications instead. Three follow-ups delivered, one address is dead. 662 Bloom American Private School, PE Teacher applied 8 Dec: follow-up sent to admissions@bais.ae, no bounce. 663 Royal…",
-   "last_epoch": 1797298121,
-   "last_activity_epoch": 1797298122,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
