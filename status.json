@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T20:04:25+02:00",
- "generated_at_epoch": 1797357865,
+ "generated_at": "2026-12-15T20:19:32+02:00",
+ "generated_at_epoch": 1797358772,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "باص 6:30: 16 تقديم و7 تسقيبات، الصفوف 2095-2117. كله على بيت.كوم Easy Apply، يعني ضغطة واحدة بالـCV المخزّن من غير أي فورم. أحسن اللي اتقدّم: 2106 KAFAAT RECRUITMENT - CEO Office Manager، المنطقة الشرقية، 5,625-7,500 ريال. 2105 مدير الشؤون الإدارية والموارد البشرية، الرياض (مستوى مدير). 2097 amnco…",
-   "last_epoch": 1797352744,
-   "last_activity_epoch": 1797357809,
+   "last_output": "باص 8:00: 10 تقديم و9 تسقيبات، الصفوف 2119-2137. كله بيت.كوم Easy Apply. أحسن اللي اتقدّم: 2128 Business Enhancers - Executive Assistant، الدوحة، 10,920-14,560 ريال قطري (أعلى راتب في الدفعة، وإداري/مكتب تنفيذي وده بالظبط مجاله). 2119 Shape restaurant - Operations Manager، 7,345-11,018 درهم. 2123…",
+   "last_epoch": 1797358124,
+   "last_activity_epoch": 1797358126,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -28,14 +28,28 @@
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "This one needs him, and it is good news: Coalition Technologies moved him to the next stage for the Remote Office Assistant role and sent a skills test to sit. Instant alert. What it is: an online skills test on their platform, link below. No deadline is stated in the email. They say the test…",
    "last_epoch": 1797355920,
-   "last_activity_epoch": 1797355922,
+   "last_activity_epoch": 1797358749,
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
+   "last_epoch": 1797336935,
+   "last_activity_epoch": 1797357927,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -120,20 +134,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded: notice period 30 days from now on, as our assumption to confirm at interview. The 20-day figure is out of every future form. The SAIS reply stays untouched as you said.",
-   "last_epoch": 1797336935,
-   "last_activity_epoch": 1797356088,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
