@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T23:35:49+02:00",
- "generated_at_epoch": 1797456949,
+ "generated_at": "2026-12-16T23:50:57+02:00",
+ "generated_at_epoch": 1797457857,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 19,
   "finished": 5
  },
  "agents": [
@@ -18,38 +18,10 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
    "last_epoch": 1797447696,
-   "last_activity_epoch": 1797455844,
+   "last_activity_epoch": 1797457677,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
-   "last_epoch": 1797439436,
-   "last_activity_epoch": 1797456138,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797456515,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -105,6 +77,20 @@
    "last_activity_epoch": 1797445769,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
+   "last_epoch": 1797439436,
+   "last_activity_epoch": 1797456138,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -204,6 +190,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797456515,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
