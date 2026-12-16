@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T18:02:36+02:00",
- "generated_at_epoch": 1797436956,
+ "generated_at": "2026-12-16T18:17:44+02:00",
+ "generated_at_epoch": 1797437864,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 19,
   "finished": 4
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "The CV swap worked, and the application is now blocked on referees, not on the CV. Nothing submitted; the draft is saved with the corrected CV in it. How the swap worked, since it will come up on every SuccessFactors portal: the resume card's edit control is the small pencil icon, not the card…",
-   "last_epoch": 1797436605,
-   "last_activity_epoch": 1797436674,
+   "last_output": "Checked the referee-blocked ones for a direct email route, as you asked. British School of Bahrain has none. Its own site says \"For job vacancy-related enquiries, please visit the Inspired Careers website\", and the only address it publishes is the admissions one. So that application can only go…",
+   "last_epoch": 1797437660,
+   "last_activity_epoch": 1797437662,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M9ZQXQ3S8CA85SPFTCM1SGE9",
-   "name_ar": "اختبار الإنجليزي في المنصورة",
-   "name_en": "Mansoura English test",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيسأل مركز اللغات وUDC في جامعة المنصورة عن اختبار الإنجليزي اللي فولبرايت بتقبله (٥٥٠): الرسوم والمواعيد.",
-   "last_output": "Findings: the Mansoura \"Egyptian universities\" English test is real, but its fee, dates and score format are not published anywhere. Here is what I could establish from the university's own pages, and exactly what still needs a phone call. 1) What Fulbright actually accepts (checked, not from…",
-   "last_epoch": 1797435757,
-   "last_activity_epoch": 1797435762,
-   "wakes": 0,
-   "subscriptions": 1,
-   "todo_count": 1
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -46,9 +32,23 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797436585,
+   "last_activity_epoch": 1797437675,
    "wakes": 1,
    "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M9ZQXQ3S8CA85SPFTCM1SGE9",
+   "name_ar": "اختبار الإنجليزي في المنصورة",
+   "name_en": "Mansoura English test",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيسأل مركز اللغات وUDC في جامعة المنصورة عن اختبار الإنجليزي اللي فولبرايت بتقبله (٥٥٠): الرسوم والمواعيد.",
+   "last_output": "Findings: the Mansoura \"Egyptian universities\" English test is real, but its fee, dates and score format are not published anywhere. Here is what I could establish from the university's own pages, and exactly what still needs a phone call. 1) What Fulbright actually accepts (checked, not from…",
+   "last_epoch": 1797435757,
+   "last_activity_epoch": 1797435762,
+   "wakes": 0,
+   "subscriptions": 1,
    "todo_count": 1
   },
   {
