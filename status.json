@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T13:14:33+02:00",
- "generated_at_epoch": 1797419673,
+ "generated_at": "2026-12-16T13:29:44+02:00",
+ "generated_at_epoch": 1797420584,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,32 +10,32 @@
  },
  "agents": [
   {
-   "id": "agent-01M9Z63CSE6DX83ZQYN14NC1B6",
-   "name_ar": "فولبرايت: البحث واختبار الإنجليزي",
-   "name_en": "Fulbright research & English test",
-   "track": "masters",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيدوّر على اختبار الإنجليزي اللي تقبله فولبرايت في جامعة المنصورة، وبيجهّز سؤال المجال للطلب.",
-   "last_output": "The postgraduate sector replied at 12:27 today (muvphe@mans.edu.eg, from the office of the VP for Post-Graduate Studies and Research). It does not answer the question. It thanks him and says only: go to the language centre at the Faculty of Education, or the University Performance Development…",
-   "last_epoch": 1797418642,
-   "last_activity_epoch": 1797418643,
-   "wakes": 0,
-   "subscriptions": 1,
-   "todo_count": 1
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Noted and written into the standing notes: the unread badge counts loaded rows across the whole history, so it is noise, not a queue. The hourly check is now just the newest posts plus the Messenger inbox. The three old comments stay untouched, no replies.",
+   "last_epoch": 1797420573,
+   "last_activity_epoch": 1797420574,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
-   "last_epoch": 1797409976,
-   "last_activity_epoch": 1797418938,
-   "wakes": 3,
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "اتبعتت — الساعة 11:26 صباحًا، في نفس المحادثة. الرسالة اللي ظهرت في الترد: \"You: أكيد أستاذ محمد، رقمي 01500095195 — تحت أمرك في أي وقت. ولو تبعتلي تفاصيل الوظيفة (جهة العمل، المكان، والراتب) أكون شاكر، عشان أكون جاهز للمكالمة.\" تصحيح واحد لازم تعرفه: النص اللي بعتّه كان فيه الرقم 01000095195، وده…",
+   "last_epoch": 1797413193,
+   "last_activity_epoch": 1797420358,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 3
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -46,38 +46,38 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Crawl delta: 19 of his items now carry a dated egyptdwa price, up from 4 (795 pages cached, no blocks). That is about 2.4 items per 100 pages, better than my earlier estimate, so the full site should cover a few hundred of his items. Two of the nineteen show a real disagreement with the dataset and…",
    "last_epoch": 1797409596,
-   "last_activity_epoch": 1797419609,
+   "last_activity_epoch": 1797420563,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
   },
   {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
-   "last_epoch": 1797408297,
-   "last_activity_epoch": 1797419117,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797420496,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M9Z63CSE6DX83ZQYN14NC1B6",
+   "name_ar": "فولبرايت: البحث واختبار الإنجليزي",
+   "name_en": "Fulbright research & English test",
+   "track": "masters",
    "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Dec 16 12:30 card is out: «المشروب الدافي مش لازم يكون شاي بست شمعات سكر…» shared as the Page to the 14 groups that accept its posts. Post: https://www.facebook.com/1215258861084836 Story: the planner's scheduled story slot published the card to the Page story on its own at ~12:37, so I did not…",
-   "last_epoch": 1797418356,
-   "last_activity_epoch": 1797418362,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
+   "working_on": "بيدوّر على اختبار الإنجليزي اللي تقبله فولبرايت في جامعة المنصورة، وبيجهّز سؤال المجال للطلب.",
+   "last_output": "The postgraduate sector replied at 12:27 today (muvphe@mans.edu.eg, from the office of the VP for Post-Graduate Studies and Research). It does not answer the question. It thanks him and says only: go to the language centre at the Faculty of Education, or the University Performance Development…",
+   "last_epoch": 1797418642,
+   "last_activity_epoch": 1797418643,
+   "wakes": 0,
+   "subscriptions": 1,
+   "todo_count": 1
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -108,20 +108,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "اتبعتت — الساعة 11:26 صباحًا، في نفس المحادثة. الرسالة اللي ظهرت في الترد: \"You: أكيد أستاذ محمد، رقمي 01500095195 — تحت أمرك في أي وقت. ولو تبعتلي تفاصيل الوظيفة (جهة العمل، المكان، والراتب) أكون شاكر، عشان أكون جاهز للمكالمة.\" تصحيح واحد لازم تعرفه: النص اللي بعتّه كان فيه الرقم 01000095195، وده…",
-   "last_epoch": 1797413193,
-   "last_activity_epoch": 1797413196,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
@@ -150,6 +136,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
+   "last_epoch": 1797409976,
+   "last_activity_epoch": 1797418938,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -164,6 +164,20 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
+   "last_epoch": 1797408297,
+   "last_activity_epoch": 1797419117,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -176,20 +190,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797416893,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
