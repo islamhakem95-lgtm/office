@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-16T21:49:47+02:00",
- "generated_at_epoch": 1797450587,
+ "generated_at": "2026-12-16T22:04:56+02:00",
+ "generated_at_epoch": 1797451496,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 17,
+  "working": 5,
+  "waiting": 16,
   "finished": 4
  },
  "agents": [
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Evening check, 16 Dec, 21:45. Guard verdict: MULTIPLE. Three posts today, two of them at 6:30 PM. What published: - 6:30 PM, the blood-pressure card, on schedule: https://www.facebook.com/100078021998153/posts/1215564314387624/ - 6:30 PM, the winter-skin card AGAIN:…",
-   "last_epoch": 1797450481,
-   "last_activity_epoch": 1797450578,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -30,12 +16,40 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Emirates NBD profile is now right; the application is one step from submitted. Done and verified in the form: the work history reads Business Building Customer Service Supervisor Sep 2025 to present, Deputy Investigation Manager at Tanmeyah Sep 2024 to May 2025, Branch Manager at Erada Sep 2023 to…",
-   "last_epoch": 1797450425,
-   "last_activity_epoch": 1797450436,
-   "wakes": 8,
+   "last_output": "Tried both, as you asked. Neither works. Typing the summary and pressing Tab does reveal Close and Cancel controls, and Close leaves the text in place, but the empty experience form stays open and the submit still refuses on \"Employer Name field is required\". Cancelling the form clears the summary…",
+   "last_epoch": 1797451479,
+   "last_activity_epoch": 1797451484,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "Understood on all three: warm-drinks card goes out tomorrow morning, no guessing among the same-named groups, and I will leave the bio line alone. One more finding before I stopped, since it saves you a question later: the share picker's own search box cannot find two of those groups even though…",
+   "last_epoch": 1797451447,
+   "last_activity_epoch": 1797451461,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "21:35 sweep, done. 1) New application submitted: Team Leader - Call Center, Sharjah Islamic Bank (Sharjah, UAE), Bayt job 75648741. Bayt hands off to the bank's own site, where the form is just his email plus a reCAPTCHA; the page came back \"Thank you for applying!\". Requirements are 3+ years…",
+   "last_epoch": 1797450969,
+   "last_activity_epoch": 1797450976,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -46,7 +60,7 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Small delta after the first three chunks of the next tier: confident 863 -> 867, items with a price 1,392 -> 1,400 (67.5%). 386 lookups logged, 9,512 pages cached, no block. 88 medicine-like names left in this tier; the schedule continues them and reports only when the count moves again.",
    "last_epoch": 1797450392,
-   "last_activity_epoch": 1797450393,
+   "last_activity_epoch": 1797451481,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
@@ -78,20 +92,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Short note, no job news: still no reply from Mohamed Lashen. Last message in the thread is ours (11:26 AM, the number plus the request for employer, location and salary band). He has read/been active on mobile but hasn't written back. One change to how I watch him: I dropped the hourly LinkedIn…",
-   "last_epoch": 1797445554,
-   "last_activity_epoch": 1797445571,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
