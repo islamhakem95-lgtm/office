@@ -1,41 +1,27 @@
 {
- "generated_at": "2026-12-16T04:39:28+02:00",
- "generated_at_epoch": 1797388768,
+ "generated_at": "2026-12-16T04:54:36+02:00",
+ "generated_at_epoch": 1797389676,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application: Sama International School, Abu Dhabi (Khalifa City) - Physical Education Teacher, primary and secondary. The post went up yesterday on the Alion job board; the school is SAMA / SIS, formerly the Italian International School, an IB World School running the American curriculum. It…",
-   "last_epoch": 1797382578,
-   "last_activity_epoch": 1797388077,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797387733,
-   "wakes": 2,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "رجعتها. أربع خطوات بالترتيب: 1. النسخة المنشورة: مش هي المشكلة. /exec بيرجّع build 414 والميرور 414 والسويتش v62 — مفيش رول باك ولا نسخة قديمة اتنشرت. الكود اللي شغال هو الأحدث. 2. اللي في الشيت كان فعلاً رجع ليوم أمس: الطلبيات المحفوظة كانت طلبية واحدة بتاريخ 15 ديسمبر 02:01، والأصناف 412 (بدل…",
+   "last_epoch": 1797389619,
+   "last_activity_epoch": 1797389667,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 6
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -52,20 +38,6 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "وقفت المراقبة التلقائية: الشيت مافيهوش أي ضغطة «جهّز الطلبية» من 01:10، وآخر حركة منه كانت 02:09 (تغيير مخازن وحالات)، وبعدها مفيش نشاط خالص — يعني نام أو ساب الشغل. الحالة على السيرفر: Version 417 / build 414 لايف على /exec وعلى الميرور (سويتش v62)، وفيه إصلاح الـspid اللي كان بيمنع أي صنف من…",
-   "last_epoch": 1797383487,
-   "last_activity_epoch": 1797383489,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -78,6 +50,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application: Sama International School, Abu Dhabi (Khalifa City) - Physical Education Teacher, primary and secondary. The post went up yesterday on the Alion job board; the school is SAMA / SIS, formerly the Italian International School, an IB World School running the American curriculum. It…",
+   "last_epoch": 1797382578,
+   "last_activity_epoch": 1797388077,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -148,6 +134,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797387733,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
