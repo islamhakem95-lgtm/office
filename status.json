@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T04:09:10+02:00",
- "generated_at_epoch": 1797386950,
+ "generated_at": "2026-12-16T04:24:20+02:00",
+ "generated_at_epoch": 1797387860,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,17 +10,17 @@
  },
  "agents": [
   {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Interview invitation, and it needs him personally. Humanloop, Call Center Representative: \"You're invited to interview\". It is a 10-15 minute introductory conversation with an AI interviewer, available any time in the next 72 hours, from jj@withjj.com at 20:50 Cairo tonight. What it demands, so he…",
-   "last_epoch": 1797364980,
-   "last_activity_epoch": 1797386636,
-   "wakes": 1,
-   "subscriptions": 1,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797387733,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -94,6 +94,20 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Interview invitation, and it needs him personally. Humanloop, Call Center Representative: \"You're invited to interview\". It is a 10-15 minute introductory conversation with an AI interviewer, available any time in the next 72 hours, from jj@withjj.com at 20:50 Cairo tonight. What it demands, so he…",
+   "last_epoch": 1797364980,
+   "last_activity_epoch": 1797386636,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
@@ -134,20 +148,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797384133,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
