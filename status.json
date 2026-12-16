@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T11:28:28+02:00",
- "generated_at_epoch": 1797413308,
+ "generated_at": "2026-12-16T11:43:40+02:00",
+ "generated_at_epoch": 1797414220,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 7,
-  "waiting": 12,
+  "working": 4,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -38,34 +38,6 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "16 Dec 11:00 pass done. 5 confirmed, 3 skipped, rows 2383-2390, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 15:00 Cairo. Submitted: - 2383 Alrawad Perfumes Industry - Procurement Officer - Abu Dhabi - 2384 Spark Electricals Trading - Procurement Executive…",
-   "last_epoch": 1797412987,
-   "last_activity_epoch": 1797412988,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Eighth push pass (11:06-11:11). 5 applications submitted, tracker rows 2363-2382. This pass I stopped chasing admin titles and searched his actual trade instead: collections, credit control and accounts receivable in the UAE and Saudi. That surfaced roles that fit his eight years far better than…",
-   "last_epoch": 1797412304,
-   "last_activity_epoch": 1797412307,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
    "name_ar": "تغذية بيانات الأصناف",
    "name_en": "Arak item data enrichment",
@@ -74,24 +46,10 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Crawl delta: 19 of his items now carry a dated egyptdwa price, up from 4 (795 pages cached, no blocks). That is about 2.4 items per 100 pages, better than my earlier estimate, so the full site should cover a few hundred of his items. Two of the nineteen show a real disagreement with the dataset and…",
    "last_epoch": 1797409596,
-   "last_activity_epoch": 1797413275,
+   "last_activity_epoch": 1797414152,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Understood, and it is recorded. Three things changed on my side: 1. The hourly check now carries the rule: never promise delivery, never use the \"deliv\" saved reply (it says delivery everywhere with no minimum), and any delivery question comes to you before I answer. 2. My notes file now has it as…",
-   "last_epoch": 1797408122,
-   "last_activity_epoch": 1797412931,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -106,6 +64,34 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "16 Dec 11:00 pass done. 5 confirmed, 3 skipped, rows 2383-2390, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 15:00 Cairo. Submitted: - 2383 Alrawad Perfumes Industry - Procurement Officer - Abu Dhabi - 2384 Spark Electricals Trading - Procurement Executive…",
+   "last_epoch": 1797412987,
+   "last_activity_epoch": 1797412988,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Eighth push pass (11:06-11:11). 5 applications submitted, tracker rows 2363-2382. This pass I stopped chasing admin titles and searched his actual trade instead: collections, credit control and accounts receivable in the UAE and Saudi. That surfaced roles that fit his eight years far better than…",
+   "last_epoch": 1797412304,
+   "last_activity_epoch": 1797412307,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
@@ -161,6 +147,20 @@
    "last_activity_epoch": 1797408299,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Understood, and it is recorded. Three things changed on my side: 1. The hourly check now carries the rule: never promise delivery, never use the \"deliv\" saved reply (it says delivery everywhere with no minimum), and any delivery question comes to you before I answer. 2. My notes file now has it as…",
+   "last_epoch": 1797408122,
+   "last_activity_epoch": 1797412931,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
