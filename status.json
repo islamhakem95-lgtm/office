@@ -1,14 +1,56 @@
 {
- "generated_at": "2026-12-16T11:13:21+02:00",
- "generated_at_epoch": 1797412401,
+ "generated_at": "2026-12-16T11:28:28+02:00",
+ "generated_at_epoch": 1797413308,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 7,
+  "waiting": 12,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
+   "name_ar": "فولبرايت وإنفينيتي",
+   "name_en": "Fulbright & Infinite Sports",
+   "track": "masters",
+   "state": "working",
+   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
+   "last_output": "Fulbright: still no answer, so I sent one short written follow-up this morning in the same thread (11:26 Cairo). Timeline: they asked for his phone number on Sunday 13 Dec, I sent it the same morning, and nothing since. Today's note repeats the two questions in writing and gives the number again,…",
+   "last_epoch": 1797413203,
+   "last_activity_epoch": 1797413204,
+   "wakes": 0,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "اتبعتت — الساعة 11:26 صباحًا، في نفس المحادثة. الرسالة اللي ظهرت في الترد: \"You: أكيد أستاذ محمد، رقمي 01500095195 — تحت أمرك في أي وقت. ولو تبعتلي تفاصيل الوظيفة (جهة العمل، المكان، والراتب) أكون شاكر، عشان أكون جاهز للمكالمة.\" تصحيح واحد لازم تعرفه: النص اللي بعتّه كان فيه الرقم 01000095195، وده…",
+   "last_epoch": 1797413193,
+   "last_activity_epoch": 1797413196,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "16 Dec 11:00 pass done. 5 confirmed, 3 skipped, rows 2383-2390, column S written, lease released, naukrigulf.com reported success/submitted. Next fire 15:00 Cairo. Submitted: - 2383 Alrawad Perfumes Industry - Procurement Officer - Abu Dhabi - 2384 Spark Electricals Trading - Procurement Executive…",
+   "last_epoch": 1797412987,
+   "last_activity_epoch": 1797412988,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -24,20 +66,6 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
-   "last_epoch": 1797409976,
-   "last_activity_epoch": 1797411560,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
    "name_ar": "تغذية بيانات الأصناف",
    "name_en": "Arak item data enrichment",
@@ -46,10 +74,38 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Crawl delta: 19 of his items now carry a dated egyptdwa price, up from 4 (795 pages cached, no blocks). That is about 2.4 items per 100 pages, better than my earlier estimate, so the full site should cover a few hundred of his items. Two of the nineteen show a real disagreement with the dataset and…",
    "last_epoch": 1797409596,
-   "last_activity_epoch": 1797412345,
+   "last_activity_epoch": 1797413275,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Understood, and it is recorded. Three things changed on my side: 1. The hourly check now carries the rule: never promise delivery, never use the \"deliv\" saved reply (it says delivery everywhere with no minimum), and any delivery question comes to you before I answer. 2. My notes file now has it as…",
+   "last_epoch": 1797408122,
+   "last_activity_epoch": 1797412931,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797413291,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
@@ -66,32 +122,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Saudi is back at 15,000 SAR and the notes now carry the reason with it: anything under 20,000 SAR is acceptable to him, so 15,000 is the floor we state, never lower. Final split in the notes: Egypt 35,000 EGP, UAE 12,000 AED, Saudi 15,000 SAR, Qatar 11,000 QAR, Oman/Bahrain/Kuwait Negotiable.…",
-   "last_epoch": 1797410013,
-   "last_activity_epoch": 1797410014,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "أيوه، كانت درهم — و6,000 درهم فعلًا تحت الحد بكتير. التفاصيل من الصف 2033 في الشيت: BENO – Luxury At Your Service / Concierge Team Lead / Supervisor / دبي، linkedin.com/jobs/view/4476434468. الفورم كان فيه خانة \"Desired salary\" نصية (150 حرف)، وأنا كتبت فيها حرفيًا \"AED 6,000\" — يعني العملة كانت…",
-   "last_epoch": 1797409142,
-   "last_activity_epoch": 1797409505,
-   "wakes": 2,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
+   "last_epoch": 1797409976,
+   "last_activity_epoch": 1797411560,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 3
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -122,20 +164,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Understood, and it is recorded. Three things changed on my side: 1. The hourly check now carries the rule: never promise delivery, never use the \"deliv\" saved reply (it says delivery everywhere with no minimum), and any delivery question comes to you before I answer. 2. My notes file now has it as…",
-   "last_epoch": 1797408122,
-   "last_activity_epoch": 1797409348,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -148,20 +176,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797409697,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -218,20 +232,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
-   "name_ar": "فولبرايت وإنفينيتي",
-   "name_en": "Fulbright & Infinite Sports",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
-   "last_output": "Fulbright Commission, first thing this morning: Bassant (Assistant Programs Officer) replied at 09:28 Cairo to my Friday question about the field classification, and instead of answering in writing she asked for his phone number \"to better assist you\". I replied in the same thread at 09:28 with his…",
-   "last_epoch": 1797146934,
-   "last_activity_epoch": 1797345733,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
