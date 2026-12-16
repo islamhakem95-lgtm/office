@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T16:31:37+02:00",
- "generated_at_epoch": 1797431497,
+ "generated_at": "2026-12-16T16:46:45+02:00",
+ "generated_at_epoch": 1797432405,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -16,40 +16,12 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Sweep result and an honest status on the Aldar applications. Logged in the tracker, rows 2418-2421: - 2418 The British School of Kuwait, PE Teacher KS1-5: skipped, QTS is a condition of employment. - 2419 Cranleigh Abu Dhabi, Teacher of Physical Education (Aug 2027): application started, not…",
-   "last_epoch": 1797430503,
-   "last_activity_epoch": 1797430505,
+   "last_output": "Blocker on the Aldar applications, and I want to be straight with you about it rather than keep burning runs. I got into the Cranleigh form properly: the identity code came through and worked, and the contact section prefilled from his account. Then the form's dropdowns stopped me. Gender, date of…",
+   "last_epoch": 1797432076,
+   "last_activity_epoch": 1797432399,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "التشخيص خلص — لينكدإن Easy Apply مش بيبعت، وخلاص سايبه. اللي حصل في محاولة التشخيص على Chairon House دلوقتي: - ضغطت Easy Apply، والمودال قعد أكتر من 40 ثانية على سبينر التحميل ومفتحش خالص. (الشكل ده حصل النهاردة كمان مع Ermanno وTalent Higher.) - المرة اللي فاتت على نفس الوظيفة، المودال فتح وكملت…",
-   "last_epoch": 1797429693,
-   "last_activity_epoch": 1797431108,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
-   "last_epoch": 1797423771,
-   "last_activity_epoch": 1797430939,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -60,7 +32,7 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797431353,
+   "last_activity_epoch": 1797432343,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
@@ -78,6 +50,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "التشخيص خلص — لينكدإن Easy Apply مش بيبعت، وخلاص سايبه. اللي حصل في محاولة التشخيص على Chairon House دلوقتي: - ضغطت Easy Apply، والمودال قعد أكتر من 40 ثانية على سبينر التحميل ومفتحش خالص. (الشكل ده حصل النهاردة كمان مع Ermanno وTalent Higher.) - المرة اللي فاتت على نفس الوظيفة، المودال فتح وكملت…",
+   "last_epoch": 1797429693,
+   "last_activity_epoch": 1797431108,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -105,6 +91,20 @@
    "last_activity_epoch": 1797427880,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
+   "last_epoch": 1797423771,
+   "last_activity_epoch": 1797430939,
+   "wakes": 3,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
