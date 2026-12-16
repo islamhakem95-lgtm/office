@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-16T13:29:44+02:00",
- "generated_at_epoch": 1797420584,
+ "generated_at": "2026-12-16T13:44:51+02:00",
+ "generated_at_epoch": 1797421491,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 16,
+  "working": 5,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
+   "name_ar": "تغذية بيانات الأصناف",
+   "name_en": "Arak item data enrichment",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
+   "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
+   "last_epoch": 1797420598,
+   "last_activity_epoch": 1797421479,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -38,18 +52,18 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
-   "name_ar": "تغذية بيانات الأصناف",
-   "name_en": "Arak item data enrichment",
-   "track": "pharmacy",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
-   "last_output": "Crawl delta: 19 of his items now carry a dated egyptdwa price, up from 4 (795 pages cached, no blocks). That is about 2.4 items per 100 pages, better than my earlier estimate, so the full site should cover a few hundred of his items. Two of the nineteen show a real disagreement with the dataset and…",
-   "last_epoch": 1797409596,
-   "last_activity_epoch": 1797420563,
-   "wakes": 1,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
+   "last_epoch": 1797409976,
+   "last_activity_epoch": 1797420792,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -134,20 +148,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
-   "last_epoch": 1797409976,
-   "last_activity_epoch": 1797418938,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
