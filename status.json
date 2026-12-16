@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T03:38:54+02:00",
- "generated_at_epoch": 1797385134,
+ "generated_at": "2026-12-16T03:54:01+02:00",
+ "generated_at_epoch": 1797386041,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Understood - row 2232 stays as submitted, and the push pass now treats admin, office, operations, HR and reception roles at schools and universities as in scope. Only teaching vacancies are left to the school stream. I have changed the pass instructions and its wake trigger to match, so the next…",
-   "last_epoch": 1797379864,
-   "last_activity_epoch": 1797385097,
+   "last_output": "Wuzzuf rule recorded in the push pass: at most one short pass every three hours, a handful of pages each time, and if it throttles again it is left alone for the rest of the day. For Delta and remote roles when Wuzzuf is out, the pass goes to employer career pages and local Delta and Mansoura…",
+   "last_epoch": 1797385203,
+   "last_activity_epoch": 1797385204,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797384133,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -148,6 +134,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797384133,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
