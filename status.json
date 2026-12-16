@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-17T00:51:34+02:00",
- "generated_at_epoch": 1797461494,
+ "generated_at": "2026-12-17T01:06:42+02:00",
+ "generated_at_epoch": 1797462402,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 18,
+  "working": 1,
+  "waiting": 19,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "00:40 pass. One new employer checked, no application: Emirates Islamic runs on the same Oracle platform as Emirates NBD, 21 live roles, and 18 of them are UAE-nationals only. The three open to everyone are an Assistant Manager for campaign management, an Assistant Relationship Manager for…",
-   "last_epoch": 1797460999,
-   "last_activity_epoch": 1797461001,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -34,6 +20,20 @@
    "last_epoch": 1797447696,
    "last_activity_epoch": 1797461360,
    "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "00:40 pass. One new employer checked, no application: Emirates Islamic runs on the same Oracle platform as Emirates NBD, 21 live roles, and 18 of them are UAE-nationals only. The three open to everyone are an Assistant Manager for campaign management, an Assistant Relationship Manager for…",
+   "last_epoch": 1797460999,
+   "last_activity_epoch": 1797461001,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
