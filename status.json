@@ -1,27 +1,41 @@
 {
- "generated_at": "2026-12-16T02:53:26+02:00",
- "generated_at_epoch": 1797382406,
+ "generated_at": "2026-12-16T03:08:36+02:00",
+ "generated_at_epoch": 1797383316,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
+   "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
+   "name_ar": "ملخص الصبح ١٠",
+   "name_en": "Daily 10am summary",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "لقيت السبب الجذري، وده مش تخمين — ده سطر واحد في كود السيرفر. 1. دالة twFill_ (اللي بتبني عروض توريد لكل صنف، واللي التطبيق بيعتمد عليها في سعر ومخزن كل صنف) كانت بتبني كل عرض من غير حقل spid — يعني من غير رقم المنتج في المخزن. الكود بيقول: store, qty, retail, disc, sale, min … ومفيش spid. 2. معنى…",
-   "last_epoch": 1797377523,
-   "last_activity_epoch": 1797381635,
-   "wakes": 3,
+   "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
+   "last_output": "Noted for the Dec 16 summary: lead with Sama International School’s PE Teacher application as the first Gulf PE-teaching application; include the AIESEP 2027 abstract (match-making, ref 887) and that Humanloop interview and Coalition Technologies skills test are awaiting him. I’ll check that these…",
+   "last_epoch": 1797382597,
+   "last_activity_epoch": 1797382599,
+   "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 6
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application: Sama International School, Abu Dhabi (Khalifa City) - Physical Education Teacher, primary and secondary. The post went up yesterday on the Alion job board; the school is SAMA / SIS, formerly the Italian International School, an IB World School running the American curriculum. It…",
+   "last_epoch": 1797382578,
+   "last_activity_epoch": 1797382579,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -38,6 +52,20 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "لقيت السبب الجذري، وده مش تخمين — ده سطر واحد في كود السيرفر. 1. دالة twFill_ (اللي بتبني عروض توريد لكل صنف، واللي التطبيق بيعتمد عليها في سعر ومخزن كل صنف) كانت بتبني كل عرض من غير حقل spid — يعني من غير رقم المنتج في المخزن. الكود بيقول: store, qty, retail, disc, sale, min … ومفيش spid. 2. معنى…",
+   "last_epoch": 1797377523,
+   "last_activity_epoch": 1797381635,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
@@ -50,20 +78,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Al-Noor: found and used a third route. Both school addresses are dead as you saw, so I went to the organisation that runs the school. Indian Islamic Centre Abu Dhabi founded Al Noor Indian Islamic School in 1986 and still runs it; its own current site (iicabudhabi.org/contact-us/) publishes…",
-   "last_epoch": 1797365031,
-   "last_activity_epoch": 1797380834,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -132,20 +146,6 @@
    "last_epoch": 1797352764,
    "last_activity_epoch": 1797380532,
    "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
-   "name_ar": "ملخص الصبح ١٠",
-   "name_en": "Daily 10am summary",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
-   "last_output": "This duplicate 10:00 wake is already covered. The live todo says you sent the email summary at 10:02 and Gulf jobs at 10:08 and 10:15; your latest instruction also said not to repeat the summary. I am sending nothing further.",
-   "last_epoch": 1797324157,
-   "last_activity_epoch": 1797324158,
-   "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
   },
