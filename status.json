@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-16T07:56:23+02:00",
- "generated_at_epoch": 1797400583,
+ "generated_at": "2026-12-16T08:11:34+02:00",
+ "generated_at_epoch": 1797401494,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Sixth push pass (08:05-08:11). 6 applications submitted, tracker rows 2312-2332. - Submitted (2312-2317): HR Executive at Medical Company in Doha, HR Assistant at Red Carpet Trading in Doha, Human Resource Specialist in Doha, Receptionist in Jeddah, Client Coordinator in Muscat, and Vehicle…",
+   "last_epoch": 1797401462,
+   "last_activity_epoch": 1797401465,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -20,20 +34,6 @@
    "last_epoch": 1797399194,
    "last_activity_epoch": 1797400502,
    "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Fifth push pass (06:35-06:40). 6 applications submitted, tracker rows 2295-2310. - Submitted (2295-2300): Arabic Secretary in Ajman, Administrative Officer at Advanced Maintenance Technology Consultants in Dubai, E-com and Operations Assistant in Dubai, Customer Service Representative at EVIR in…",
-   "last_epoch": 1797395998,
-   "last_activity_epoch": 1797396001,
-   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
