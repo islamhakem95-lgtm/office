@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-16T23:05:32+02:00",
- "generated_at_epoch": 1797455132,
+ "generated_at": "2026-12-16T23:20:39+02:00",
+ "generated_at_epoch": 1797456039,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 19,
+  "working": 2,
+  "waiting": 18,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "23:10 pass found nothing new to apply to. DIB has only two live jobs, one of them his existing application from before (Officer, Developer & Govt Housing Support, already in the tracker at row 165) and the other UAE-nationals only. QNB's board is almost entirely Qatarization roles plus senior…",
+   "last_epoch": 1797455542,
+   "last_activity_epoch": 1797455544,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -18,22 +32,8 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
    "last_epoch": 1797447696,
-   "last_activity_epoch": 1797454014,
+   "last_activity_epoch": 1797455844,
    "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Tried both, as you asked. Neither works. Typing the summary and pressing Tab does reveal Close and Cancel controls, and Close leaves the text in place, but the empty experience form stays open and the submit still refuses on \"Employer Name field is required\". Cancelling the form clears the summary…",
-   "last_epoch": 1797451479,
-   "last_activity_epoch": 1797451484,
-   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
