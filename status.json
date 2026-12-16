@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-16T22:20:07+02:00",
- "generated_at_epoch": 1797452407,
+ "generated_at": "2026-12-16T22:50:22+02:00",
+ "generated_at_epoch": 1797454222,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 16,
-  "finished": 4
+  "working": 1,
+  "waiting": 19,
+  "finished": 5
  },
  "agents": [
   {
-   "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
-   "name_ar": "تغذية بيانات الأصناف",
-   "name_en": "Arak item data enrichment",
-   "track": "pharmacy",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
-   "last_output": "ATC and strength are now keyed on the active ingredient. Coverage moved: - ATC 41.6% -> 50.4% (863 -> 1,045 items) - active ingredient 56.9% -> 64.4% (1,180 -> 1,334) - strength 33.5% -> 36.2% (694 -> 750) - price unchanged at 68.1%; status counts unchanged (confident 874 / possible 639 / none 560)…",
-   "last_epoch": 1797452128,
-   "last_activity_epoch": 1797452129,
-   "wakes": 0,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
+   "last_epoch": 1797447696,
+   "last_activity_epoch": 1797454014,
+   "wakes": 4,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Tried both, as you asked. Neither works. Typing the summary and pressing Tab does reveal Close and Cancel controls, and Close leaves the text in place, but the empty experience form stays open and the submit still refuses on \"Employer Name field is required\". Cancelling the form clears the summary…",
    "last_epoch": 1797451479,
@@ -42,7 +42,7 @@
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": "Understood on all three: warm-drinks card goes out tomorrow morning, no guessing among the same-named groups, and I will leave the bio line alone. One more finding before I stopped, since it saves you a question later: the share picker's own search box cannot find two of those groups even though…",
    "last_epoch": 1797451447,
@@ -50,34 +50,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
-   "last_epoch": 1797447696,
-   "last_activity_epoch": 1797452158,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
-   "last_epoch": 1797408297,
-   "last_activity_epoch": 1797451599,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -116,7 +88,7 @@
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
    "last_epoch": 1797439436,
-   "last_activity_epoch": 1797448941,
+   "last_activity_epoch": 1797452539,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
@@ -192,6 +164,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
+   "last_epoch": 1797408297,
+   "last_activity_epoch": 1797451599,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -214,7 +200,7 @@
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
    "last_epoch": 1797389878,
-   "last_activity_epoch": 1797449315,
+   "last_activity_epoch": 1797452913,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
@@ -302,6 +288,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
+   "name_ar": "تغذية بيانات الأصناف",
+   "name_en": "Arak item data enrichment",
+   "track": "pharmacy",
+   "state": "finished",
+   "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
+   "last_output": "ATC and strength are now keyed on the active ingredient. Coverage moved: - ATC 41.6% -> 50.4% (863 -> 1,045 items) - active ingredient 56.9% -> 64.4% (1,180 -> 1,334) - strength 33.5% -> 36.2% (694 -> 750) - price unchanged at 68.1%; status counts unchanged (confident 874 / possible 639 / none 560)…",
+   "last_epoch": 1797452128,
+   "last_activity_epoch": 1797452129,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M8EPNZJYN2AESEZ39WC6CFEM",
