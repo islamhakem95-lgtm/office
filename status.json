@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T17:02:03+02:00",
- "generated_at_epoch": 1797433323,
+ "generated_at": "2026-12-16T17:17:08+02:00",
+ "generated_at_epoch": 1797434228,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 18,
+  "working": 3,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -16,10 +16,24 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Cranleigh Abu Dhabi, Teacher of Physical Education (August 2027) is submitted. The site confirmed with \"Thank you for your job application\", and his Aldar profile now lists it under Active Job Applications as Under Consideration, Aldar Education 3351, applied today. Tracker row 2419 is set to…",
-   "last_epoch": 1797432921,
-   "last_activity_epoch": 1797433305,
+   "last_output": "Correction before anything else: Al Shohub 3267 is already applied. It went in on 29 November. When I opened it the portal said \"You already applied for this job\" and stopped me. My 17:07 note that it was unapplied was wrong, and the cause was my own reading: the profile list shows five…",
+   "last_epoch": 1797433986,
+   "last_activity_epoch": 1797433988,
    "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "j3 mock interview for this week, plus the e1 voice prompt. Calendar is clear 17-19 Dec, so I have kept clear of the 19:00 English lesson and of Friday midday prayer. PROPOSED SLOTS (Cairo time) - offer these to him, do not book: - Thursday 17 Dec, 20:30 - Friday 18 Dec, 16:00 - Saturday 19 Dec,…",
+   "last_epoch": 1797433662,
+   "last_activity_epoch": 1797434197,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -32,7 +46,7 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797433063,
+   "last_activity_epoch": 1797434152,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
@@ -50,20 +64,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Eleventh push pass (15:37-15:45). Eight more Mashreq applications, tracker rows 2409-2416. All show Under Consideration. Submitted, with location and work mode in column N: - Relationship Officer, Mortgage (7405) - REMOTE - Senior Officer Wholesale Credit Operations (6258) - HYBRID - Business…",
-   "last_epoch": 1797428691,
-   "last_activity_epoch": 1797428693,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
