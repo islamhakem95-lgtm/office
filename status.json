@@ -1,27 +1,41 @@
 {
- "generated_at": "2026-12-16T10:58:13+02:00",
- "generated_at_epoch": 1797411493,
+ "generated_at": "2026-12-16T11:13:21+02:00",
+ "generated_at_epoch": 1797412401,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
   {
-   "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
-   "name_ar": "ملخص الصبح ١٠",
-   "name_en": "Daily 10am summary",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
    "track": "jobs",
    "state": "working",
-   "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
-   "last_output": "Checked the live todo and app chat. Your 08:59 morning update already mentioned the Sama PE Teacher email application alongside Horizon, the AIESEP abstract (ref 887), the overnight application total, and the Humanloop/Coalition tasks waiting on him. Picks and salary corrections followed, so I'm…",
-   "last_epoch": 1797410564,
-   "last_activity_epoch": 1797410565,
-   "wakes": 1,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Eighth push pass (11:06-11:11). 5 applications submitted, tracker rows 2363-2382. This pass I stopped chasing admin titles and searched his actual trade instead: collections, credit control and accounts receivable in the UAE and Saudi. That surfaced roles that fit his eight years far better than…",
+   "last_epoch": 1797412304,
+   "last_activity_epoch": 1797412307,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
+   "last_epoch": 1797409976,
+   "last_activity_epoch": 1797411560,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -32,10 +46,24 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Crawl delta: 19 of his items now carry a dated egyptdwa price, up from 4 (795 pages cached, no blocks). That is about 2.4 items per 100 pages, better than my earlier estimate, so the full site should cover a few hundred of his items. Two of the nineteen show a real disagreement with the dataset and…",
    "last_epoch": 1797409596,
-   "last_activity_epoch": 1797411455,
+   "last_activity_epoch": 1797412345,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
+   "name_ar": "ملخص الصبح ١٠",
+   "name_en": "Daily 10am summary",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
+   "last_output": "Checked the live todo and app chat. Your 08:59 morning update already mentioned the Sama PE Teacher email application alongside Horizon, the AIESEP abstract (ref 887), the overnight application total, and the Humanloop/Coalition tasks waiting on him. Picks and salary corrections followed, so I'm…",
+   "last_epoch": 1797410564,
+   "last_activity_epoch": 1797410565,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -50,34 +78,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Both corrections are now in the push-pass instructions: notice period 30 days everywhere, and never 30,000 as current salary in a Gulf form - text field gets Unspecified, a numbers-only field with no currency is left blank or the application is skipped. Expected stays 35,000 EGP in Egypt and…",
-   "last_epoch": 1797409990,
-   "last_activity_epoch": 1797409991,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
-   "last_epoch": 1797409976,
-   "last_activity_epoch": 1797409977,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
