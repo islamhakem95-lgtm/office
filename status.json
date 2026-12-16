@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T22:04:56+02:00",
- "generated_at_epoch": 1797451496,
+ "generated_at": "2026-12-16T22:20:07+02:00",
+ "generated_at_epoch": 1797452407,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -9,6 +9,20 @@
   "finished": 4
  },
  "agents": [
+  {
+   "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
+   "name_ar": "تغذية بيانات الأصناف",
+   "name_en": "Arak item data enrichment",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
+   "last_output": "ATC and strength are now keyed on the active ingredient. Coverage moved: - ATC 41.6% -> 50.4% (863 -> 1,045 items) - active ingredient 56.9% -> 64.4% (1,180 -> 1,334) - strength 33.5% -> 36.2% (694 -> 750) - price unchanged at 68.1%; status counts unchanged (confident 874 / possible 639 / none 560)…",
+   "last_epoch": 1797452128,
+   "last_activity_epoch": 1797452129,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -38,34 +52,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "21:35 sweep, done. 1) New application submitted: Team Leader - Call Center, Sharjah Islamic Bank (Sharjah, UAE), Bayt job 75648741. Bayt hands off to the bank's own site, where the form is just his email plus a reCAPTCHA; the page came back \"Thank you for applying!\". Requirements are 3+ years…",
-   "last_epoch": 1797450969,
-   "last_activity_epoch": 1797450976,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
-   "name_ar": "تغذية بيانات الأصناف",
-   "name_en": "Arak item data enrichment",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
-   "last_output": "Small delta after the first three chunks of the next tier: confident 863 -> 867, items with a price 1,392 -> 1,400 (67.5%). 386 lookups logged, 9,512 pages cached, no block. 88 medicine-like names left in this tier; the schedule continues them and reports only when the count moves again.",
-   "last_epoch": 1797450392,
-   "last_activity_epoch": 1797451481,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
@@ -74,10 +60,38 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
    "last_epoch": 1797447696,
-   "last_activity_epoch": 1797450311,
+   "last_activity_epoch": 1797452158,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
+   "last_epoch": 1797408297,
+   "last_activity_epoch": 1797451599,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "21:35 sweep, done. 1) New application submitted: Team Leader - Call Center, Sharjah Islamic Bank (Sharjah, UAE), Bayt job 75648741. Bayt hands off to the bank's own site, where the form is just his email plus a reCAPTCHA; the page came back \"Thank you for applying!\". Requirements are 3+ years…",
+   "last_epoch": 1797450969,
+   "last_activity_epoch": 1797450976,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -175,20 +189,6 @@
    "last_activity_epoch": 1797410565,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
-   "last_epoch": 1797408297,
-   "last_activity_epoch": 1797440777,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
