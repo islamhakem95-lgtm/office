@@ -1,42 +1,14 @@
 {
- "generated_at": "2026-12-16T14:30:18+02:00",
- "generated_at_epoch": 1797424218,
+ "generated_at": "2026-12-16T14:45:31+02:00",
+ "generated_at_epoch": 1797425131,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
-   "last_epoch": 1797423771,
-   "last_activity_epoch": 1797423774,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Tenth push pass (14:07-14:18). Seven Mashreq applications submitted, all Egypt roles, tracker rows 2391-2397. Every one shows Under Consideration in the Mashreq portal. Submitted, with location and work mode in column N as you asked: - Assistant Manager - Ops-Imports (7545) - REMOTE - Relationship…",
-   "last_epoch": 1797423513,
-   "last_activity_epoch": 1797423515,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
    "name_ar": "تغذية بيانات الأصناف",
@@ -46,24 +18,24 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797424090,
+   "last_activity_epoch": 1797425097,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "اتبعتت — الساعة 11:26 صباحًا، في نفس المحادثة. الرسالة اللي ظهرت في الترد: \"You: أكيد أستاذ محمد، رقمي 01500095195 — تحت أمرك في أي وقت. ولو تبعتلي تفاصيل الوظيفة (جهة العمل، المكان، والراتب) أكون شاكر، عشان أكون جاهز للمكالمة.\" تصحيح واحد لازم تعرفه: النص اللي بعتّه كان فيه الرقم 01000095195، وده…",
-   "last_epoch": 1797413193,
-   "last_activity_epoch": 1797423893,
-   "wakes": 2,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
+   "last_epoch": 1797409976,
+   "last_activity_epoch": 1797424465,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 3
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -78,6 +50,34 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
+   "last_epoch": 1797423771,
+   "last_activity_epoch": 1797423774,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Tenth push pass (14:07-14:18). Seven Mashreq applications submitted, all Egypt roles, tracker rows 2391-2397. Every one shows Under Consideration in the Mashreq portal. Submitted, with location and work mode in column N as you asked: - Assistant Manager - Ops-Imports (7545) - REMOTE - Relationship…",
+   "last_epoch": 1797423513,
+   "last_activity_epoch": 1797423515,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M9Z63CSE6DX83ZQYN14NC1B6",
@@ -108,6 +108,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "اتبعتت — الساعة 11:26 صباحًا، في نفس المحادثة. الرسالة اللي ظهرت في الترد: \"You: أكيد أستاذ محمد، رقمي 01500095195 — تحت أمرك في أي وقت. ولو تبعتلي تفاصيل الوظيفة (جهة العمل، المكان، والراتب) أكون شاكر، عشان أكون جاهز للمكالمة.\" تصحيح واحد لازم تعرفه: النص اللي بعتّه كان فيه الرقم 01000095195، وده…",
+   "last_epoch": 1797413193,
+   "last_activity_epoch": 1797423893,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
@@ -134,20 +148,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
-   "last_epoch": 1797409976,
-   "last_activity_epoch": 1797422629,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
