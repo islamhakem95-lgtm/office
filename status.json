@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T08:26:43+02:00",
- "generated_at_epoch": 1797402403,
+ "generated_at": "2026-12-16T08:41:51+02:00",
+ "generated_at_epoch": 1797403311,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,32 +10,32 @@
  },
  "agents": [
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Sixth push pass (08:05-08:11). 6 applications submitted, tracker rows 2312-2332. - Submitted (2312-2317): HR Executive at Medical Company in Doha, HR Assistant at Red Carpet Trading in Doha, Human Resource Specialist in Doha, Receptionist in Jeddah, Client Coordinator in Muscat, and Vehicle…",
-   "last_epoch": 1797401462,
-   "last_activity_epoch": 1797401465,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application: Horizon English School, Jumeirah, Dubai (part of Cognita) - Primary PE Teacher, August 2027. The post went up 13-15 Dec on Alion and FlyTeachers, closes 14 Jan 2027. Route: the school's own careers page carries no vacancies and no email, and the contact address on the FlyTeachers…",
-   "last_epoch": 1797399194,
-   "last_activity_epoch": 1797402396,
+   "last_output": "Taaleem gaps declaration answered No and read back from the page: \"Do you have any gaps in your employment/education history?: No\". Nothing else on that section changed. Business Building sector left exactly as it was on both profiles, and referees stay parked.",
+   "last_epoch": 1797403214,
+   "last_activity_epoch": 1797403215,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797402489,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -66,18 +66,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
    "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797398884,
-   "wakes": 3,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Sixth push pass (08:05-08:11). 6 applications submitted, tracker rows 2312-2332. - Submitted (2312-2317): HR Executive at Medical Company in Doha, HR Assistant at Red Carpet Trading in Doha, Human Resource Specialist in Doha, Receptionist in Jeddah, Client Coordinator in Muscat, and Vehicle…",
+   "last_epoch": 1797401462,
+   "last_activity_epoch": 1797401465,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 6
+   "todo_count": 5
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
