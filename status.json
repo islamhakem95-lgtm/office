@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T04:54:36+02:00",
- "generated_at_epoch": 1797389676,
+ "generated_at": "2026-12-16T05:09:45+02:00",
+ "generated_at_epoch": 1797390585,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "رجعتها. أربع خطوات بالترتيب: 1. النسخة المنشورة: مش هي المشكلة. /exec بيرجّع build 414 والميرور 414 والسويتش v62 — مفيش رول باك ولا نسخة قديمة اتنشرت. الكود اللي شغال هو الأحدث. 2. اللي في الشيت كان فعلاً رجع ليوم أمس: الطلبيات المحفوظة كانت طلبية واحدة بتاريخ 15 ديسمبر 02:01، والأصناف 412 (بدل…",
-   "last_epoch": 1797389619,
-   "last_activity_epoch": 1797389667,
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797390175,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
@@ -28,11 +28,11 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Wuzzuf rule recorded in the push pass: at most one short pass every three hours, a handful of pages each time, and if it throttles again it is left alone for the rest of the day. For Delta and remote roles when Wuzzuf is out, the pass goes to employer career pages and local Delta and Mansoura…",
    "last_epoch": 1797385203,
-   "last_activity_epoch": 1797385204,
+   "last_activity_epoch": 1797390579,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
