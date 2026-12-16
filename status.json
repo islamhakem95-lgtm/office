@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T20:49:13+02:00",
- "generated_at_epoch": 1797446953,
+ "generated_at": "2026-12-16T21:04:22+02:00",
+ "generated_at_epoch": 1797447862,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 18,
   "finished": 4
  },
  "agents": [
@@ -16,10 +16,10 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "While checking the Taaleem profile, since it runs on the same platform as GEMS, I found two things and fixed one. Fixed: the Al-Ferdaws entry on his Taaleem profile also read January 2015. It now reads July 2015 to Present. That is the same factual correction you authorised at GEMS, nothing else…",
-   "last_epoch": 1797446831,
-   "last_activity_epoch": 1797446920,
-   "wakes": 3,
+   "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
+   "last_epoch": 1797447696,
+   "last_activity_epoch": 1797447701,
+   "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
   },
@@ -30,26 +30,12 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Holding cloud browser lease L-qgf42z7nvxukfhrwagihjtn4r3kk2xwl on purpose: the half-filled FAB application and the signed-in session live in that session, and the 20:48 wake resumes from it. It is released as soon as the FAB work is finished or parked. Your instruction is in the wake: fix the…",
-   "last_epoch": 1797446136,
-   "last_activity_epoch": 1797446917,
+   "last_output": "Parked, option 3. Nothing goes to FAB through that history, and I will not raise the delete-and-rebuild with him. Rule recorded for the push passes: a FAB role is only fair game if it can be applied to without leaning on the stored experience entries, where the CV alone carries it. Anything that…",
+   "last_epoch": 1797447352,
+   "last_activity_epoch": 1797447355,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "All three are in the notes: Naukrigulf is mine alone, the angle changes to keyword searches with country pairs plus other free boards that need no account, and a modal that forces a Gulf current-salary figure gets skipped and logged rather than answered with a number. One thing I will watch for now…",
-   "last_epoch": 1797445767,
-   "last_activity_epoch": 1797445769,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -60,10 +46,24 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797446189,
+   "last_activity_epoch": 1797447652,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "All three are in the notes: Naukrigulf is mine alone, the angle changes to keyword searches with country pairs plus other free boards that need no account, and a modal that forces a Gulf current-salary figure gets skipped and logged rather than answered with a number. One thing I will watch for now…",
+   "last_epoch": 1797445767,
+   "last_activity_epoch": 1797445769,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
