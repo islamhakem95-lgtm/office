@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-16T21:19:31+02:00",
- "generated_at_epoch": 1797448771,
+ "generated_at": "2026-12-16T21:34:38+02:00",
+ "generated_at_epoch": 1797449678,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 18,
+  "working": 5,
+  "waiting": 16,
   "finished": 4
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Emirates NBD started, not finished. Status: - The portal already had a profile from an earlier run: Eslam El-Hakim Abd, Mansoura / Daqahliyah / 35511, LinkedIn link, and a CV attached. But the CV attached is CV A (Microfinance Lending and Credit), not the corrected CV C, so that needs swapping. -…",
+   "last_epoch": 1797449293,
+   "last_activity_epoch": 1797449302,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -24,18 +38,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Parked, option 3. Nothing goes to FAB through that history, and I will not raise the delete-and-rebuild with him. Rule recorded for the push passes: a FAB role is only fair game if it can be applied to without leaning on the stored experience entries, where the CV alone carries it. Anything that…",
-   "last_epoch": 1797447352,
-   "last_activity_epoch": 1797448731,
-   "wakes": 7,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
+   "last_epoch": 1797439436,
+   "last_activity_epoch": 1797448941,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -46,10 +60,24 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797447652,
+   "last_activity_epoch": 1797449634,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797449315,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -78,20 +106,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
-   "last_epoch": 1797439436,
-   "last_activity_epoch": 1797445348,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -190,20 +204,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797445718,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
