@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T08:57:00+02:00",
- "generated_at_epoch": 1797404220,
+ "generated_at": "2026-12-16T09:12:09+02:00",
+ "generated_at_epoch": 1797405129,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -32,7 +32,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Taaleem gaps declaration answered No and read back from the page: \"Do you have any gaps in your employment/education history?: No\". Nothing else on that section changed. Business Building sector left exactly as it was on both profiles, and referees stay parked.",
    "last_epoch": 1797403214,
-   "last_activity_epoch": 1797404215,
+   "last_activity_epoch": 1797404217,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
