@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T21:04:22+02:00",
- "generated_at_epoch": 1797447862,
+ "generated_at": "2026-12-16T21:19:31+02:00",
+ "generated_at_epoch": 1797448771,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -18,7 +18,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
    "last_epoch": 1797447696,
-   "last_activity_epoch": 1797447701,
+   "last_activity_epoch": 1797448490,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
@@ -32,7 +32,7 @@
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Parked, option 3. Nothing goes to FAB through that history, and I will not raise the delete-and-rebuild with him. Rule recorded for the push passes: a FAB role is only fair game if it can be applied to without leaning on the stored experience entries, where the CV alone carries it. Anything that…",
    "last_epoch": 1797447352,
-   "last_activity_epoch": 1797447355,
+   "last_activity_epoch": 1797448731,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
