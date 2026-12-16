@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T11:58:48+02:00",
- "generated_at_epoch": 1797415128,
+ "generated_at": "2026-12-16T12:13:58+02:00",
+ "generated_at_epoch": 1797416038,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -18,7 +18,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
    "last_epoch": 1797409976,
-   "last_activity_epoch": 1797415028,
+   "last_activity_epoch": 1797415258,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
@@ -32,7 +32,7 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Crawl delta: 19 of his items now carry a dated egyptdwa price, up from 4 (795 pages cached, no blocks). That is about 2.4 items per 100 pages, better than my earlier estimate, so the full site should cover a few hundred of his items. Two of the nineteen show a real disagreement with the dataset and…",
    "last_epoch": 1797409596,
-   "last_activity_epoch": 1797415059,
+   "last_activity_epoch": 1797415963,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
