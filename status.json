@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T20:04:33+02:00",
- "generated_at_epoch": 1797444273,
+ "generated_at": "2026-12-16T20:18:56+02:00",
+ "generated_at_epoch": 1797445136,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,6 +10,20 @@
  },
  "agents": [
   {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Understood and applied. The 90-minute push pass now works in your order: employer career pages for UAE, Qatar and Oman banks and finance companies first, then walk-in and open-day roles, then boards that take a full application. NaukriGulf is down to one short catch-up pass tomorrow and then…",
+   "last_epoch": 1797444996,
+   "last_activity_epoch": 1797444999,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
@@ -18,7 +32,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "GEMS Founders School Nad Al Hamar, PE Teacher August 2027, is submitted. The site said \"Your application has been submitted successfully to this job posting\", and the posting now offers Withdraw Application. Reference JB1100022262, closes 13 February 2027. Tracker row 2427 is set to Submitted. What…",
    "last_epoch": 1797442145,
-   "last_activity_epoch": 1797443098,
+   "last_activity_epoch": 1797444812,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
@@ -32,21 +46,7 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797444191,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": null,
-   "last_epoch": 1797321787,
-   "last_activity_epoch": 1797443443,
+   "last_activity_epoch": 1797444480,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
@@ -64,20 +64,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Thirteenth push pass (18:38-18:44). Eleven applications submitted on NaukriGulf, tracker rows 2424-2442. ADIB untouched, as agreed. - Submitted (2424-2434): Islamic Financing Operations Officer at Dicetek in Abu Dhabi, LC and TT Operations Executive in Dubai, PMO Analyst / PMO Coordinator (banking)…",
-   "last_epoch": 1797439427,
-   "last_activity_epoch": 1797439429,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -246,6 +232,20 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": null,
+   "last_epoch": 1797321787,
+   "last_activity_epoch": 1797443443,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
