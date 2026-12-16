@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T15:00:44+02:00",
- "generated_at_epoch": 1797426044,
+ "generated_at": "2026-12-16T15:15:50+02:00",
+ "generated_at_epoch": 1797426950,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -18,7 +18,7 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797425914,
+   "last_activity_epoch": 1797426902,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
@@ -32,7 +32,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Both rules are recorded and will be applied from here on. Notice period: 30 days, and I will use that on any form that asks notice, availability to start, or last working day. The Taaleem profile already reads \"1 month or less\", which matches, and nothing of mine stores 20. Current salary in Gulf…",
    "last_epoch": 1797409976,
-   "last_activity_epoch": 1797425834,
+   "last_activity_epoch": 1797426945,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
