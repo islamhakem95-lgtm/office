@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T01:52:50+02:00",
- "generated_at_epoch": 1797378770,
+ "generated_at": "2026-12-16T02:08:00+02:00",
+ "generated_at_epoch": 1797379680,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -18,35 +18,21 @@
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "لقيت السبب الجذري، وده مش تخمين — ده سطر واحد في كود السيرفر. 1. دالة twFill_ (اللي بتبني عروض توريد لكل صنف، واللي التطبيق بيعتمد عليها في سعر ومخزن كل صنف) كانت بتبني كل عرض من غير حقل spid — يعني من غير رقم المنتج في المخزن. الكود بيقول: store, qty, retail, disc, sale, min … ومفيش spid. 2. معنى…",
    "last_epoch": 1797377523,
-   "last_activity_epoch": 1797378556,
+   "last_activity_epoch": 1797379208,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": null,
-   "last_epoch": 1797321787,
-   "last_activity_epoch": 1797378431,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Push pass (00:33-00:45). 18 new applications submitted, all on Bayt Easy Apply with the primary CV on file. Tracker rows: - Submitted: 2192-2206 and 2215-2217 (18 rows). Secretary, Executive Assistant, Executive Secretary, Personal Assistant, Bilingual Secretary, HR Coordinator and HR Specialist…",
    "last_epoch": 1797374699,
-   "last_activity_epoch": 1797374700,
+   "last_activity_epoch": 1797379657,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
@@ -176,6 +162,20 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": null,
+   "last_epoch": 1797321787,
+   "last_activity_epoch": 1797378431,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
