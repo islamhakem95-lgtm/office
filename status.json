@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-16T15:46:08+02:00",
- "generated_at_epoch": 1797428768,
+ "generated_at": "2026-12-16T16:01:21+02:00",
+ "generated_at_epoch": 1797429681,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 15,
+  "working": 4,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "تقرير 16 ديسمبر 16:00 (شوط الـ15:35) — مفيش تقديم جديد في الشوط ده. حصيلة النهاردة: 4 تقديمات (Luna Bespoke، Area Manager، Warehouse Supervisor، Asia Bana — كلهم من بيت ومتأكدين). اللي حصل في الشوط: - بيت الإمارات: كل وظايف خدمة العملاء المتاحة اتقدّم عليها بالفعل (Corporate Services Executive،…",
+   "last_epoch": 1797429520,
+   "last_activity_epoch": 1797429657,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -38,20 +52,6 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "The Saudi filter is in the notes as a standing rule, ahead of the general apply grant, so it wins when they meet. In practice, from the next pass: no application to any Saudi advert that is in-Kingdom only, or that asks for a transferable iqama, a current location inside the Kingdom, or an…",
-   "last_epoch": 1797427878,
-   "last_activity_epoch": 1797427880,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
    "name_ar": "تغذية بيانات الأصناف",
    "name_en": "Arak item data enrichment",
@@ -60,24 +60,24 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797428727,
+   "last_activity_epoch": 1797429540,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797427699,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "The Saudi filter is in the notes as a standing rule, ahead of the general apply grant, so it wins when they meet. In practice, from the next pass: no application to any Saudi advert that is in-Kingdom only, or that asks for a transferable iqama, a current location inside the Kingdom, or an…",
+   "last_epoch": 1797427878,
+   "last_activity_epoch": 1797427880,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -120,20 +120,6 @@
    "wakes": 0,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "اتبعتت — الساعة 11:26 صباحًا، في نفس المحادثة. الرسالة اللي ظهرت في الترد: \"You: أكيد أستاذ محمد، رقمي 01500095195 — تحت أمرك في أي وقت. ولو تبعتلي تفاصيل الوظيفة (جهة العمل، المكان، والراتب) أكون شاكر، عشان أكون جاهز للمكالمة.\" تصحيح واحد لازم تعرفه: النص اللي بعتّه كان فيه الرقم 01000095195، وده…",
-   "last_epoch": 1797413193,
-   "last_activity_epoch": 1797427500,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
@@ -190,6 +176,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797427699,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
