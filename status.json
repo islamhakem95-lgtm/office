@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T18:32:53+02:00",
- "generated_at_epoch": 1797438773,
+ "generated_at": "2026-12-16T18:48:00+02:00",
+ "generated_at_epoch": 1797439680,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,46 +10,46 @@
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Checked the referee-blocked ones for a direct email route, as you asked. British School of Bahrain has none. Its own site says \"For job vacancy-related enquiries, please visit the Inspired Careers website\", and the only address it publishes is the admissions one. So that application can only go…",
-   "last_epoch": 1797437660,
-   "last_activity_epoch": 1797437662,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "التشخيص خلص — لينكدإن Easy Apply مش بيبعت، وخلاص سايبه. اللي حصل في محاولة التشخيص على Chairon House دلوقتي: - ضغطت Easy Apply، والمودال قعد أكتر من 40 ثانية على سبينر التحميل ومفتحش خالص. (الشكل ده حصل النهاردة كمان مع Ermanno وTalent Higher.) - المرة اللي فاتت على نفس الوظيفة، المودال فتح وكملت…",
-   "last_epoch": 1797429693,
-   "last_activity_epoch": 1797438321,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
-   "last_epoch": 1797423771,
-   "last_activity_epoch": 1797438154,
-   "wakes": 3,
+   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
+   "last_epoch": 1797439436,
+   "last_activity_epoch": 1797439438,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Thirteenth push pass (18:38-18:44). Eleven applications submitted on NaukriGulf, tracker rows 2424-2442. ADIB untouched, as agreed. - Submitted (2424-2434): Islamic Financing Operations Officer at Dicetek in Abu Dhabi, LC and TT Operations Executive in Dubai, PMO Analyst / PMO Coordinator (banking)…",
+   "last_epoch": 1797439427,
+   "last_activity_epoch": 1797439429,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "Drip piece 5, for the 19:00 slot. No ask. --- الرد الخامس: Why are you leaving your current job? صفحة واحدة، ٨ دقايق في اليوم. النص: \"I am not leaving because of a problem. I am looking for a bigger step. In my current role I supervise a customer service team, and I have learned a lot, but the next…",
+   "last_epoch": 1797439308,
+   "last_activity_epoch": 1797439313,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -60,7 +60,7 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797438400,
+   "last_activity_epoch": 1797439580,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
@@ -80,6 +80,20 @@
    "todo_count": 6
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Checked the referee-blocked ones for a direct email route, as you asked. British School of Bahrain has none. Its own site says \"For job vacancy-related enquiries, please visit the Inspired Careers website\", and the only address it publishes is the admissions one. So that application can only go…",
+   "last_epoch": 1797437660,
+   "last_activity_epoch": 1797437662,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M9ZQXQ3S8CA85SPFTCM1SGE9",
    "name_ar": "اختبار الإنجليزي في المنصورة",
    "name_en": "Mansoura English test",
@@ -94,18 +108,18 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Agreed on both counts. ADIB is parked, not dropped: the pass instructions now say not to touch it until his answer on Business Building's line of business comes back, and to spend the passes on the boards meanwhile. The moment it arrives, the first application is Business Support Officer (4821) and…",
-   "last_epoch": 1797434398,
-   "last_activity_epoch": 1797434400,
-   "wakes": 7,
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "التشخيص خلص — لينكدإن Easy Apply مش بيبعت، وخلاص سايبه. اللي حصل في محاولة التشخيص على Chairon House دلوقتي: - ضغطت Easy Apply، والمودال قعد أكتر من 40 ثانية على سبينر التحميل ومفتحش خالص. (الشكل ده حصل النهاردة كمان مع Ermanno وTalent Higher.) - المرة اللي فاتت على نفس الوظيفة، المودال فتح وكملت…",
+   "last_epoch": 1797429693,
+   "last_activity_epoch": 1797438321,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 3
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -162,20 +176,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Picks for 12-16. 1) \"مدير خدمات العملاء — Mashreq Gold، دبي إنترنت سيتي. خدمة مباشرة لعملاء Gold: تنفيذ طلبات الخدمة وحل الاحتياجات بسرعة ودعم مديري العلاقات. مطلوب ٣ لـ٥ سنين خبرة. الراتب مش معلن. اللينك:…",
-   "last_epoch": 1797409009,
-   "last_activity_epoch": 1797409014,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
