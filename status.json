@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-16T09:12:09+02:00",
- "generated_at_epoch": 1797405129,
+ "generated_at": "2026-12-16T09:27:18+02:00",
+ "generated_at_epoch": 1797406038,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 4,
+  "waiting": 14,
   "finished": 7
  },
  "agents": [
   {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "Dec 16 check complete. Student role dashboard message box is empty. The similarity page is unchanged, blank request fields and no request/result/status/percentage/download. Student result page has only the term label 2025-2026, second semester, first round, with no results. No new notice, council…",
-   "last_epoch": 1797403955,
-   "last_activity_epoch": 1797403959,
-   "wakes": 1,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "j4 new-opening scan (09:12-09:15). Five new roles applied to, tracker rows 2333-2342. Submitted: - HR Officer, Confidential Company, Kuwait (2333) - Sales Development Representative, Fintech & Payments, Jigsaw HR Consultants, Dubai (2334) - Sales Consultant, Aljomaih Automotive, Saudi Arabia (2335)…",
+   "last_epoch": 1797405295,
+   "last_activity_epoch": 1797405297,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 3
+   "todo_count": 5
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -32,24 +32,52 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Taaleem gaps declaration answered No and read back from the page: \"Do you have any gaps in your employment/education history?: No\". Nothing else on that section changed. Business Building sector left exactly as it was on both profiles, and referees stay parked.",
    "last_epoch": 1797403214,
-   "last_activity_epoch": 1797404217,
+   "last_activity_epoch": 1797406025,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Sixth push pass (08:05-08:11). 6 applications submitted, tracker rows 2312-2332. - Submitted (2312-2317): HR Executive at Medical Company in Doha, HR Assistant at Red Carpet Trading in Doha, Human Resource Specialist in Doha, Receptionist in Jeddah, Client Coordinator in Muscat, and Vehicle…",
-   "last_epoch": 1797401462,
-   "last_activity_epoch": 1797401465,
-   "wakes": 7,
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "اتبعتت. الرسالة وصلت لـ Mohamed Lashen الساعة 10:30 مساءً. config-h فتح صفحة الرسائل فورًا (عكس config-b)، وفتحت المحادثة معاه وكتبت النص بالحرف زي ما هو موافق عليه وبعتّ. المحادثة دلوقتي بتقول: \"Mohamed Lashen 10:30 PM — You: وعليكم السلام ورحمة الله، أستاذ محمد...\" والنص ظاهر كامل في الترد…",
+   "last_epoch": 1797366632,
+   "last_activity_epoch": 1797405940,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
+   "last_epoch": 1797352764,
+   "last_activity_epoch": 1797405732,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": "Dec 16 check complete. Student role dashboard message box is empty. The similarity page is unchanged, blank request fields and no request/result/status/percentage/download. Student result page has only the term label 2025-2026, second semester, first round, with no results. No new notice, council…",
+   "last_epoch": 1797403955,
+   "last_activity_epoch": 1797403959,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -78,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "اتبعتت. الرسالة وصلت لـ Mohamed Lashen الساعة 10:30 مساءً. config-h فتح صفحة الرسائل فورًا (عكس config-b)، وفتحت المحادثة معاه وكتبت النص بالحرف زي ما هو موافق عليه وبعتّ. المحادثة دلوقتي بتقول: \"Mohamed Lashen 10:30 PM — You: وعليكم السلام ورحمة الله، أستاذ محمد...\" والنص ظاهر كامل في الترد…",
-   "last_epoch": 1797366632,
-   "last_activity_epoch": 1797402314,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -148,20 +162,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "No 6:30 PM card today: the Planner shows only the 12:30 card and my 12:33 story for Dec 15, and nothing is scheduled at 18:30 or 20:30. The newest post on the page is still the 12:30 one, so there was nothing to share this evening. Yesterday's 6:30 card was a scheduled one, today it simply is not…",
-   "last_epoch": 1797352764,
-   "last_activity_epoch": 1797402145,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
