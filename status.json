@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T18:17:44+02:00",
- "generated_at_epoch": 1797437864,
+ "generated_at": "2026-12-16T18:32:53+02:00",
+ "generated_at_epoch": 1797438773,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 19,
+  "working": 5,
+  "waiting": 16,
   "finished": 4
  },
  "agents": [
@@ -24,6 +24,34 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "التشخيص خلص — لينكدإن Easy Apply مش بيبعت، وخلاص سايبه. اللي حصل في محاولة التشخيص على Chairon House دلوقتي: - ضغطت Easy Apply، والمودال قعد أكتر من 40 ثانية على سبينر التحميل ومفتحش خالص. (الشكل ده حصل النهاردة كمان مع Ermanno وTalent Higher.) - المرة اللي فاتت على نفس الوظيفة، المودال فتح وكملت…",
+   "last_epoch": 1797429693,
+   "last_activity_epoch": 1797438321,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
+   "last_epoch": 1797423771,
+   "last_activity_epoch": 1797438154,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
    "name_ar": "تغذية بيانات الأصناف",
    "name_en": "Arak item data enrichment",
@@ -32,10 +60,24 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797437675,
+   "last_activity_epoch": 1797438400,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797438513,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M9ZQXQ3S8CA85SPFTCM1SGE9",
@@ -66,20 +108,6 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "التشخيص خلص — لينكدإن Easy Apply مش بيبعت، وخلاص سايبه. اللي حصل في محاولة التشخيص على Chairon House دلوقتي: - ضغطت Easy Apply، والمودال قعد أكتر من 40 ثانية على سبينر التحميل ومفتحش خالص. (الشكل ده حصل النهاردة كمان مع Ermanno وTalent Higher.) - المرة اللي فاتت على نفس الوظيفة، المودال فتح وكملت…",
-   "last_epoch": 1797429693,
-   "last_activity_epoch": 1797431108,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
@@ -91,20 +119,6 @@
    "last_activity_epoch": 1797427880,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
-   "last_epoch": 1797423771,
-   "last_activity_epoch": 1797434542,
-   "wakes": 3,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -190,20 +204,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797434906,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
