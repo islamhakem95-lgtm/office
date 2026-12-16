@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-16T09:57:36+02:00",
- "generated_at_epoch": 1797407856,
+ "generated_at": "2026-12-16T10:12:46+02:00",
+ "generated_at_epoch": 1797408766,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 15,
+  "working": 5,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "تقرير 16 ديسمبر 10:11 (شوط الصبح) — 4 تقديمات اتبعتوا، كلهم متأكدين من بيت. 1. Operations Manager — Private Estate | Luna Bespoke، دبي — 29,380–33,053 درهم. سؤال الفورم: \"بتتكلم روسي؟\" → لا. 2. Area Manager — Confidential Company، الإمارات — سؤال الراتب المتوقع → 11000 درهم. 3. Warehouse and…",
+   "last_epoch": 1797408665,
+   "last_activity_epoch": 1797408682,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
+   "last_epoch": 1797408297,
+   "last_activity_epoch": 1797408299,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -16,9 +44,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for the page, last 24 hours. Quiet on the customer side. No new Messenger messages and no new comments. سامح الشبح's thread closed on our reply at 12:22 AM on Dec 15 and he has not written since. The three old untouched threads still have nothing new. Publishing yesterday, as the…",
-   "last_epoch": 1797407645,
-   "last_activity_epoch": 1797407852,
+   "last_output": "Understood, and it is recorded. Three things changed on my side: 1. The hourly check now carries the rule: never promise delivery, never use the \"deliv\" saved reply (it says delivery everywhere with no minimum), and any delivery question comes to you before I answer. 2. My notes file now has it as…",
+   "last_epoch": 1797408122,
+   "last_activity_epoch": 1797408124,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
@@ -30,19 +58,33 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
-   "last_output": "Phase 2, first pass. I built the egyptdwa crawler and wired it in, but I have to flag a cost problem before spending it. WHAT IS BUILT AND RUNNING - fetch_egyptdwa.py: polite crawler (1.5-2s between requests, jitter, hard stop on 403/429/503), every page cached in SQLite, never fetched twice,…",
-   "last_epoch": 1797407360,
-   "last_activity_epoch": 1797407827,
+   "last_output": "Running option 1, paced as you set it. Two things you need: the first real delta, and a bug I found and fixed in the merge. CRAWL STATE 312 pages cached (1% of the 29,443), 300 with a price, zero blocks. The crawler now refuses to run again the same day if it ever gets a 403/429/503, and the cache…",
+   "last_epoch": 1797408075,
+   "last_activity_epoch": 1797408753,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Taaleem gaps declaration answered No and read back from the page: \"Do you have any gaps in your employment/education history?: No\". Nothing else on that section changed. Business Building sector left exactly as it was on both profiles, and referees stay parked.",
+   "last_epoch": 1797403214,
+   "last_activity_epoch": 1797407876,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Seventh push pass (09:36-09:40). 6 applications submitted, tracker rows 2343-2356. - Submitted (2343-2348): Accounts and Administration Executive at Qoravanta in Dubai, Admin and Sales Coordinator at GTech in Abu Dhabi, HR Executive (Time and Attendance) at Al Faris, Operations Associate - Loans…",
    "last_epoch": 1797406818,
@@ -50,20 +92,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "اتبعتت. الرسالة وصلت لـ Mohamed Lashen الساعة 10:30 مساءً. config-h فتح صفحة الرسائل فورًا (عكس config-b)، وفتحت المحادثة معاه وكتبت النص بالحرف زي ما هو موافق عليه وبعتّ. المحادثة دلوقتي بتقول: \"Mohamed Lashen 10:30 PM — You: وعليكم السلام ورحمة الله، أستاذ محمد...\" والنص ظاهر كامل في الترد…",
-   "last_epoch": 1797366632,
-   "last_activity_epoch": 1797407853,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -94,20 +122,6 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Taaleem gaps declaration answered No and read back from the page: \"Do you have any gaps in your employment/education history?: No\". Nothing else on that section changed. Business Building sector left exactly as it was on both profiles, and referees stay parked.",
-   "last_epoch": 1797403214,
-   "last_activity_epoch": 1797406025,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
@@ -133,20 +147,6 @@
    "last_activity_epoch": 1797382599,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Interview invitation, and it needs him personally. Humanloop, Call Center Representative: \"You're invited to interview\". It is a 10-15 minute introductory conversation with an AI interviewer, available any time in the next 72 hours, from jj@withjj.com at 20:50 Cairo tonight. What it demands, so he…",
-   "last_epoch": 1797364980,
-   "last_activity_epoch": 1797397459,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
