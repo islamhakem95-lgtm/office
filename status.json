@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-16T17:32:15+02:00",
- "generated_at_epoch": 1797435135,
+ "generated_at": "2026-12-16T17:47:46+02:00",
+ "generated_at_epoch": 1797436066,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 15,
-  "finished": 6
+  "working": 4,
+  "waiting": 17,
+  "finished": 4
  },
  "agents": [
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
+   "id": "agent-01M9ZQXQ3S8CA85SPFTCM1SGE9",
+   "name_ar": "اختبار الإنجليزي في المنصورة",
+   "name_en": "Mansoura English test",
+   "track": "masters",
    "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Agreed on both counts. ADIB is parked, not dropped: the pass instructions now say not to touch it until his answer on Business Building's line of business comes back, and to spend the passes on the boards meanwhile. The moment it arrives, the first application is Business Support Officer (4821) and…",
-   "last_epoch": 1797434398,
-   "last_activity_epoch": 1797434400,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
+   "working_on": "بيسأل مركز اللغات وUDC في جامعة المنصورة عن اختبار الإنجليزي اللي فولبرايت بتقبله (٥٥٠): الرسوم والمواعيد.",
+   "last_output": "Findings: the Mansoura \"Egyptian universities\" English test is real, but its fee, dates and score format are not published anywhere. Here is what I could establish from the university's own pages, and exactly what still needs a phone call. 1) What Fulbright actually accepts (checked, not from…",
+   "last_epoch": 1797435757,
+   "last_activity_epoch": 1797435762,
+   "wakes": 0,
+   "subscriptions": 1,
+   "todo_count": 1
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -32,24 +32,10 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Correction before anything else: Al Shohub 3267 is already applied. It went in on 29 November. When I opened it the portal said \"You already applied for this job\" and stopped me. My 17:07 note that it was unapplied was wrong, and the cause was my own reading: the profile list shows five…",
    "last_epoch": 1797433986,
-   "last_activity_epoch": 1797433988,
+   "last_activity_epoch": 1797436050,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
-   "last_epoch": 1797423771,
-   "last_activity_epoch": 1797434542,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
@@ -60,7 +46,7 @@
    "working_on": "بيلمّ بيانات كل صنف من مصادر كتير على النت (مش توّريد بس): الاسم، المادة الفعّالة، الباركود، والسعر.",
    "last_output": "Paused the crawl for one cycle and ran the Jumia pass over the non-medicine items. Result: Jumia is a link source for these items, not a data source. Here is the evidence. WHAT I DID Browser pass on jumia.com.eg (its Cloudflare check cleared itself; no block, no captcha). For 69 of his unmatched…",
    "last_epoch": 1797420598,
-   "last_activity_epoch": 1797434771,
+   "last_activity_epoch": 1797435961,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
@@ -78,6 +64,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Agreed on both counts. ADIB is parked, not dropped: the pass instructions now say not to touch it until his answer on Business Building's line of business comes back, and to spend the passes on the boards meanwhile. The moment it arrives, the first application is Business Support Officer (4821) and…",
+   "last_epoch": 1797434398,
+   "last_activity_epoch": 1797434400,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -105,6 +105,20 @@
    "last_activity_epoch": 1797427880,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "2:20 PM check: nothing waiting. Messenger has no new customer messages (newest is still Samah Rada, Page replied last), and the Dec 16 12:30 post has no comments. Tonight: the planner has a 6:30 PM post with a 6:36 story slot, so I set a one-shot wake for 6:33 to share that card to the 14 groups…",
+   "last_epoch": 1797423771,
+   "last_activity_epoch": 1797434542,
+   "wakes": 3,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -304,20 +318,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M9TDC5M7DBF3F0T9JFBHSVFF",
-   "name_ar": "تحليل منافسي برامج الصيدلية",
-   "name_en": "Pharmacy software rivals",
-   "track": "pharmacy",
-   "state": "finished",
-   "working_on": "بيحلّل برامج الصيدلية المنافسة (زي السهل) ويطلع اللي أراك ناقصه.",
-   "last_output": "التحليل والخطة اتبعتوا في رسالتين ورا بعض: \"الجزء الأول: التحليل التنافسي\" و\"الجزء الثاني: الخطة\". النص جاهز للعرض زي ما هو، وملمستش أي برنامج ولا عدلت حاجة في أراك. أهم 3 نتائج: 1. المنافس الحقيقي مش الأنظمة العالمية، هو \"دواي\" المصري: 5,000 ج/سنة أو 500 ج/شهر للفرع، شغال أوفلاين على ويندوز…",
-   "last_epoch": 1797256642,
-   "last_activity_epoch": 1797256643,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
    "id": "agent-01M9QSTGMDSRTF6AA89JKQ70D3",
    "name_ar": "وارد واتساب أراك",
    "name_en": "Arak WhatsApp inbox",
@@ -355,20 +355,6 @@
    "last_output": "Both drafts and the rate evidence are in the first attachment. Nothing created on either site, nothing live. The rate answer first, because it changed my mind. Live English tutors on أستاذي in المنصورة today: 100, 150, 165 and 180 EGP/hour. The 165-550 band I quoted before is a Cairo and Gulf…",
    "last_epoch": 1796997021,
    "last_activity_epoch": 1796997029,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M9CG6CT59WCRMGA6PJ81FDRH",
-   "name_ar": "حسابات خلود",
-   "name_en": "Khloud accounts",
-   "track": "documents",
-   "state": "finished",
-   "working_on": "بيفحص حسابات خلود واحد واحد، من غير ما يغيّر باسورد لحد ما إسلام يوافق.",
-   "last_output": "One line each. Nothing was clicked, no password set, one request per service. - ChatGPT: inconclusive, and no reset route exists. Her address on the login form jumps straight to \"Sign in with Google\", there is no password-reset form, and no mail arrived. Nothing sent. - Manus: inconclusive. Same…",
-   "last_epoch": 1796970496,
-   "last_activity_epoch": 1796970498,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
