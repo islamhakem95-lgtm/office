@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-16T07:26:05+02:00",
- "generated_at_epoch": 1797398765,
+ "generated_at": "2026-12-16T07:41:14+02:00",
+ "generated_at_epoch": 1797399674,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application: Horizon English School, Jumeirah, Dubai (part of Cognita) - Primary PE Teacher, August 2027. The post went up 13-15 Dec on Alion and FlyTeachers, closes 14 Jan 2027. Route: the school's own careers page carries no vacancies and no email, and the contact address on the FlyTeachers…",
+   "last_epoch": 1797399194,
+   "last_activity_epoch": 1797399195,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
+   "last_epoch": 1797389878,
+   "last_activity_epoch": 1797398884,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -38,20 +66,6 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797395279,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -64,20 +78,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application: Sama International School, Abu Dhabi (Khalifa City) - Physical Education Teacher, primary and secondary. The post went up yesterday on the Alion job board; the school is SAMA / SIS, formerly the Italian International School, an IB World School running the American curriculum. It…",
-   "last_epoch": 1797382578,
-   "last_activity_epoch": 1797395325,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
