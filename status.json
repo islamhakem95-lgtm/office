@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T21:49:34+02:00",
- "generated_at_epoch": 1797536974,
+ "generated_at": "2026-12-17T22:04:43+02:00",
+ "generated_at_epoch": 1797537883,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -9,6 +9,20 @@
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "21:35 sweep: one more submitted, and this is the best-fit role of the week so far. Submitted: Service Quality Officer (Contact Center), Air Arabia Group, Manama, Bahrain. Bayt listed it (75603011); the actual application went through Air Arabia's own careers site (job 18294). Confirmed submitted:…",
+   "last_epoch": 1797537716,
+   "last_activity_epoch": 1797537718,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
@@ -24,20 +38,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
-   "last_epoch": 1797536229,
-   "last_activity_epoch": 1797536230,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
@@ -50,6 +50,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
+   "last_epoch": 1797536229,
+   "last_activity_epoch": 1797536230,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -78,20 +92,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "15:35 sweep: one real application in, and it is a good one. Submitted: Customer Service Supervisor, confidential fragrance/retail company, on-site New Cairo. Bayt listed it, the actual form was on Workable (jobs.workable.com/view/syqPqbHVuWiWUcsRNmNMWb), and the page now shows \"Applied\". Why it…",
-   "last_epoch": 1797515704,
-   "last_activity_epoch": 1797515706,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
