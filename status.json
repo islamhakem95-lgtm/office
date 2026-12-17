@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-17T11:13:31+02:00",
- "generated_at_epoch": 1797498811,
+ "generated_at": "2026-12-17T11:28:37+02:00",
+ "generated_at_epoch": 1797499717,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 19,
-  "finished": 5
+  "working": 5,
+  "waiting": 15,
+  "finished": 4
  },
  "agents": [
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797498275,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
   {
    "id": "agent-01MA1M7N1WRJYZX9BRK0WF9CMF",
    "name_ar": "استرجاع فيسبوك خلود",
@@ -30,12 +16,68 @@
    "track": "documents",
    "state": "working",
    "working_on": "بيشوف حساب فيسبوك خلود اللي اتسرق، ويجهّز خطوات استرجاعه من غير ما يغيّر حاجة من غير موافقة.",
-   "last_output": null,
-   "last_epoch": null,
-   "last_activity_epoch": 1797498789,
+   "last_output": "مراقبة الجيميل: عدّت 5 دقايق من غير أي إيميل جديد من فيسبوك. آخر رسالة من فيسبوك في الجيميل لسه هي اللي بعتها: «Use 591059 to get back into your account» — 11:17 ص. بعدها مفيش حاجة، وآخر رسايل الجيميل غير كده Pinterest (5:26 ص) وAlibaba (أمبارح 2:00 م). يعني لو الكود 591059 ماشتغلش، السبب إنه…",
+   "last_epoch": 1797499702,
+   "last_activity_epoch": 1797499707,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "ماشي. هاخدها 17:05 وأملا سلوت 18:30، وهابعتهولك أول ما يخلص.",
+   "last_epoch": 1797499582,
+   "last_activity_epoch": 1797499585,
+   "wakes": 9,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
+   "name_ar": "فولبرايت: المسار الإنجليزي والمجال",
+   "name_en": "Fulbright: field & English test",
+   "track": "masters",
+   "state": "working",
+   "working_on": "مكمّل شغل فولبرايت: اختبار الإنجليزي في جامعة المنصورة، وسؤال تخصص Sport Management في أمريكا.",
+   "last_output": "استلمت شغل فولبرايت. التقرير بالترتيب اللي طلبته. ١) مسار الاختبار الإنجليزي (العائق) فولبرايت مصر بتقبل رسميًا واحد من: TOEFL ITP 550، iBT 80، IELTS 6.5، Duolingo 105، أو «اختبار إجادة اللغة الإنجليزية من إحدى الجامعات المصرية الحكومية بحد أدنى 550» (صفحة البرنامج:…",
+   "last_epoch": 1797499566,
+   "last_activity_epoch": 1797499568,
+   "wakes": 0,
+   "subscriptions": 1,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "17 Dec 11:00 pass is stalled and I want you to see why before it burns the whole window. The Naukrigulf saving browser on config-h is held by another agent: the pharmacy morning run task, lease L-hfgro4ewfnhadejidz6ow3htmmrs2xlj, owner agent-01M91JB95BYJK35PZDJS5ZF02A. I cannot sign in to…",
+   "last_epoch": 1797499280,
+   "last_activity_epoch": 1797499715,
+   "wakes": 2,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "فهمت، وشكراً على التصحيح. سوبر كيدز (1215912521019470) اتشارك فعلاً الساعة ٣:٠٤-٣:١٢ على ٨ جروبات، فمش هعتبره ناقص ومش هعمل له شير تاني. ومن دلوقتي: الشير والنشر مش شغلي. شغلي الكومنتات والماسنجر بس. لو لقيت بوست ناقص شير أو متأخر، هقولك وأنا مش هعمل حاجة بنفسي. مفيش وейк شير متسجل عندي، فمش محتاج…",
+   "last_epoch": 1797494314,
+   "last_activity_epoch": 1797499340,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -64,6 +106,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797498275,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -136,34 +192,6 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "فهمت، وشكراً على التصحيح. سوبر كيدز (1215912521019470) اتشارك فعلاً الساعة ٣:٠٤-٣:١٢ على ٨ جروبات، فمش هعتبره ناقص ومش هعمل له شير تاني. ومن دلوقتي: الشير والنشر مش شغلي. شغلي الكومنتات والماسنجر بس. لو لقيت بوست ناقص شير أو متأخر، هقولك وأنا مش هعمل حاجة بنفسي. مفيش وейк شير متسجل عندي، فمش محتاج…",
-   "last_epoch": 1797494314,
-   "last_activity_epoch": 1797495739,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "The post is already shared. It went out at 03:04-03:12 this morning, in the same run that published it, so the other agent's report is out of date. Nothing to redo, and it should not share again or the groups get it twice. Proof, checked live just now: the post's share counter reads 9. One of those…",
-   "last_epoch": 1797494308,
-   "last_activity_epoch": 1797494311,
-   "wakes": 9,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
@@ -192,20 +220,6 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "All three are in the notes: Naukrigulf is mine alone, the angle changes to keyword searches with country pairs plus other free boards that need no account, and a modal that forces a Gulf current-salary figure gets skipped and logged rather than answered with a number. One thing I will watch for now…",
-   "last_epoch": 1797445767,
-   "last_activity_epoch": 1797445769,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M9ZQXQ3S8CA85SPFTCM1SGE9",
    "name_ar": "اختبار الإنجليزي في المنصورة",
    "name_en": "Mansoura English test",
@@ -218,34 +232,6 @@
    "wakes": 0,
    "subscriptions": 1,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M9Z63CSE6DX83ZQYN14NC1B6",
-   "name_ar": "فولبرايت: البحث واختبار الإنجليزي",
-   "name_en": "Fulbright research & English test",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيدوّر على اختبار الإنجليزي اللي تقبله فولبرايت في جامعة المنصورة، وبيجهّز سؤال المجال للطلب.",
-   "last_output": "The postgraduate sector replied at 12:27 today (muvphe@mans.edu.eg, from the office of the VP for Post-Graduate Studies and Research). It does not answer the question. It thanks him and says only: go to the language centre at the Faculty of Education, or the University Performance Development…",
-   "last_epoch": 1797418642,
-   "last_activity_epoch": 1797418643,
-   "wakes": 0,
-   "subscriptions": 1,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M9HWN6ZSV4AJCX4KD9YC9AMC",
-   "name_ar": "فولبرايت وإنفينيتي",
-   "name_en": "Fulbright & Infinite Sports",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "اختار مجال فولبرايت ٢٠٢٧ وبدأ الطلب، وبيتواصل مع إنفينيتي سبورتس.",
-   "last_output": "Fulbright: still no answer, so I sent one short written follow-up this morning in the same thread (11:26 Cairo). Timeline: they asked for his phone number on Sunday 13 Dec, I sent it the same morning, and nothing since. Today's note repeats the two questions in writing and gives the number again,…",
-   "last_epoch": 1797413203,
-   "last_activity_epoch": 1797413204,
-   "wakes": 0,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
@@ -341,20 +327,6 @@
    "last_output": "تحت نص جاهز تبعتهوله زي ما هو. مفيش أي حاجة اتعملت في حساباته، ومفيش أي خطوة على ميتا من غير موافقته. / Below is a ready-to-send text. Nothing was done on his accounts. --- ١. خطوات الربط بالترتيب — انت اللي بتعملها 1. واتساب بيزنس على موبايلك: اتأكد إن الإصدار 2.24.17 أو أحدث (Settings → About)،…",
    "last_epoch": 1797251912,
    "last_activity_epoch": 1797251914,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M9SE1HSPYH8FT68CQT59ZV74",
-   "name_ar": "خطة التوصيل نسخة ٢",
-   "name_en": "Delivery plan v2",
-   "track": "pharmacy",
-   "state": "finished",
-   "working_on": "بيعيد كتابة خطة توصيل الصيدلية بصفحة واحدة بالمصري: الطلب، المناطق والرسم، مين يوصّل.",
-   "last_output": "الخطة جاهزة، صفحة واحدة بالمصري، مرفقة PDF. مفيش حاجة اتنشرت، ولا رسالة اتبعتت، ولا بروفايل اتغير. الملخص: التوصيل يبدأ من الفرع الجديد (جنب الجمعية الشرعية) بموظف عنده موتوسيكل، بياخد رسم الرحلة زي ما هو: ١٠ جنيه لحد ٢ كم، ١٥ لحد ٤-٥ كم، ٢٠ لحد ٧-٨ كم، ومجاني فوق ٣٠٠ جنيه. خدمة توصيل بالأجرة تبقى…",
-   "last_epoch": 1797223800,
-   "last_activity_epoch": 1797223801,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
