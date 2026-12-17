@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T03:23:28+02:00",
- "generated_at_epoch": 1797470608,
+ "generated_at": "2026-12-17T03:38:37+02:00",
+ "generated_at_epoch": 1797471517,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Share run finished. The Super Kids post is live and shared to eight groups as the page. Nothing posted twice. Post: https://www.facebook.com/100078021998153/posts/1215912521019470/ Share counter reads 9: one was already there before I started (the other admin), eight are mine. Core six, all landed:…",
-   "last_epoch": 1797470006,
-   "last_activity_epoch": 1797470009,
-   "wakes": 8,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "تكملة على تنبيه 02:29 — وقفت فحص الشيت كل ساعة. 1. جرّبته 03:28 وطلع لسه مرفوض، وأداة جوجل نفسها بتقول مايتكررش الفحص لحد ما الحساب يتوصل تاني. 2. عشان كده شلت الفحص المؤقت (كان كل ساعة). مفيش حاجة شغالة دلوقتي على الشيت من ناحيتي، وده مقصود مش إهمال: حماية الكتابة القديمة شغالة على السيرفر جوه…",
+   "last_epoch": 1797470939,
+   "last_activity_epoch": 1797470945,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 4
+   "todo_count": 6
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -52,6 +52,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "Share run finished. The Super Kids post is live and shared to eight groups as the page. Nothing posted twice. Post: https://www.facebook.com/100078021998153/posts/1215912521019470/ Share counter reads 9: one was already there before I started (the other admin), eight are mine. Core six, all landed:…",
+   "last_epoch": 1797470006,
+   "last_activity_epoch": 1797470009,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
@@ -64,20 +78,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تنبيه تشغيلي: انقطع وصولي لقراءة شيت بيانات عرق (مش مشكلة في التطبيق نفسه). 1. الساعة 02:28 (القاهرة) حساب جوجل islamhakem95@std.mans.edu.eg — وهو الحساب اللي بقرأ بيه شيت البيانات — اترفض (invalid_grant) في Drive وSheets. كمان khloudyassen1234@gmail.com مرفوض. 2. آخر قراءة ناجحة 01:28: الحالة…",
-   "last_epoch": 1797467367,
-   "last_activity_epoch": 1797467368,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
