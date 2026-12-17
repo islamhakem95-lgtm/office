@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T12:44:02+02:00",
- "generated_at_epoch": 1797504242,
+ "generated_at": "2026-12-17T12:59:12+02:00",
+ "generated_at_epoch": 1797505152,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 17,
   "finished": 5
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "صورة (ج) — النتايج بأسعار حقيقية بعد إصلاح السلسلة: fix_pos_price2.png (390px، بحث «شامبو»): 3 نتايج، وواحد منهم «شامبو تفاح أخضر 78.00» جاي من سعر التوريد (PH_CACHE tw.final=78، والكتالوج سعره 0) — يعني الفولباك بتاع توريد شغال. والتاني «شامبو هيربال 64.00» جاي من سعر الكتالوج. مفيش أي صفر في…",
-   "last_epoch": 1797504190,
-   "last_activity_epoch": 1797504230,
+   "last_output": "مراقبة الـ10 دقايق بعد النشر: كله سليم — / = 200 وحجمه 1,626,042 وفيه nav432 وsrcChip، /sw.js = v65، /cat/b_00300.json = 200، /exec الجديد = 200. مفيش أي شكوى عن شاشة مكسورة، ومفيش حاجة محتاجة رجوع. (المشكلة المفتوحة الوحيدة هي حفظ عميل قديم فوق بيانات الشيت، ومستني كلمتك إن الأجهزة اتقفلت.)",
+   "last_epoch": 1797504879,
+   "last_activity_epoch": 1797504881,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797503796,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
@@ -106,6 +92,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797503796,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
