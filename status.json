@@ -1,20 +1,62 @@
 {
- "generated_at": "2026-12-17T08:56:49+02:00",
- "generated_at_epoch": 1797490609,
+ "generated_at": "2026-12-17T09:11:58+02:00",
+ "generated_at_epoch": 1797491518,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 19,
+  "working": 3,
+  "waiting": 17,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "«املأ البيانات الناقصة» بقت شاشة، جاهزة محليًا (الصورة من نفس الكود، 390): 1) شاشة مستقلة براوت ورجوع، بتتفتح من الإعدادات ← الأصناف ← زر «املأ البيانات الناقصة»، والرجوع منها بيرجع للإعدادات مش للنواقص. 2) فوق فلاتر بعدّاد: الكل (5) · ناقص سعر (1) · ناقص باركود (4) · ناقص وحدة (5)، والأصناف مرتبة…",
+   "last_epoch": 1797491468,
+   "last_activity_epoch": 1797491470,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Morning check on Mohamed Lashen: still no reply. The thread's newest message is still ours from 16 Dec, 11:26 AM (the number plus the request for employer, location and salary band). He has not written back. So here is the one reminder, for his yes before I send anything. It goes out only if you…",
+   "last_epoch": 1797491254,
+   "last_activity_epoch": 1797491258,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Schrole status switched. The profile now reads \"Looking for future roles\" with \"Available from 16 Jan 2027\", checked on a fresh page load. Taaleem stays on his list as you said. Nothing else open on the portals from my side.",
+   "last_epoch": 1797491219,
+   "last_activity_epoch": 1797491259,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
    "track": "masters",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
    "last_output": "The university Gmail connection for islamhakem95@std.mans.edu.eg lost authorization today; search reports invalid_grant and says not to retry. I have not asked him to reconnect because account reconnection is coordinated by you. Portal guidance currently shows config-c recently blocked at 6:41 AM…",
    "last_epoch": 1797490304,
@@ -22,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "https://app.instinct.com/session/connect/google-workspace?r=request_IX3P5YS2T56C3NECV4YAF7CRXLOXXGXW&src=web",
-   "last_epoch": 1797489373,
-   "last_activity_epoch": 1797489374,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -78,34 +106,6 @@
    "wakes": 9,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "21:35 sweep, done. 1) New application submitted: Team Leader - Call Center, Sharjah Islamic Bank (Sharjah, UAE), Bayt job 75648741. Bayt hands off to the bank's own site, where the form is just his email plus a reCAPTCHA; the page came back \"Thank you for applying!\". Requirements are 3+ years…",
-   "last_epoch": 1797450969,
-   "last_activity_epoch": 1797450976,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
-   "last_epoch": 1797447696,
-   "last_activity_epoch": 1797487155,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
