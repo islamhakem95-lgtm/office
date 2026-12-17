@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T01:06:30+02:00",
- "generated_at_epoch": 1797548790,
+ "generated_at": "2026-12-18T01:21:39+02:00",
+ "generated_at_epoch": 1797549699,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
-   "last_epoch": 1797529894,
-   "last_activity_epoch": 1797547634,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
+   "last_epoch": 1797494917,
+   "last_activity_epoch": 1797549051,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -80,6 +80,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
+   "last_epoch": 1797529894,
+   "last_activity_epoch": 1797547634,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -133,20 +147,6 @@
    "last_activity_epoch": 1797496962,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
-   "last_epoch": 1797494917,
-   "last_activity_epoch": 1797546565,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
