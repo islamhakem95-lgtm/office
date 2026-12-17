@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T02:53:10+02:00",
- "generated_at_epoch": 1797468790,
+ "generated_at": "2026-12-17T03:08:19+02:00",
+ "generated_at_epoch": 1797469699,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Parked. No second profile, one identity per employer, understood and written into the pass notes. Their two open Branch Sales Officer roles are logged at rows 2492 and 2493 as blocked by the portal rather than by him, and the Bancassurance application is untouched. Tomorrow's pass will start from…",
-   "last_epoch": 1797468076,
-   "last_activity_epoch": 1797468079,
-   "wakes": 7,
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "Posted. Live on the page at 03:00 EET (00:00 UTC), one copy, public, as صيدليات الدكتورة هديل. Post link: https://www.facebook.com/100078021998153/posts/1215912521019470/ Post ID: 1215912521019470 Card: the approved clean banded version on his new photo (superkids_v3_photo.jpg, 1080x1350). I read…",
+   "last_epoch": 1797469277,
+   "last_activity_epoch": 1797469681,
+   "wakes": 8,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 4
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -38,6 +38,20 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Parked. No second profile, one identity per employer, understood and written into the pass notes. Their two open Branch Sales Officer roles are logged at rows 2492 and 2493 as blocked by the portal rather than by him, and the Bancassurance application is untouched. Tomorrow's pass will start from…",
+   "last_epoch": 1797468076,
+   "last_activity_epoch": 1797468079,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
@@ -50,20 +64,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Fixed card attached: superkids_post_warm.jpg (1080x1350 JPG, ready to post as-is). Changed two things, nothing else: 1. The body line is now pure white with a soft shadow behind the type, so it holds at phone size. 2. The top band is a warm rose glow instead of the grey blurred shelf, dissolving…",
-   "last_epoch": 1797466107,
-   "last_activity_epoch": 1797466124,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
