@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T09:11:58+02:00",
- "generated_at_epoch": 1797491518,
+ "generated_at": "2026-12-17T09:27:06+02:00",
+ "generated_at_epoch": 1797492426,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 17,
+  "working": 5,
+  "waiting": 15,
   "finished": 5
  },
  "agents": [
@@ -16,12 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "«املأ البيانات الناقصة» بقت شاشة، جاهزة محليًا (الصورة من نفس الكود، 390): 1) شاشة مستقلة براوت ورجوع، بتتفتح من الإعدادات ← الأصناف ← زر «املأ البيانات الناقصة»، والرجوع منها بيرجع للإعدادات مش للنواقص. 2) فوق فلاتر بعدّاد: الكل (5) · ناقص سعر (1) · ناقص باركود (4) · ناقص وحدة (5)، والأصناف مرتبة…",
-   "last_epoch": 1797491468,
-   "last_activity_epoch": 1797491470,
+   "last_output": "رصيد العميل — جاهز على المعاينة (٣ صور). ١) في شاشة البيع (صورة ١): أول ما يختار عميل، جنب اسمه بيظهر «عليه 250» بالأحمر لو عليه فلوس، أو «مفيش عليه». الضغط على الشريحة دي بيفتح الأرصدة. وفي الهيدر زرار 💰 بيوصلها من أي مكان. ٢) شاشة «أرصدة العملاء» (صورة ٢): إجمالي اللي على العملاء، عددهم، وخانة…",
+   "last_epoch": 1797492410,
+   "last_activity_epoch": 1797492417,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "09:12 scan of Bayt, by country this time. Nothing new was submittable through Bayt's own form, but there are five open roles worth a human look, all unapplied: - Executive Assistant / Office Manager, Alert International, Dubai: https://www.bayt.com/en/job/5516850/ - Executive Assistant to the CEO,…",
+   "last_epoch": 1797491816,
+   "last_activity_epoch": 1797491818,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -52,6 +66,20 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
+   "last_epoch": 1797439436,
+   "last_activity_epoch": 1797492148,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -64,20 +92,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Morning Bayt pass: two applications submitted, two skipped, rows 2494-2497. Submitted: Service Adviser at AutoWorld Rent A Car in Saudi Arabia (2494), and Administrative Assistant at a confidential company (2495). One correction to flag on that second one: it turns out to be in Turkey, not the…",
-   "last_epoch": 1797489306,
-   "last_activity_epoch": 1797489312,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
@@ -119,20 +133,6 @@
    "last_activity_epoch": 1797445769,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
-   "last_epoch": 1797439436,
-   "last_activity_epoch": 1797488548,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
