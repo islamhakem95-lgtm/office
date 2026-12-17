@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T11:28:37+02:00",
- "generated_at_epoch": 1797499717,
+ "generated_at": "2026-12-17T11:43:27+02:00",
+ "generated_at_epoch": 1797500607,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 15,
+  "working": 6,
+  "waiting": 14,
   "finished": 4
  },
  "agents": [
@@ -16,12 +16,40 @@
    "track": "documents",
    "state": "working",
    "working_on": "بيشوف حساب فيسبوك خلود اللي اتسرق، ويجهّز خطوات استرجاعه من غير ما يغيّر حاجة من غير موافقة.",
-   "last_output": "مراقبة الجيميل: عدّت 5 دقايق من غير أي إيميل جديد من فيسبوك. آخر رسالة من فيسبوك في الجيميل لسه هي اللي بعتها: «Use 591059 to get back into your account» — 11:17 ص. بعدها مفيش حاجة، وآخر رسايل الجيميل غير كده Pinterest (5:26 ص) وAlibaba (أمبارح 2:00 م). يعني لو الكود 591059 ماشتغلش، السبب إنه…",
-   "last_epoch": 1797499702,
-   "last_activity_epoch": 1797499707,
+   "last_output": "دورت في الأربع أماكن. النتيجة: مفيش أي باك اب كود لفيسبوك في أي منهم. بالتفصيل: ١) الخزنة (96 دخول): فيه دخول واحد بس لفيسبوك اسمه «Facebook login» وده بتاع إسلام نفسه (اتسجل 30 نوفمبر بكود واتساب على رقمه، والحساب عليه 2SV). مفيش أي دخول لفيسبوك بإسم خلود ولا بإيميلها. اللي عندها في الخزنة: Google…",
+   "last_epoch": 1797500575,
+   "last_activity_epoch": 1797500576,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Second employer-site handoff from today's Bayt list, and it is a dead end for now: IFZA (Dubai free zone), Administrative Assistant, Dubai, posted 14 Dec. Their careers site runs on Zoho Recruit. The form's dropdowns (salutation, phone country, languages, current location) never open and take no…",
+   "last_epoch": 1797500499,
+   "last_activity_epoch": 1797500501,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "17 Dec 11:00 pass done, on the new angle. 7 confirmed, 2 skipped, rows 2501-2509, column S written, lease released at 11:32 (well before your 17:00 cut-off), naukrigulf.com reported success/submitted. The 11:30 retry wake is deleted, no longer needed. Next scheduled fire 15:00 Cairo. Submitted: -…",
+   "last_epoch": 1797499976,
+   "last_activity_epoch": 1797499978,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -52,32 +80,18 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "17 Dec 11:00 pass is stalled and I want you to see why before it burns the whole window. The Naukrigulf saving browser on config-h is held by another agent: the pharmacy morning run task, lease L-hfgro4ewfnhadejidz6ow3htmmrs2xlj, owner agent-01M91JB95BYJK35PZDJS5ZF02A. I cannot sign in to…",
-   "last_epoch": 1797499280,
-   "last_activity_epoch": 1797499715,
-   "wakes": 2,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "فهمت، وشكراً على التصحيح. سوبر كيدز (1215912521019470) اتشارك فعلاً الساعة ٣:٠٤-٣:١٢ على ٨ جروبات، فمش هعتبره ناقص ومش هعمل له شير تاني. ومن دلوقتي: الشير والنشر مش شغلي. شغلي الكومنتات والماسنجر بس. لو لقيت بوست ناقص شير أو متأخر، هقولك وأنا مش هعمل حاجة بنفسي. مفيش وейк شير متسجل عندي، فمش محتاج…",
-   "last_epoch": 1797494314,
-   "last_activity_epoch": 1797499340,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797500151,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -108,20 +122,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797498275,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -150,20 +150,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "10:00 push pass: nothing new worth an application. Checked since the 09:16 scan: Mashreq's board for roles posted 15-17 Dec (the one portal that still submits end to end) and Bayt's external handoffs. - Mashreq had one new fitting-looking role, Assistant Manager Business Development - MG (Dubai…",
-   "last_epoch": 1797494606,
-   "last_activity_epoch": 1797494609,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -190,6 +176,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "فهمت، وشكراً على التصحيح. سوبر كيدز (1215912521019470) اتشارك فعلاً الساعة ٣:٠٤-٣:١٢ على ٨ جروبات، فمش هعتبره ناقص ومش هعمل له شير تاني. ومن دلوقتي: الشير والنشر مش شغلي. شغلي الكومنتات والماسنجر بس. لو لقيت بوست ناقص شير أو متأخر، هقولك وأنا مش هعمل حاجة بنفسي. مفيش وейк شير متسجل عندي، فمش محتاج…",
+   "last_epoch": 1797494314,
+   "last_activity_epoch": 1797499340,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
