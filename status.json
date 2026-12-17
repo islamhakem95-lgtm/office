@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T21:19:17+02:00",
- "generated_at_epoch": 1797535157,
+ "generated_at": "2026-12-17T21:34:26+02:00",
+ "generated_at_epoch": 1797536066,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 15,
   "finished": 5
  },
  "agents": [
@@ -24,18 +24,32 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
-   "last_epoch": 1797529894,
-   "last_activity_epoch": 1797534050,
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "خلصت الحاجتين واللييز اترجّع. الشير (بوست 12:30، 1216298500980872): اتشارك في 9 جروبات، وعدّاد الشير طلع من 1 لـ 10، يعني التسعة نزلوا فعلًا. - الستة الأساسيين: ملتقي أهالي قرية كوم الدربي، رابطة شباب كوم الدربي للتنمية، سوق المستعمل بكوم الدربي، اهالى قرى كوم الدربى وشاوة وعزبة شاوة المحطة، كوم…",
+   "last_epoch": 1797520631,
+   "last_activity_epoch": 1797536059,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797535338,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -52,6 +66,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
+   "last_epoch": 1797529894,
+   "last_activity_epoch": 1797534050,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -64,20 +92,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "خلصت الحاجتين واللييز اترجّع. الشير (بوست 12:30، 1216298500980872): اتشارك في 9 جروبات، وعدّاد الشير طلع من 1 لـ 10، يعني التسعة نزلوا فعلًا. - الستة الأساسيين: ملتقي أهالي قرية كوم الدربي، رابطة شباب كوم الدربي للتنمية، سوق المستعمل بكوم الدربي، اهالى قرى كوم الدربى وشاوة وعزبة شاوة المحطة، كوم…",
-   "last_epoch": 1797520631,
-   "last_activity_epoch": 1797520634,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -106,20 +120,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797531741,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
