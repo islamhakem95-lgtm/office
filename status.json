@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T14:45:15+02:00",
- "generated_at_epoch": 1797511515,
+ "generated_at": "2026-12-17T15:00:24+02:00",
+ "generated_at_epoch": 1797512424,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
@@ -24,20 +24,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "14:30 pass: nothing submitted, nothing new to submit. I tried a different angle this pass, searching the job systems that actually work rather than Bayt. Searched Greenhouse and Lever boards directly for Dubai admin, office, operations and customer-service roles. Results: - Ebury's Arabic-speaking…",
-   "last_epoch": 1797510803,
-   "last_activity_epoch": 1797510804,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
@@ -46,8 +32,22 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
    "last_epoch": 1797496090,
-   "last_activity_epoch": 1797511160,
+   "last_activity_epoch": 1797512399,
    "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "14:30 pass: nothing submitted, nothing new to submit. I tried a different angle this pass, searching the job systems that actually work rather than Bayt. Searched Greenhouse and Lever boards directly for Dubai admin, office, operations and customer-service roles. Results: - Ebury's Arabic-speaking…",
+   "last_epoch": 1797510803,
+   "last_activity_epoch": 1797510804,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
