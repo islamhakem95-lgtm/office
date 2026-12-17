@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T21:34:26+02:00",
- "generated_at_epoch": 1797536066,
+ "generated_at": "2026-12-17T21:49:34+02:00",
+ "generated_at_epoch": 1797536974,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,46 +10,46 @@
  },
  "agents": [
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "j4 scan (21:12): no new role that is both a fit and reachable. Nothing to report for him to look at. What I checked and why each came up empty: - Bayt Qatar admin: Senior Administrator (Assets Group), Administrative Assistant (Ceramic Cube), Administration Officer (Qatar Airways), Admin Clerk…",
-   "last_epoch": 1797534919,
-   "last_activity_epoch": 1797534921,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "خلصت الحاجتين واللييز اترجّع. الشير (بوست 12:30، 1216298500980872): اتشارك في 9 جروبات، وعدّاد الشير طلع من 1 لـ 10، يعني التسعة نزلوا فعلًا. - الستة الأساسيين: ملتقي أهالي قرية كوم الدربي، رابطة شباب كوم الدربي للتنمية، سوق المستعمل بكوم الدربي، اهالى قرى كوم الدربى وشاوة وعزبة شاوة المحطة، كوم…",
-   "last_epoch": 1797520631,
-   "last_activity_epoch": 1797536059,
-   "wakes": 8,
+   "last_output": "فحص المسا (9:00): النهاردة 3 حاجات على الصفحة، كلها مختلفة، مفيش تكرار. - 9:37 م — ريل سوبر كيدز (1216742864269769) | ستوري ✅ | 9 جروبات ✅ - 12:30 م — كارت القدم (1216298500980872) | ستوري ✅ | 9 جروبات ✅ - 3:00 ص — بوست سوبر كيدز الصور (1215912521019470) | ستوري ✅ | 8 جروبات ✅ الستوري التلاتة…",
+   "last_epoch": 1797536844,
+   "last_activity_epoch": 1797536846,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797535338,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
+   "last_epoch": 1797536229,
+   "last_activity_epoch": 1797536230,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
+   "last_epoch": 1797529894,
+   "last_activity_epoch": 1797536695,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -64,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
-   "last_epoch": 1797529894,
-   "last_activity_epoch": 1797534050,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -120,6 +106,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797535338,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
