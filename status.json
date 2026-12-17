@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-17T06:25:16+02:00",
- "generated_at_epoch": 1797481516,
+ "generated_at": "2026-12-17T06:40:24+02:00",
+ "generated_at_epoch": 1797482424,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 19,
+  "working": 2,
+  "waiting": 18,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
+   "last_epoch": 1797447696,
+   "last_activity_epoch": 1797481639,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -92,20 +106,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
-   "last_epoch": 1797447696,
-   "last_activity_epoch": 1797479933,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
