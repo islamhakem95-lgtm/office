@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-17T22:35:01+02:00",
- "generated_at_epoch": 1797539701,
+ "generated_at": "2026-12-17T22:50:09+02:00",
+ "generated_at_epoch": 1797540609,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 0,
+  "waiting": 18,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797538941,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
@@ -120,6 +106,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797538941,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
