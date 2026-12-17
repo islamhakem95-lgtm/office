@@ -1,27 +1,55 @@
 {
- "generated_at": "2026-12-17T14:30:05+02:00",
- "generated_at_epoch": 1797510605,
+ "generated_at": "2026-12-17T14:45:15+02:00",
+ "generated_at_epoch": 1797511515,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 15,
   "finished": 5
  },
  "agents": [
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797510140,
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "التصميمان جاهزين (1080×1350، JPEG) من الصورتين، بهوية الصفحة: شريط الصورة، شريط بلون البرقوق فيه «بانادول مايجرين»، تحته «اسأل الصيدلي قبل ما تستخدمه» واللوجو واسم الصيدليات. فحصتهم كـ pixels واحد واحد: العلبة مقروءة وواضحة، مفيش جزء مقطوع، ومفيش سعر ولا خصم ولا عنوان ولا مواعيد ولا أرقام تليفون.…",
+   "last_epoch": 1797511433,
+   "last_activity_epoch": 1797511437,
+   "wakes": 9,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "14:30 pass: nothing submitted, nothing new to submit. I tried a different angle this pass, searching the job systems that actually work rather than Bayt. Searched Greenhouse and Lever boards directly for Dubai admin, office, operations and customer-service roles. Results: - Ebury's Arabic-speaking…",
+   "last_epoch": 1797510803,
+   "last_activity_epoch": 1797510804,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797511160,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -38,32 +66,18 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
    "track": "pharmacy",
    "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "لأ، أنا ماعملتلوش شير للجروبات. البوست ده اتنشر 12:30 وأنا كنت سيّبت اللييز 11:25 عشان وكيل التقديمات، فمحدش مني لمسه. الشير الواحد اللي انت شايفه مش مني. اللييز لحد 17:00 مع وكيل التقديمات. أقدر آخدها 17:05 وأعمل في نفس القعدة حاجتين: شير البوست ده للجروبات، وملء سلوت 18:30. القعدة كلها حوالي ربع…",
-   "last_epoch": 1797506633,
-   "last_activity_epoch": 1797506655,
-   "wakes": 9,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797510140,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "13:00 push pass: nothing submitted this pass, two employers recorded. AURAK (American University of Ras Al Khaimah) has three Administrative Assistant posts open across two of its schools, Ras Al Khaimah, in scope as university admin. Their careers portal needs an account before it shows the…",
-   "last_epoch": 1797505706,
-   "last_activity_epoch": 1797505708,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
@@ -106,20 +120,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797509344,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
