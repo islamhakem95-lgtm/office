@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-17T21:04:08+02:00",
- "generated_at_epoch": 1797534248,
+ "generated_at": "2026-12-17T21:19:17+02:00",
+ "generated_at_epoch": 1797535157,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "j4 scan (21:12): no new role that is both a fit and reachable. Nothing to report for him to look at. What I checked and why each came up empty: - Bayt Qatar admin: Senior Administrator (Assets Group), Administrative Assistant (Ceramic Cube), Administration Officer (Qatar Airways), Admin Clerk…",
+   "last_epoch": 1797534919,
+   "last_activity_epoch": 1797534921,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -22,20 +36,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "One clean line on the count, my last message was muddled: five applications submitted today, rows 2510 (RTB House, Dubai), 2534 (JustMarkets, Egypt), 2541, 2543 and 2556 (all Crisp Recruit, remote).",
-   "last_epoch": 1797532597,
-   "last_activity_epoch": 1797532599,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
