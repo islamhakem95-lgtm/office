@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T02:22:53+02:00",
- "generated_at_epoch": 1797466973,
+ "generated_at": "2026-12-17T02:38:01+02:00",
+ "generated_at_epoch": 1797467881,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,26 +16,26 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "02:11 pass found a new bank worth having: RAKBANK, 60 live roles on their own Oracle portal, and a Customer Service Officer job at their King Faisal branch in Sharjah that fits him directly. Also open there: Senior Team Leader for Personal Loans and two Branch Sales Officer roles. The good news is…",
-   "last_epoch": 1797466571,
-   "last_activity_epoch": 1797466581,
-   "wakes": 8,
+   "last_output": "RAKBANK did not go through, and I made it worse before I stopped. The e-signature was the smaller problem and I solved it: it only accepts the exact form of his name as typed in the name fields, \"Eslam Abd El-Hakim\", not \"Islam Abdelhakim\". The real problem is the resume import. On this portal it…",
+   "last_epoch": 1797467628,
+   "last_activity_epoch": 1797467870,
+   "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
   },
   {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Fixed card attached: superkids_post_warm.jpg (1080x1350 JPG, ready to post as-is). Changed two things, nothing else: 1. The body line is now pure white with a soft shadow behind the type, so it holds at phone size. 2. The top band is a warm rose glow instead of the grey blurred shelf, dissolving…",
-   "last_epoch": 1797466107,
-   "last_activity_epoch": 1797466124,
-   "wakes": 8,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "تنبيه تشغيلي: انقطع وصولي لقراءة شيت بيانات عرق (مش مشكلة في التطبيق نفسه). 1. الساعة 02:28 (القاهرة) حساب جوجل islamhakem95@std.mans.edu.eg — وهو الحساب اللي بقرأ بيه شيت البيانات — اترفض (invalid_grant) في Drive وSheets. كمان khloudyassen1234@gmail.com مرفوض. 2. آخر قراءة ناجحة 01:28: الحالة…",
+   "last_epoch": 1797467367,
+   "last_activity_epoch": 1797467368,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 4
+   "todo_count": 6
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -64,6 +64,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "Fixed card attached: superkids_post_warm.jpg (1080x1350 JPG, ready to post as-is). Changed two things, nothing else: 1. The body line is now pure white with a soft shadow behind the type, so it holds at phone size. 2. The top band is a warm rose glow instead of the grey blurred shelf, dissolving…",
+   "last_epoch": 1797466107,
+   "last_activity_epoch": 1797466124,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 4
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -190,20 +204,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "الحماية لايف. Version 420 / build 415، على /exec وعلى الميرور، والسويتش arak-pwa-v63. الرجوع: Version 417 / build 414. 1. السيرفر بقى يرفض أي حفظ أساسه أقدم من آخر حفظ: العميل بيبعت مع كل حفظ وقت آخر نسخة شافها، ولو مش مطابق لآخر حفظ على السيرفر الكتابة بترفض خالص. يعني جهاز فيه نسخة أمس مش هيقدر…",
-   "last_epoch": 1797389878,
-   "last_activity_epoch": 1797463750,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
