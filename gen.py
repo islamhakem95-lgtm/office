@@ -89,12 +89,33 @@ def run(cmd):
     p = subprocess.run(cmd, shell=True, capture_output=True, text=True)
     return p.stdout
 
+def run_json(cmd, tries=3):
+    # tolerate a leading notice line or transient empty output from the CLI
+    out = ''
+    for _ in range(tries):
+        out = run(cmd)
+        s = out.strip()
+        i, j = s.find('{'), s.rfind('}')
+        if i != -1 and j > i:
+            try:
+                return json.loads(s[i:j+1])
+            except Exception:
+                pass
+        time.sleep(3)
+    raise SystemExit('no JSON from: ' + cmd + ' | head=' + repr(out[:200]))
+
 def sql(q):
     out = run("tools observations sql --json --query " + json.dumps(q))
     try:
         d = json.loads(out)
     except Exception:
-        return None
+        s = out.strip(); i, j = s.find('{'), s.rfind('}')
+        if i == -1 or j <= i:
+            return None
+        try:
+            d = json.loads(s[i:j+1])
+        except Exception:
+            return None
     return d.get('rows') or None
 
 def cairo_literal(days_back):
@@ -123,7 +144,7 @@ def body_from_tool_text(text):
     return b or None
 
 def main():
-    agents_raw = json.loads(run('tools tasks list --json')).get('task_agents', [])
+    agents_raw = run_json('tools tasks list --json').get('task_agents', [])
     since = cairo_literal(LOOKBACK_DAYS)
     agents = []
     for a in agents_raw:
