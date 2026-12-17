@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T12:28:54+02:00",
- "generated_at_epoch": 1797503334,
+ "generated_at": "2026-12-17T12:44:02+02:00",
+ "generated_at_epoch": 1797504242,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,26 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "خطوة ٢ محتاجة كلمة منك قبل التنفيذ، لأن القاعدة مش مطابقة للواقع: Project History النهاردة فيه إصدارين بس: - Current version — 17 ديسمبر 10:21 AM - Version 421 — 17 ديسمبر 10:04 AM («v432 b415b: till redesign ... + full keyboard map») وبعد كده آخر إصدار قبله: Version 420 — 16 ديسمبر 4:56 AM (ده…",
-   "last_epoch": 1797503221,
-   "last_activity_epoch": 1797503324,
+   "last_output": "صورة (ج) — النتايج بأسعار حقيقية بعد إصلاح السلسلة: fix_pos_price2.png (390px، بحث «شامبو»): 3 نتايج، وواحد منهم «شامبو تفاح أخضر 78.00» جاي من سعر التوريد (PH_CACHE tw.final=78، والكتالوج سعره 0) — يعني الفولباك بتاع توريد شغال. والتاني «شامبو هيربال 64.00» جاي من سعر الكتالوج. مفيش أي صفر في…",
+   "last_epoch": 1797504190,
+   "last_activity_epoch": 1797504230,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "فهمت، وشكراً على التصحيح. سوبر كيدز (1215912521019470) اتشارك فعلاً الساعة ٣:٠٤-٣:١٢ على ٨ جروبات، فمش هعتبره ناقص ومش هعمل له شير تاني. ومن دلوقتي: الشير والنشر مش شغلي. شغلي الكومنتات والماسنجر بس. لو لقيت بوست ناقص شير أو متأخر، هقولك وأنا مش هعمل حاجة بنفسي. مفيش وейк شير متسجل عندي، فمش محتاج…",
-   "last_epoch": 1797494314,
-   "last_activity_epoch": 1797502953,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797503796,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 5
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
@@ -108,20 +108,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797501754,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -176,6 +162,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "فهمت، وشكراً على التصحيح. سوبر كيدز (1215912521019470) اتشارك فعلاً الساعة ٣:٠٤-٣:١٢ على ٨ جروبات، فمش هعتبره ناقص ومش هعمل له شير تاني. ومن دلوقتي: الشير والنشر مش شغلي. شغلي الكومنتات والماسنجر بس. لو لقيت بوست ناقص شير أو متأخر، هقولك وأنا مش هعمل حاجة بنفسي. مفيش وейк شير متسجل عندي، فمش محتاج…",
+   "last_epoch": 1797494314,
+   "last_activity_epoch": 1797502953,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
