@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-17T20:18:39+02:00",
- "generated_at_epoch": 1797531519,
+ "generated_at": "2026-12-17T20:33:48+02:00",
+ "generated_at_epoch": 1797532428,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "You are right, and the live rate is even less flattering to my mistake: 1 AED is 14.744 EGP as of 17 Dec, not 13. So 3,000 AED is about 44,200 EGP and 3,499 AED about 51,600 EGP. His 30,000 EGP is roughly 2,035 AED, and his 12,000 AED expectation is roughly 176,900 EGP. My sentence that those UAE…",
+   "last_epoch": 1797532050,
+   "last_activity_epoch": 1797532053,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797531741,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -80,20 +108,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "You were right and my report was wrong: the upload tool exists, and it works. cloud_browser.upload-file attached his CV to the TransPerfect form, 51 KB, and the form then displayed the filename. Thank you for the correction. Result of that first attempt, as you asked for it before I go wider: the…",
-   "last_epoch": 1797514256,
-   "last_activity_epoch": 1797524977,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
@@ -106,20 +120,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797528143,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
