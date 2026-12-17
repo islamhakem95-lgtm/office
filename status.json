@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-17T18:47:48+02:00",
- "generated_at_epoch": 1797526068,
+ "generated_at": "2026-12-17T19:02:59+02:00",
+ "generated_at_epoch": 1797526979,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 6,
-  "waiting": 12,
+  "working": 1,
+  "waiting": 17,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Drip piece 6, for the 19:00 slot. No ask. --- الرد السادس: Tell me about a problem you solved صفحة واحدة، ٨ دقايق في اليوم. النص: \"At one branch, the late payments were high. I looked at the files and I found that the follow-up was late, not the customer. So I made a simple list: every file with a…",
-   "last_epoch": 1797525678,
-   "last_activity_epoch": 1797525684,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -38,60 +24,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
    "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "You were right and my report was wrong: the upload tool exists, and it works. cloud_browser.upload-file attached his CV to the TransPerfect form, 51 KB, and the form then displayed the filename. Thank you for the correction. Result of that first attempt, as you asked for it before I go wider: the…",
-   "last_epoch": 1797514256,
-   "last_activity_epoch": 1797524977,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
-   "name_ar": "فولبرايت: المسار الإنجليزي والمجال",
-   "name_en": "Fulbright: field & English test",
-   "track": "masters",
-   "state": "working",
-   "working_on": "مكمّل شغل فولبرايت: اختبار الإنجليزي في جامعة المنصورة، وسؤال تخصص Sport Management في أمريكا.",
-   "last_output": "بحثت في الجامعات الحكومية اللي مراكزها بتدي شهادة كفاءة بدرجة رقمية على مقياس التوفل (مش نسبة مئوية). النتيجة: أيوه فيه، وتلاتة منهم بيدوا مجموع درجات على مقياس 677 (نفس مقياس TOEFL ITP)، يعني 550 رقم قابل للتحقيق. مرتبين من الأقرب للمنصورة: ١) جامعة الزقازيق — «شهادة تويفل مركز اللغة الإنجليزية»…",
-   "last_epoch": 1797500802,
-   "last_activity_epoch": 1797524973,
-   "wakes": 0,
-   "subscriptions": 1,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
-   "last_epoch": 1797494917,
-   "last_activity_epoch": 1797524957,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
-   "name_ar": "أوراق الحياة اليومية",
-   "name_en": "Life admin",
-   "track": "documents",
-   "state": "working",
-   "working_on": "بيجهّز سجل التواريخ المهمة، تذكير المناسبات، وفحص أمان الحسابات.",
-   "last_output": "تقرير في ملف مرفق (msg7.txt)",
-   "last_epoch": 1797474549,
-   "last_activity_epoch": 1797524975,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 1
+   "state": "waiting",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "Drip piece 6, for the 19:00 slot. No ask. --- الرد السادس: Tell me about a problem you solved صفحة واحدة، ٨ دقايق في اليوم. النص: \"At one branch, the late payments were high. I looked at the files and I found that the follow-up was late, not the customer. So I made a simple list: every file with a…",
+   "last_epoch": 1797525678,
+   "last_activity_epoch": 1797525684,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -136,6 +80,20 @@
    "todo_count": 4
   },
   {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "You were right and my report was wrong: the upload tool exists, and it works. cloud_browser.upload-file attached his CV to the TransPerfect form, 51 KB, and the form then displayed the filename. Thank you for the correction. Result of that first attempt, as you asked for it before I go wider: the…",
+   "last_epoch": 1797514256,
+   "last_activity_epoch": 1797524977,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
@@ -164,6 +122,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
+   "name_ar": "فولبرايت: المسار الإنجليزي والمجال",
+   "name_en": "Fulbright: field & English test",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "مكمّل شغل فولبرايت: اختبار الإنجليزي في جامعة المنصورة، وسؤال تخصص Sport Management في أمريكا.",
+   "last_output": "بحثت في الجامعات الحكومية اللي مراكزها بتدي شهادة كفاءة بدرجة رقمية على مقياس التوفل (مش نسبة مئوية). النتيجة: أيوه فيه، وتلاتة منهم بيدوا مجموع درجات على مقياس 677 (نفس مقياس TOEFL ITP)، يعني 550 رقم قابل للتحقيق. مرتبين من الأقرب للمنصورة: ١) جامعة الزقازيق — «شهادة تويفل مركز اللغة الإنجليزية»…",
+   "last_epoch": 1797500802,
+   "last_activity_epoch": 1797524973,
+   "wakes": 0,
+   "subscriptions": 1,
+   "todo_count": 1
+  },
+  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -175,6 +147,20 @@
    "last_activity_epoch": 1797496962,
    "wakes": 1,
    "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
+   "last_epoch": 1797494917,
+   "last_activity_epoch": 1797524957,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
   },
   {
@@ -203,6 +189,20 @@
    "last_activity_epoch": 1797494329,
    "wakes": 1,
    "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
+   "name_ar": "أوراق الحياة اليومية",
+   "name_en": "Life admin",
+   "track": "documents",
+   "state": "waiting",
+   "working_on": "بيجهّز سجل التواريخ المهمة، تذكير المناسبات، وفحص أمان الحسابات.",
+   "last_output": "تقرير في ملف مرفق (msg7.txt)",
+   "last_epoch": 1797474549,
+   "last_activity_epoch": 1797524975,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 1
   },
   {
