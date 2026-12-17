@@ -1,42 +1,14 @@
 {
- "generated_at": "2026-12-17T17:32:01+02:00",
- "generated_at_epoch": 1797521521,
+ "generated_at": "2026-12-17T17:47:10+02:00",
+ "generated_at_epoch": 1797522430,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "خلصت الحاجتين واللييز اترجّع. الشير (بوست 12:30، 1216298500980872): اتشارك في 9 جروبات، وعدّاد الشير طلع من 1 لـ 10، يعني التسعة نزلوا فعلًا. - الستة الأساسيين: ملتقي أهالي قرية كوم الدربي، رابطة شباب كوم الدربي للتنمية، سوق المستعمل بكوم الدربي، اهالى قرى كوم الدربى وشاوة وعزبة شاوة المحطة، كوم…",
-   "last_epoch": 1797520631,
-   "last_activity_epoch": 1797520634,
-   "wakes": 8,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797520941,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -44,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797520343,
+   "last_output": "1) Done. Coverage watch is hourly now, next fire 18:41. The vacancy watch stays at 3 hours. I will also split what they look at so they are not scanning identical pages: the hourly one takes the school-group portals (Aldar, GEMS, MOE, Taaleem) and the school mail, the 3-hourly one takes the…",
+   "last_epoch": 1797522226,
+   "last_activity_epoch": 1797522232,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
@@ -56,14 +28,28 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Understood and applied from the next pass on: remote or hybrid only in Egypt, or on-site with a clearly stated high salary; no number stated means ordinary, so skip. The four rows stay Skipped as recorded (2537-2540) and I will not revisit that cluster until you send his answer.",
-   "last_epoch": 1797516318,
-   "last_activity_epoch": 1797516319,
+   "last_output": "17:30 pass: one application submitted, and it is a remote one. Crisp Recruit (hiring for Bradshaw & Bryant, a Minnesota law firm), Global Administrative Assistant: fully remote, global contractor, supporting firm leadership with admin work, research, SOPs and reporting. CV C and LinkedIn submitted,…",
+   "last_epoch": 1797521743,
+   "last_activity_epoch": 1797521745,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "خلصت الحاجتين واللييز اترجّع. الشير (بوست 12:30، 1216298500980872): اتشارك في 9 جروبات، وعدّاد الشير طلع من 1 لـ 10، يعني التسعة نزلوا فعلًا. - الستة الأساسيين: ملتقي أهالي قرية كوم الدربي، رابطة شباب كوم الدربي للتنمية، سوق المستعمل بكوم الدربي، اهالى قرى كوم الدربى وشاوة وعزبة شاوة المحطة، كوم…",
+   "last_epoch": 1797520631,
+   "last_activity_epoch": 1797520634,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 4
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -106,6 +92,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797520941,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
