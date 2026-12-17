@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-17T15:45:51+02:00",
- "generated_at_epoch": 1797515151,
+ "generated_at": "2026-12-17T16:01:06+02:00",
+ "generated_at_epoch": 1797516066,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "15:35 sweep: one real application in, and it is a good one. Submitted: Customer Service Supervisor, confidential fragrance/retail company, on-site New Cairo. Bayt listed it, the actual form was on Workable (jobs.workable.com/view/syqPqbHVuWiWUcsRNmNMWb), and the page now shows \"Applied\". Why it…",
+   "last_epoch": 1797515704,
+   "last_activity_epoch": 1797515706,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -28,7 +42,7 @@
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "You were right and my report was wrong: the upload tool exists, and it works. cloud_browser.upload-file attached his CV to the TransPerfect form, 51 KB, and the form then displayed the filename. Thank you for the correction. Result of that first attempt, as you asked for it before I go wider: the…",
    "last_epoch": 1797514256,
@@ -36,20 +50,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797514834,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -122,6 +122,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797514834,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -176,20 +190,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "09:35 sweep: nothing new submitted, and that is the honest result rather than a slow pass. Messages: no reply from Mohamed Lashen; thread's newest message is still ours from 16 Dec, 11:26 AM. No other new recruiter replies either. Roles checked and why they did not go through: - DIOR / LVMH,…",
-   "last_epoch": 1797494040,
-   "last_activity_epoch": 1797494041,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
