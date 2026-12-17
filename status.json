@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T03:08:19+02:00",
- "generated_at_epoch": 1797469699,
+ "generated_at": "2026-12-17T03:23:28+02:00",
+ "generated_at_epoch": 1797470608,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 18,
+  "working": 3,
+  "waiting": 17,
   "finished": 5
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Posted. Live on the page at 03:00 EET (00:00 UTC), one copy, public, as صيدليات الدكتورة هديل. Post link: https://www.facebook.com/100078021998153/posts/1215912521019470/ Post ID: 1215912521019470 Card: the approved clean banded version on his new photo (superkids_v3_photo.jpg, 1080x1350). I read…",
-   "last_epoch": 1797469277,
-   "last_activity_epoch": 1797469681,
+   "last_output": "Share run finished. The Super Kids post is live and shared to eight groups as the page. Nothing posted twice. Post: https://www.facebook.com/100078021998153/posts/1215912521019470/ Share counter reads 9: one was already there before I started (the other admin), eight are mine. Core six, all landed:…",
+   "last_epoch": 1797470006,
+   "last_activity_epoch": 1797470009,
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
@@ -32,10 +32,24 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
    "last_epoch": 1797447696,
-   "last_activity_epoch": 1797468735,
+   "last_activity_epoch": 1797470579,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
+   "last_epoch": 1797439436,
+   "last_activity_epoch": 1797470542,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -91,20 +105,6 @@
    "last_activity_epoch": 1797445769,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
-   "last_epoch": 1797439436,
-   "last_activity_epoch": 1797466935,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
