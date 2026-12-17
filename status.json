@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T13:44:40+02:00",
- "generated_at_epoch": 1797507880,
+ "generated_at": "2026-12-17T13:59:47+02:00",
+ "generated_at_epoch": 1797508787,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 17,
   "finished": 5
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "قراءة واحدة، مفيش كتابة: ١) savedAt الحالي = 2026-12-17T10:59:51.138Z (12:59 بالظبط) — مش 10:48. يعني فيه حفظ حصل الساعة 12:59، وبعدها مفيش أي كتابة لمدة 40 دقيقة (آخر تعديل 12:59، دلوقتي 1:39). ٢) الأرقام دلوقتي: 378 صنف، 15 مخزن، «الدوائية» مش في قايمة المخازن، و0 أصناف عليها. updatedAt =…",
-   "last_epoch": 1797507565,
-   "last_activity_epoch": 1797507869,
+   "last_output": "قايمة الـ14 اللي على «الدوائية» مع الفئة والمخزن المقترح — من غير أي كتابة، جاهزة تتبعتله: الصنف | الفئة (المخزنة في الشيت) | الفئة بالاستنتاج | المخزن المقترح | دليل 1. Colgyto 10Sachtes | دواء | دواء (أكياس) | الدوائية | — 2. Dopa Plus Syrup 75ML | دواء | دواء (شراب) | الدوائية | — 3. Isis Regime…",
+   "last_epoch": 1797508444,
+   "last_activity_epoch": 1797508445,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 7
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797507530,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -120,6 +106,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797507530,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
