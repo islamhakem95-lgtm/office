@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-17T23:50:47+02:00",
- "generated_at_epoch": 1797544247,
+ "generated_at": "2026-12-18T00:05:56+02:00",
+ "generated_at_epoch": 1797545156,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 1,
+  "waiting": 17,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
-   "last_epoch": 1797536229,
-   "last_activity_epoch": 1797543313,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -32,7 +18,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
    "last_epoch": 1797529894,
-   "last_activity_epoch": 1797543976,
+   "last_activity_epoch": 1797544871,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
@@ -64,6 +50,20 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
+   "last_epoch": 1797536229,
+   "last_activity_epoch": 1797543313,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
