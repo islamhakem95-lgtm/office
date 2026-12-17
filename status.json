@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-17T10:42:51+02:00",
- "generated_at_epoch": 1797496971,
+ "generated_at": "2026-12-17T10:58:00+02:00",
+ "generated_at_epoch": 1797497880,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 18,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "جربت الطريق ده بالأرقام، والنتيجة إن الأثر ممسوح — مش هكتب حاجة على الأصناف. ١) الأصناف فيها حقلين وقت: ut (323 صنف عندهم قيمة) وcreatedAt (378 صنف). دوّرت على أي صنف عنده أي حقل وقت بين 02:40 و02:50 فجر النهاردة. ٢) النتيجة: صفر صنف. مفيش ولا صنف واحد عنده وقت في النافذة دي. ٣) السبب: فيه حفظ…",
+   "last_epoch": 1797496989,
+   "last_activity_epoch": 1797496990,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
@@ -24,25 +38,11 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "مش قادر أنفّذ الاسترجاع من ناحيتي، ومحتاج إسلام يعمل خطوة واحدة بنفسه (دقيقة واحدة). التفاصيل: اللي جربته: - Drive revisions API: بيرجّع نسخة واحدة بدون تاريخ — مش بيعرض تاريخ Google Sheets. - تبويب backups في الشيت: صفّين بس بتاريخ 4 ديسمبر — مفيش نسخ يومية. - Version history من المتصفح السحابي:…",
-   "last_epoch": 1797496480,
-   "last_activity_epoch": 1797496962,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
    "last_epoch": 1797496090,
