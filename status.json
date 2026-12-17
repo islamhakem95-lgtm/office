@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-17T11:43:27+02:00",
- "generated_at_epoch": 1797500607,
+ "generated_at": "2026-12-17T11:58:37+02:00",
+ "generated_at_epoch": 1797501517,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 6,
-  "waiting": 14,
+  "working": 3,
+  "waiting": 16,
   "finished": 4
  },
  "agents": [
+  {
+   "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
+   "name_ar": "فولبرايت: المسار الإنجليزي والمجال",
+   "name_en": "Fulbright: field & English test",
+   "track": "masters",
+   "state": "working",
+   "working_on": "مكمّل شغل فولبرايت: اختبار الإنجليزي في جامعة المنصورة، وسؤال تخصص Sport Management في أمريكا.",
+   "last_output": "بحثت في الجامعات الحكومية اللي مراكزها بتدي شهادة كفاءة بدرجة رقمية على مقياس التوفل (مش نسبة مئوية). النتيجة: أيوه فيه، وتلاتة منهم بيدوا مجموع درجات على مقياس 677 (نفس مقياس TOEFL ITP)، يعني 550 رقم قابل للتحقيق. مرتبين من الأقرب للمنصورة: ١) جامعة الزقازيق — «شهادة تويفل مركز اللغة الإنجليزية»…",
+   "last_epoch": 1797500802,
+   "last_activity_epoch": 1797500802,
+   "wakes": 0,
+   "subscriptions": 1,
+   "todo_count": 1
+  },
   {
    "id": "agent-01MA1M7N1WRJYZX9BRK0WF9CMF",
    "name_ar": "استرجاع فيسبوك خلود",
@@ -42,7 +56,7 @@
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "17 Dec 11:00 pass done, on the new angle. 7 confirmed, 2 skipped, rows 2501-2509, column S written, lease released at 11:32 (well before your 17:00 cut-off), naukrigulf.com reported success/submitted. The 11:30 retry wake is deleted, no longer needed. Next scheduled fire 15:00 Cairo. Submitted: -…",
    "last_epoch": 1797499976,
@@ -56,7 +70,7 @@
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": "ماشي. هاخدها 17:05 وأملا سلوت 18:30، وهابعتهولك أول ما يخلص.",
    "last_epoch": 1797499582,
@@ -64,34 +78,6 @@
    "wakes": 9,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
-   "name_ar": "فولبرايت: المسار الإنجليزي والمجال",
-   "name_en": "Fulbright: field & English test",
-   "track": "masters",
-   "state": "working",
-   "working_on": "مكمّل شغل فولبرايت: اختبار الإنجليزي في جامعة المنصورة، وسؤال تخصص Sport Management في أمريكا.",
-   "last_output": "استلمت شغل فولبرايت. التقرير بالترتيب اللي طلبته. ١) مسار الاختبار الإنجليزي (العائق) فولبرايت مصر بتقبل رسميًا واحد من: TOEFL ITP 550، iBT 80، IELTS 6.5، Duolingo 105، أو «اختبار إجادة اللغة الإنجليزية من إحدى الجامعات المصرية الحكومية بحد أدنى 550» (صفحة البرنامج:…",
-   "last_epoch": 1797499566,
-   "last_activity_epoch": 1797499568,
-   "wakes": 0,
-   "subscriptions": 1,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797500151,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -120,6 +106,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797500151,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -216,20 +216,6 @@
    "last_epoch": 1797474549,
    "last_activity_epoch": 1797474553,
    "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M9ZQXQ3S8CA85SPFTCM1SGE9",
-   "name_ar": "اختبار الإنجليزي في المنصورة",
-   "name_en": "Mansoura English test",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيسأل مركز اللغات وUDC في جامعة المنصورة عن اختبار الإنجليزي اللي فولبرايت بتقبله (٥٥٠): الرسوم والمواعيد.",
-   "last_output": "Findings: the Mansoura \"Egyptian universities\" English test is real, but its fee, dates and score format are not published anywhere. Here is what I could establish from the university's own pages, and exactly what still needs a phone call. 1) What Fulbright actually accepts (checked, not from…",
-   "last_epoch": 1797435757,
-   "last_activity_epoch": 1797435762,
-   "wakes": 0,
    "subscriptions": 1,
    "todo_count": 1
   },
