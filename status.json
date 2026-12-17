@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-17T23:20:28+02:00",
- "generated_at_epoch": 1797542428,
+ "generated_at": "2026-12-17T23:35:38+02:00",
+ "generated_at_epoch": 1797543338,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
+   "last_epoch": 1797536229,
+   "last_activity_epoch": 1797543313,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797542534,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
@@ -36,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
-   "last_epoch": 1797536229,
-   "last_activity_epoch": 1797536230,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -106,20 +120,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797538941,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
