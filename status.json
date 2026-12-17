@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-17T17:01:40+02:00",
- "generated_at_epoch": 1797519700,
+ "generated_at": "2026-12-17T17:16:50+02:00",
+ "generated_at_epoch": 1797520610,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "التصميمان اتعملوا بالصور المفلترة، نفس البنية بالحرف (شريط الصورة، البرقوقي «بانادول مايجرين»، «اسأل الصيدلي قبل ما تستخدمه»، اللوجو، الاسم). 1080×1350. مفيش نشر. فحصتهم كـ pixels: العلبة مقروءة، ومفيش جزء مقطوع. في التصميم التاني (الرأسية) الكومة في القصّة اللي بعتها واخدة 749px طول، فأخدت مساحة…",
+   "last_epoch": 1797512781,
+   "last_activity_epoch": 1797520601,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -18,7 +32,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
    "last_epoch": 1797496090,
-   "last_activity_epoch": 1797518501,
+   "last_activity_epoch": 1797520343,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
@@ -64,20 +78,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "التصميمان اتعملوا بالصور المفلترة، نفس البنية بالحرف (شريط الصورة، البرقوقي «بانادول مايجرين»، «اسأل الصيدلي قبل ما تستخدمه»، اللوجو، الاسم). 1080×1350. مفيش نشر. فحصتهم كـ pixels: العلبة مقروءة، ومفيش جزء مقطوع. في التصميم التاني (الرأسية) الكومة في القصّة اللي بعتها واخدة 749px طول، فأخدت مساحة…",
-   "last_epoch": 1797512781,
-   "last_activity_epoch": 1797512782,
-   "wakes": 9,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
