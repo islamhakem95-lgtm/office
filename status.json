@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T17:16:50+02:00",
- "generated_at_epoch": 1797520610,
+ "generated_at": "2026-12-17T17:32:01+02:00",
+ "generated_at_epoch": 1797521521,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 15,
   "finished": 5
  },
  "agents": [
@@ -16,12 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "التصميمان اتعملوا بالصور المفلترة، نفس البنية بالحرف (شريط الصورة، البرقوقي «بانادول مايجرين»، «اسأل الصيدلي قبل ما تستخدمه»، اللوجو، الاسم). 1080×1350. مفيش نشر. فحصتهم كـ pixels: العلبة مقروءة، ومفيش جزء مقطوع. في التصميم التاني (الرأسية) الكومة في القصّة اللي بعتها واخدة 749px طول، فأخدت مساحة…",
-   "last_epoch": 1797512781,
-   "last_activity_epoch": 1797520601,
+   "last_output": "خلصت الحاجتين واللييز اترجّع. الشير (بوست 12:30، 1216298500980872): اتشارك في 9 جروبات، وعدّاد الشير طلع من 1 لـ 10، يعني التسعة نزلوا فعلًا. - الستة الأساسيين: ملتقي أهالي قرية كوم الدربي، رابطة شباب كوم الدربي للتنمية، سوق المستعمل بكوم الدربي، اهالى قرى كوم الدربى وشاوة وعزبة شاوة المحطة، كوم…",
+   "last_epoch": 1797520631,
+   "last_activity_epoch": 1797520634,
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797520941,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -92,20 +106,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797517338,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
