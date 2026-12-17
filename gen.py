@@ -38,6 +38,8 @@ CFG = {
    "بيحلّل شاشات البيع في أقوى برامج الكاشير العالمية، وبيبني منها أحسن شاشة بيع جوّه أراك."),
  "Khloud Facebook recovery": ("استرجاع فيسبوك خلود", "Khloud Facebook recovery", "documents",
    "بيشوف حساب فيسبوك خلود اللي اتسرق، ويجهّز خطوات استرجاعه من غير ما يغيّر حاجة من غير موافقة."),
+ "Fulbright field + English test": ("فولبرايت: المسار الإنجليزي والمجال", "Fulbright: field & English test", "masters",
+   "مكمّل شغل فولبرايت: اختبار الإنجليزي في جامعة المنصورة، وسؤال تخصص Sport Management في أمريكا."),
  "Facebook page comments watch": ("تعليقات فيسبوك", "Page comments watch", "pharmacy",
    "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص."),
 
