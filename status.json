@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-17T16:01:06+02:00",
- "generated_at_epoch": 1797516066,
+ "generated_at": "2026-12-17T16:16:13+02:00",
+ "generated_at_epoch": 1797516973,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 15,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "15:35 sweep: one real application in, and it is a good one. Submitted: Customer Service Supervisor, confidential fragrance/retail company, on-site New Cairo. Bayt listed it, the actual form was on Workable (jobs.workable.com/view/syqPqbHVuWiWUcsRNmNMWb), and the page now shows \"Applied\". Why it…",
-   "last_epoch": 1797515704,
-   "last_activity_epoch": 1797515706,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -30,12 +16,54 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Correction to the last message: the AURAK vault copy link I typed was wrong by two characters. The exact one is https://app.instinct.com/session/vault/copy?r=request_NFSZ3U5JVJQFL7QLNHAFFJDVAQRBAYJK Use that one, not the earlier string.",
-   "last_epoch": 1797514991,
-   "last_activity_epoch": 1797514998,
+   "last_output": "Understood and applied from the next pass on: remote or hybrid only in Egypt, or on-site with a clearly stated high salary; no number stated means ordinary, so skip. The four rows stay Skipped as recorded (2537-2540) and I will not revisit that cluster until you send his answer.",
+   "last_epoch": 1797516318,
+   "last_activity_epoch": 1797516319,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797516653,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
+   "last_epoch": 1797494917,
+   "last_activity_epoch": 1797516569,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "15:35 sweep: one real application in, and it is a good one. Submitted: Customer Service Supervisor, confidential fragrance/retail company, on-site New Cairo. Bayt listed it, the actual form was on Workable (jobs.workable.com/view/syqPqbHVuWiWUcsRNmNMWb), and the page now shows \"Applied\". Why it…",
+   "last_epoch": 1797515704,
+   "last_activity_epoch": 1797515706,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -122,20 +150,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797514834,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -148,20 +162,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
-   "last_epoch": 1797494917,
-   "last_activity_epoch": 1797505739,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
