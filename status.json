@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T02:38:01+02:00",
- "generated_at_epoch": 1797467881,
+ "generated_at": "2026-12-17T02:53:10+02:00",
+ "generated_at_epoch": 1797468790,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 18,
   "finished": 5
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "RAKBANK did not go through, and I made it worse before I stopped. The e-signature was the smaller problem and I solved it: it only accepts the exact form of his name as typed in the name fields, \"Eslam Abd El-Hakim\", not \"Islam Abdelhakim\". The real problem is the resume import. On this portal it…",
-   "last_epoch": 1797467628,
-   "last_activity_epoch": 1797467870,
+   "last_output": "Parked. No second profile, one identity per employer, understood and written into the pass notes. Their two open Branch Sales Officer roles are logged at rows 2492 and 2493 as blocked by the portal rather than by him, and the Bancassurance application is untouched. Tomorrow's pass will start from…",
+   "last_epoch": 1797468076,
+   "last_activity_epoch": 1797468079,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تنبيه تشغيلي: انقطع وصولي لقراءة شيت بيانات عرق (مش مشكلة في التطبيق نفسه). 1. الساعة 02:28 (القاهرة) حساب جوجل islamhakem95@std.mans.edu.eg — وهو الحساب اللي بقرأ بيه شيت البيانات — اترفض (invalid_grant) في Drive وSheets. كمان khloudyassen1234@gmail.com مرفوض. 2. آخر قراءة ناجحة 01:28: الحالة…",
-   "last_epoch": 1797467367,
-   "last_activity_epoch": 1797467368,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -46,24 +32,24 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
    "last_epoch": 1797447696,
-   "last_activity_epoch": 1797466896,
+   "last_activity_epoch": 1797468735,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
-   "last_epoch": 1797439436,
-   "last_activity_epoch": 1797466935,
-   "wakes": 2,
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "تنبيه تشغيلي: انقطع وصولي لقراءة شيت بيانات عرق (مش مشكلة في التطبيق نفسه). 1. الساعة 02:28 (القاهرة) حساب جوجل islamhakem95@std.mans.edu.eg — وهو الحساب اللي بقرأ بيه شيت البيانات — اترفض (invalid_grant) في Drive وSheets. كمان khloudyassen1234@gmail.com مرفوض. 2. آخر قراءة ناجحة 01:28: الحالة…",
+   "last_epoch": 1797467367,
+   "last_activity_epoch": 1797467368,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -105,6 +91,20 @@
    "last_activity_epoch": 1797445769,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
+   "last_epoch": 1797439436,
+   "last_activity_epoch": 1797466935,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
