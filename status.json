@@ -1,20 +1,48 @@
 {
- "generated_at": "2026-12-17T10:58:00+02:00",
- "generated_at_epoch": 1797497880,
+ "generated_at": "2026-12-17T11:13:31+02:00",
+ "generated_at_epoch": 1797498811,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
   "working": 2,
-  "waiting": 18,
+  "waiting": 19,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797498275,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01MA1M7N1WRJYZX9BRK0WF9CMF",
+   "name_ar": "استرجاع فيسبوك خلود",
+   "name_en": "Khloud Facebook recovery",
+   "track": "documents",
+   "state": "working",
+   "working_on": "بيشوف حساب فيسبوك خلود اللي اتسرق، ويجهّز خطوات استرجاعه من غير ما يغيّر حاجة من غير موافقة.",
+   "last_output": null,
+   "last_epoch": null,
+   "last_activity_epoch": 1797498789,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "جربت الطريق ده بالأرقام، والنتيجة إن الأثر ممسوح — مش هكتب حاجة على الأصناف. ١) الأصناف فيها حقلين وقت: ut (323 صنف عندهم قيمة) وcreatedAt (378 صنف). دوّرت على أي صنف عنده أي حقل وقت بين 02:40 و02:50 فجر النهاردة. ٢) النتيجة: صفر صنف. مفيش ولا صنف واحد عنده وقت في النافذة دي. ٣) السبب: فيه حفظ…",
    "last_epoch": 1797496989,
@@ -28,7 +56,7 @@
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
    "last_output": "I checked the summary todo and current app chat: your 10:28 morning summary and 10:28 top-three jobs already covered the day's digest and job picks. Since then the Arak restore issue is actively being handled in the conversation; no duplicate summary from this wake.",
    "last_epoch": 1797496960,
@@ -36,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797496389,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
