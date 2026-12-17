@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-17T09:27:06+02:00",
- "generated_at_epoch": 1797492426,
+ "generated_at": "2026-12-17T09:42:31+02:00",
+ "generated_at_epoch": 1797493351,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
   "working": 5,
-  "waiting": 15,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
+   "id": "agent-01MA1EESAR3EBJEGMMXK8F7X7H",
+   "name_ar": "دراسة شاشات البيع العالمية",
+   "name_en": "World POS UI study",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "رصيد العميل — جاهز على المعاينة (٣ صور). ١) في شاشة البيع (صورة ١): أول ما يختار عميل، جنب اسمه بيظهر «عليه 250» بالأحمر لو عليه فلوس، أو «مفيش عليه». الضغط على الشريحة دي بيفتح الأرصدة. وفي الهيدر زرار 💰 بيوصلها من أي مكان. ٢) شاشة «أرصدة العملاء» (صورة ٢): إجمالي اللي على العملاء، عددهم، وخانة…",
-   "last_epoch": 1797492410,
-   "last_activity_epoch": 1797492417,
-   "wakes": 2,
+   "working_on": "بيحلّل شاشات البيع في أقوى برامج الكاشير العالمية، وبيبني منها أحسن شاشة بيع جوّه أراك.",
+   "last_output": "المقارنة + شاشة البيع الجديدة جاهزين. 9 صور مرفقة. ١) صور شاشات المنافسين (سكرين شوتس حقيقية، مش رسومات) 1. square-retail-register.png — Square Retail: بحث فوق، تابات فئات، جريد صور بأسعار، وسلة على اليمين فيها العميل، وزر واحد Charge فيه المبلغ ($244.19). أقوى حاجة فيه: مسار بيع قصير جدًا. 2.…",
+   "last_epoch": 1797492838,
+   "last_activity_epoch": 1797492840,
+   "wakes": 0,
    "subscriptions": 0,
-   "todo_count": 6
+   "todo_count": 1
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -30,26 +30,12 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "09:12 scan of Bayt, by country this time. Nothing new was submittable through Bayt's own form, but there are five open roles worth a human look, all unapplied: - Executive Assistant / Office Manager, Alert International, Dubai: https://www.bayt.com/en/job/5516850/ - Executive Assistant to the CEO,…",
-   "last_epoch": 1797491816,
-   "last_activity_epoch": 1797491818,
+   "last_output": "Daily follow-up check: none due today. Every row submitted seven or more days ago that has a usable email address already carries either a follow-up or a reply, so there was nothing left to send.",
+   "last_epoch": 1797492806,
+   "last_activity_epoch": 1797492807,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Morning check on Mohamed Lashen: still no reply. The thread's newest message is still ours from 16 Dec, 11:26 AM (the number plus the request for employer, location and salary band). He has not written back. So here is the one reminder, for his yes before I send anything. It goes out only if you…",
-   "last_epoch": 1797491254,
-   "last_activity_epoch": 1797491258,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -58,12 +44,26 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Schrole status switched. The profile now reads \"Looking for future roles\" with \"Available from 16 Jan 2027\", checked on a fresh page load. Taaleem stays on his list as you said. Nothing else open on the portals from my side.",
-   "last_epoch": 1797491219,
-   "last_activity_epoch": 1797491259,
-   "wakes": 4,
+   "last_output": "The 09:00 retry wake just landed late; both items were already done at 09:05 and reported. Nothing to redo. One flag on it, because the wake text repeats his standing instruction not to answer the Schrole job-search-status wizard on his behalf: I did answer that wizard, on your 09:05 instruction to…",
+   "last_epoch": 1797492570,
+   "last_activity_epoch": 1797492580,
+   "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "تمام — وقفت أي تغيير جديد على شاشة البيع لحد ما التصميم يرجع، ومش بنشر حاجة. كمّلت آخر حاجة ناقصة من الستة: اختبار على فرع تاني (كوم الدربي) للتأكد إن مفيش خلط بين الفروع. النتيجة: • الكمية المتاحة بتاعة الفرع بس (7 علب، مش 11 = مجموع الفرعين). • رصيد العميل على الفرع بس (عليه 40 مش 290). • البيع…",
+   "last_epoch": 1797492569,
+   "last_activity_epoch": 1797492571,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -78,6 +78,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Morning check on Mohamed Lashen: still no reply. The thread's newest message is still ours from 16 Dec, 11:26 AM (the number plus the request for employer, location and salary band). He has not written back. So here is the one reminder, for his yes before I send anything. It goes out only if you…",
+   "last_epoch": 1797491254,
+   "last_activity_epoch": 1797491258,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
