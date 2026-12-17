@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-17T02:07:46+02:00",
- "generated_at_epoch": 1797466066,
+ "generated_at": "2026-12-17T02:22:53+02:00",
+ "generated_at_epoch": 1797466973,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 18,
+  "working": 4,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "02:11 pass found a new bank worth having: RAKBANK, 60 live roles on their own Oracle portal, and a Customer Service Officer job at their King Faisal branch in Sharjah that fits him directly. Also open there: Senior Team Leader for Personal Loans and two Branch Sales Officer roles. The good news is…",
+   "last_epoch": 1797466571,
+   "last_activity_epoch": 1797466581,
+   "wakes": 8,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
@@ -16,9 +30,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Two takes on the photo-post treatment, attached as JPGs (1080x1350, ready to post as-is). 1) superkids_post_warm.jpg - warmer and brighter grade, bigger headline, logo and name on one line at the bottom. 2) superkids_post_deep.jpg - cooler and deeper grade, slightly smaller headline, logo above the…",
-   "last_epoch": 1797466049,
-   "last_activity_epoch": 1797466055,
+   "last_output": "Fixed card attached: superkids_post_warm.jpg (1080x1350 JPG, ready to post as-is). Changed two things, nothing else: 1. The body line is now pure white with a soft shadow behind the type, so it holds at phone size. 2. The top band is a warm rose glow instead of the grey blurred shelf, dissolving…",
+   "last_epoch": 1797466107,
+   "last_activity_epoch": 1797466124,
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
@@ -32,24 +46,24 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
    "last_epoch": 1797447696,
-   "last_activity_epoch": 1797465050,
+   "last_activity_epoch": 1797466896,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "00:40 pass. One new employer checked, no application: Emirates Islamic runs on the same Oracle platform as Emirates NBD, 21 live roles, and 18 of them are UAE-nationals only. The three open to everyone are an Assistant Manager for campaign management, an Assistant Relationship Manager for…",
-   "last_epoch": 1797460999,
-   "last_activity_epoch": 1797461001,
-   "wakes": 7,
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
+   "last_epoch": 1797439436,
+   "last_activity_epoch": 1797466935,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -77,20 +91,6 @@
    "last_activity_epoch": 1797445769,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
-   "last_epoch": 1797439436,
-   "last_activity_epoch": 1797463336,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
