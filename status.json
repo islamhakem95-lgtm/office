@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T13:29:29+02:00",
- "generated_at_epoch": 1797506969,
+ "generated_at": "2026-12-17T13:44:40+02:00",
+ "generated_at_epoch": 1797507880,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,11 +10,39 @@
  },
  "agents": [
   {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "قراءة واحدة، مفيش كتابة: ١) savedAt الحالي = 2026-12-17T10:59:51.138Z (12:59 بالظبط) — مش 10:48. يعني فيه حفظ حصل الساعة 12:59، وبعدها مفيش أي كتابة لمدة 40 دقيقة (آخر تعديل 12:59، دلوقتي 1:39). ٢) الأرقام دلوقتي: 378 صنف، 15 مخزن، «الدوائية» مش في قايمة المخازن، و0 أصناف عليها. updatedAt =…",
+   "last_epoch": 1797507565,
+   "last_activity_epoch": 1797507869,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 7
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797507530,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": "لأ، أنا ماعملتلوش شير للجروبات. البوست ده اتنشر 12:30 وأنا كنت سيّبت اللييز 11:25 عشان وكيل التقديمات، فمحدش مني لمسه. الشير الواحد اللي انت شايفه مش مني. اللييز لحد 17:00 مع وكيل التقديمات. أقدر آخدها 17:05 وأعمل في نفس القعدة حاجتين: شير البوست ده للجروبات، وملء سلوت 18:30. القعدة كلها حوالي ربع…",
    "last_epoch": 1797506633,
@@ -28,7 +56,7 @@
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
    "last_epoch": 1797506613,
@@ -50,20 +78,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "مراقبة الـ10 دقايق بعد النشر: كله سليم — / = 200 وحجمه 1,626,042 وفيه nav432 وsrcChip، /sw.js = v65، /cat/b_00300.json = 200، /exec الجديد = 200. مفيش أي شكوى عن شاشة مكسورة، ومفيش حاجة محتاجة رجوع. (المشكلة المفتوحة الوحيدة هي حفظ عميل قديم فوق بيانات الشيت، ومستني كلمتك إن الأجهزة اتقفلت.)",
-   "last_epoch": 1797504879,
-   "last_activity_epoch": 1797504881,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
@@ -106,20 +120,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797505603,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
