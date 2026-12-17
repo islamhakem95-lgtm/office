@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-17T11:58:37+02:00",
- "generated_at_epoch": 1797501517,
+ "generated_at": "2026-12-17T12:13:45+02:00",
+ "generated_at_epoch": 1797502425,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
-  "finished": 4
+  "working": 1,
+  "waiting": 17,
+  "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
+   "last_epoch": 1797496090,
+   "last_activity_epoch": 1797501754,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
    "name_ar": "فولبرايت: المسار الإنجليزي والمجال",
    "name_en": "Fulbright: field & English test",
    "track": "masters",
-   "state": "working",
+   "state": "waiting",
    "working_on": "مكمّل شغل فولبرايت: اختبار الإنجليزي في جامعة المنصورة، وسؤال تخصص Sport Management في أمريكا.",
    "last_output": "بحثت في الجامعات الحكومية اللي مراكزها بتدي شهادة كفاءة بدرجة رقمية على مقياس التوفل (مش نسبة مئوية). النتيجة: أيوه فيه، وتلاتة منهم بيدوا مجموع درجات على مقياس 677 (نفس مقياس TOEFL ITP)، يعني 550 رقم قابل للتحقيق. مرتبين من الأقرب للمنصورة: ١) جامعة الزقازيق — «شهادة تويفل مركز اللغة الإنجليزية»…",
    "last_epoch": 1797500802,
@@ -24,25 +38,11 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01MA1M7N1WRJYZX9BRK0WF9CMF",
-   "name_ar": "استرجاع فيسبوك خلود",
-   "name_en": "Khloud Facebook recovery",
-   "track": "documents",
-   "state": "working",
-   "working_on": "بيشوف حساب فيسبوك خلود اللي اتسرق، ويجهّز خطوات استرجاعه من غير ما يغيّر حاجة من غير موافقة.",
-   "last_output": "دورت في الأربع أماكن. النتيجة: مفيش أي باك اب كود لفيسبوك في أي منهم. بالتفصيل: ١) الخزنة (96 دخول): فيه دخول واحد بس لفيسبوك اسمه «Facebook login» وده بتاع إسلام نفسه (اتسجل 30 نوفمبر بكود واتساب على رقمه، والحساب عليه 2SV). مفيش أي دخول لفيسبوك بإسم خلود ولا بإيميلها. اللي عندها في الخزنة: Google…",
-   "last_epoch": 1797500575,
-   "last_activity_epoch": 1797500576,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Second employer-site handoff from today's Bayt list, and it is a dead end for now: IFZA (Dubai free zone), Administrative Assistant, Dubai, posted 14 Dec. Their careers site runs on Zoho Recruit. The form's dropdowns (salutation, phone country, languages, current location) never open and take no…",
    "last_epoch": 1797500499,
@@ -106,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Recorded and held. Tracker row 812 (Safa British School): employer email now reads hr@safabritishschool.com as the only monitored route, with a note that recruitment@ auto-responds that it is unmonitored. The follow-up column carries the hold: no email until he answers, then the corrected CV…",
-   "last_epoch": 1797496090,
-   "last_activity_epoch": 1797500151,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -274,6 +260,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01MA1M7N1WRJYZX9BRK0WF9CMF",
+   "name_ar": "استرجاع فيسبوك خلود",
+   "name_en": "Khloud Facebook recovery",
+   "track": "documents",
+   "state": "finished",
+   "working_on": "بيشوف حساب فيسبوك خلود اللي اتسرق، ويجهّز خطوات استرجاعه من غير ما يغيّر حاجة من غير موافقة.",
+   "last_output": "دورت في الأربع أماكن. النتيجة: مفيش أي باك اب كود لفيسبوك في أي منهم. بالتفصيل: ١) الخزنة (96 دخول): فيه دخول واحد بس لفيسبوك اسمه «Facebook login» وده بتاع إسلام نفسه (اتسجل 30 نوفمبر بكود واتساب على رقمه، والحساب عليه 2SV). مفيش أي دخول لفيسبوك بإسم خلود ولا بإيميلها. اللي عندها في الخزنة: Google…",
+   "last_epoch": 1797500575,
+   "last_activity_epoch": 1797500576,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M9XYYFFB6QZQVX4HJH4X3X2C",
