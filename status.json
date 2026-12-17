@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T23:35:38+02:00",
- "generated_at_epoch": 1797543338,
+ "generated_at": "2026-12-17T23:50:47+02:00",
+ "generated_at_epoch": 1797544247,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -24,18 +24,18 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797542534,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
+   "last_epoch": 1797529894,
+   "last_activity_epoch": 1797543976,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -80,20 +80,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
-   "last_epoch": 1797529894,
-   "last_activity_epoch": 1797536695,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -120,6 +106,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797542534,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
