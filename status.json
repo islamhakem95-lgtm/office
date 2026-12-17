@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T01:52:36+02:00",
- "generated_at_epoch": 1797465156,
+ "generated_at": "2026-12-17T02:07:46+02:00",
+ "generated_at_epoch": 1797466066,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "Cut-out approach stopped. Nothing more from that direction. Photo version, attached (1080x1350 JPG, ready to post as-is): superkids_v3_photo.jpg What it is, top to bottom: his photo full-bleed across the top, edge to edge, uncropped, exactly as he shot it; a solid maroon band beneath it carrying…",
-   "last_epoch": 1797464492,
-   "last_activity_epoch": 1797464493,
+   "last_output": "Two takes on the photo-post treatment, attached as JPGs (1080x1350, ready to post as-is). 1) superkids_post_warm.jpg - warmer and brighter grade, bigger headline, logo and name on one line at the bottom. 2) superkids_post_deep.jpg - cooler and deeper grade, slightly smaller headline, logo above the…",
+   "last_epoch": 1797466049,
+   "last_activity_epoch": 1797466055,
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
