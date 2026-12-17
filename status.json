@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-17T08:26:31+02:00",
- "generated_at_epoch": 1797488791,
+ "generated_at": "2026-12-17T08:41:40+02:00",
+ "generated_at_epoch": 1797489700,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 19,
+  "working": 3,
+  "waiting": 17,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "https://app.instinct.com/session/connect/google-workspace?r=request_IX3P5YS2T56C3NECV4YAF7CRXLOXXGXW&src=web",
+   "last_epoch": 1797489373,
+   "last_activity_epoch": 1797489374,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Morning Bayt pass: two applications submitted, two skipped, rows 2494-2497. Submitted: Service Adviser at AutoWorld Rent A Car in Saudi Arabia (2494), and Administrative Assistant at a confidential company (2495). One correction to flag on that second one: it turns out to be in Turkey, not the…",
+   "last_epoch": 1797489306,
+   "last_activity_epoch": 1797489312,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -38,20 +66,6 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "كمّلت على نفس الشاشة — دي النسخة اللي بقت كاشير فعلي (الصورتين من نفس الكود، 390 بكسل): 1) تصفح من غير بحث: لما يفتح الشاشة بتبدأ بأصناف الفرع كلها (الاسم + الكمية المتاحة + السعر)، مرتبة بالأكبر كمية، بحد 40 صنف، والضغط على أي سطر بيضيفه. البحث بالاسم أو الباركود زي ما هو، والنتايج بتختفي أول ما…",
-   "last_epoch": 1797474303,
-   "last_activity_epoch": 1797474307,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
@@ -64,20 +78,6 @@
    "wakes": 9,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Parked. No second profile, one identity per employer, understood and written into the pass notes. Their two open Branch Sales Officer roles are logged at rows 2492 and 2493 as blocked by the portal rather than by him, and the Bancassurance application is untouched. Tomorrow's pass will start from…",
-   "last_epoch": 1797468076,
-   "last_activity_epoch": 1797483597,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
