@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-17T08:41:40+02:00",
- "generated_at_epoch": 1797489700,
+ "generated_at": "2026-12-17T08:56:49+02:00",
+ "generated_at_epoch": 1797490609,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 19,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
+   "track": "masters",
+   "state": "working",
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": "The university Gmail connection for islamhakem95@std.mans.edu.eg lost authorization today; search reports invalid_grant and says not to retry. I have not asked him to reconnect because account reconnection is coordinated by you. Portal guidance currently shows config-c recently blocked at 6:41 AM…",
+   "last_epoch": 1797490304,
+   "last_activity_epoch": 1797490313,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "https://app.instinct.com/session/connect/google-workspace?r=request_IX3P5YS2T56C3NECV4YAF7CRXLOXXGXW&src=web",
    "last_epoch": 1797489373,
@@ -28,7 +42,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Morning Bayt pass: two applications submitted, two skipped, rows 2494-2497. Submitted: Service Adviser at AutoWorld Rent A Car in Saudi Arabia (2494), and Administrative Assistant at a confidential company (2495). One correction to flag on that second one: it turns out to be in Turkey, not the…",
    "last_epoch": 1797489306,
@@ -36,20 +50,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
-   "last_epoch": 1797439436,
-   "last_activity_epoch": 1797488548,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
@@ -119,6 +119,20 @@
    "last_activity_epoch": 1797445769,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Dec 16 6:30 PM card is out: «قياس الضغط مجانًا في الصيدلية. من غير ميعاد…» shared as the Page to the same 14 groups. Post: https://www.facebook.com/1215564314387624 The planner's 6:36 story slot published the story by itself, and the post now reads 15 shares (14 group shares + the story). Same two…",
+   "last_epoch": 1797439436,
+   "last_activity_epoch": 1797488548,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -204,20 +218,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "Dec 16 check complete. Student role dashboard message box is empty. The similarity page is unchanged, blank request fields and no request/result/status/percentage/download. Student result page has only the term label 2025-2026, second semester, first round, with no results. No new notice, council…",
-   "last_epoch": 1797403955,
-   "last_activity_epoch": 1797403959,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
