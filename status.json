@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-17T04:24:04+02:00",
- "generated_at_epoch": 1797474244,
+ "generated_at": "2026-12-17T04:39:14+02:00",
+ "generated_at_epoch": 1797475154,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 17,
+  "working": 4,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
+   "name_ar": "أوراق الحياة اليومية",
+   "name_en": "Life admin",
+   "track": "documents",
+   "state": "working",
+   "working_on": "بيجهّز سجل التواريخ المهمة، تذكير المناسبات، وفحص أمان الحسابات.",
+   "last_output": "تقرير في ملف مرفق (msg7.txt)",
+   "last_epoch": 1797474549,
+   "last_activity_epoch": 1797474553,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 1
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -16,12 +30,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "شاشة البيع الجديدة جاهزة محليًا (هتنزل مع نفس النسخة لما النشر يرجع). الصورتين من نفس الكود بمقاس 390. 1) لما يفتحها فاضية: مش فاضية — بيعرض «الأكثر بيعًا في الفرع» بالأسعار والكميات المتاحة، وتحتها «آخر الفواتير» (آخر 3، بالساعة والإجمالي وطريقة الدفع). البحث بالاسم أو الباركود زي ما هو، و«مفيش…",
-   "last_epoch": 1797473688,
-   "last_activity_epoch": 1797473696,
+   "last_output": "كمّلت على نفس الشاشة — دي النسخة اللي بقت كاشير فعلي (الصورتين من نفس الكود، 390 بكسل): 1) تصفح من غير بحث: لما يفتح الشاشة بتبدأ بأصناف الفرع كلها (الاسم + الكمية المتاحة + السعر)، مرتبة بالأكبر كمية، بحد 40 صنف، والضغط على أي سطر بيضيفه. البحث بالاسم أو الباركود زي ما هو، والنتايج بتختفي أول ما…",
+   "last_epoch": 1797474303,
+   "last_activity_epoch": 1797474307,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
+   "last_epoch": 1797447696,
+   "last_activity_epoch": 1797474262,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -35,20 +63,6 @@
    "last_activity_epoch": 1797474137,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
-   "last_epoch": 1797408297,
-   "last_activity_epoch": 1797473252,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
@@ -92,20 +106,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Understood. Both retries are scheduled for 09:00 tomorrow, in a fresh session, one attempt each. Taaleem gets the parser dialog again on config-h, this time waiting for the file to finish parsing before looking for a commit control, with the profile captured first and every field read back against…",
-   "last_epoch": 1797447696,
-   "last_activity_epoch": 1797472424,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -192,6 +192,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary. THE ONE LIVE THING: the Humanloop interview invitation is still open, 72 hours from 20:50 last night, so it lapses Friday evening. It needs him at a laptop with camera, mic and screen share. Nothing from me can substitute. REJECTIONS SINCE 10 DEC: 14. New overnight: FARFETCH…",
+   "last_epoch": 1797408297,
+   "last_activity_epoch": 1797473252,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -231,20 +245,6 @@
    "last_activity_epoch": 1797443443,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
-   "name_ar": "أوراق الحياة اليومية",
-   "name_en": "Life admin",
-   "track": "documents",
-   "state": "waiting",
-   "working_on": "بيجهّز سجل التواريخ المهمة، تذكير المناسبات، وفحص أمان الحسابات.",
-   "last_output": "تقرير في ملف مرفق (msg6.txt)",
-   "last_epoch": 1797148903,
-   "last_activity_epoch": 1797148907,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 1
   },
   {
