@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T11:28:24+02:00",
- "generated_at_epoch": 1797586104,
+ "generated_at": "2026-12-18T11:43:18+02:00",
+ "generated_at_epoch": 1797586998,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -9,6 +9,48 @@
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "I used the new SuccessFactors recipe to go back to Qatar Airways, and it opened a real door, with one snag I caused. What I found: Qatar Airways has an Administration Officer role in Doha, Group Strategy & Transformation, requisition 239077, closing 3 January 2027. Requirements are a Bachelor's…",
+   "last_epoch": 1797586982,
+   "last_activity_epoch": 1797586985,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01MA47DSGJ4D51YQWNK1WTQ7BQ",
+   "name_ar": "برنامج إدارة الشبكة",
+   "name_en": "Home network app research",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
+   "last_output": "نسخة أولى جاهزة: NetWatch 0.1 (مرفق zip + نموذج تقرير من وضع الديمو). الفكرة: بايثون + مكتبات أساسية بس (مفيش pip، مفيش إنترنت، مفيش خدمة خارجية) + واجهة ويب محلية على 127.0.0.1:8787. بيشتغل على ويندوز في بيته. بيقرأ إيه دلوقتي: - الأجهزة: ping sweep + جدول ARP (IP/MAC/اسم من reverse DNS). -…",
+   "last_epoch": 1797586357,
+   "last_activity_epoch": 1797586358,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
+   "last_epoch": 1797586248,
+   "last_activity_epoch": 1797586249,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01MA478QKHKKTRHSMQ68N4PC4H",
    "name_ar": "بحث المشتريات والمرتجعات",
@@ -19,20 +61,6 @@
    "last_output": "التقرير جاهز (Markdown مرفق، 7 أقسام، 36 مصدر كلهم اتفتحوا فعلًا وفي آخر الملف بالـURL). الملخص اللي تقدر تبعته لإسلام: 1. راجعت توثيق Odoo وSAP Business One وDynamics 365 Business Central وLightspeed وShopify POS وRetail Pro، وكمان أنظمة صيدليات مصرية وخليجية. 2. كلهم بيفصلوا أمر الشراء عن…",
    "last_epoch": 1797585946,
    "last_activity_epoch": 1797585948,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01MA47DSGJ4D51YQWNK1WTQ7BQ",
-   "name_ar": "برنامج إدارة الشبكة",
-   "name_en": "Home network app research",
-   "track": "income",
-   "state": "working",
-   "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
-   "last_output": "بحث وتخطيط بس — مفيش أي تنفيذ ولا دخول على راوتر ولا شراء. التقرير الكامل Markdown مرفق (37 مصدر كلهم اتفتحوا، والمشكوك فيه متعلّم عليه). ملخص للإرسال (مصري، 12 سطر): ١) Fing المجاني 3 فحوصات في اليوم بس. اللي بيفرق فعلًا (مراقبة مستمرة، حجب/تحديد نت لجهاز، حجب تلقائي للمجهول، تنبيهات) في Premium…",
-   "last_epoch": 1797585902,
-   "last_activity_epoch": 1797585903,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
@@ -50,34 +78,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797585748,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Done, and it was four bounces, not three. The pipeline agent missed one. What I fixed in the tracker (all four were marked Submitted; none of the mail arrived): - Row 1927, Al Yasmin International School, Riyadh, sent 14 Dec to principal@alyasmin.org. Their server refused the connection; every IP…",
-   "last_epoch": 1797576109,
-   "last_activity_epoch": 1797586100,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -106,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "The cheap test did not run, and I want to be straight about why rather than dress it up. CBQ's job search will not execute without a Job Language selection, and that control is a multiselect that would not take a selection from here: I clicked the list item, clicked its checkbox, and it stayed \"No…",
-   "last_epoch": 1797582464,
-   "last_activity_epoch": 1797582467,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -162,6 +148,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797585748,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
