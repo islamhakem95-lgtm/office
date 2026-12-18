@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-18T15:31:02+02:00",
- "generated_at_epoch": 1797600662,
+ "generated_at": "2026-12-18T15:45:51+02:00",
+ "generated_at_epoch": 1797601551,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
   "working": 4,
-  "waiting": 15,
-  "finished": 6
+  "waiting": 14,
+  "finished": 7
  },
  "agents": [
   {
-   "id": "agent-01MA4MTFC0PY0Z5AV8HK5C030F",
-   "name_ar": "داشبورد NetWatch",
-   "name_en": "NetWatch dashboard design",
-   "track": "income",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيصمّم شاشة داشبورد عربية RTL لبرنامج إدارة الشبكة NetWatch: نظام تصميم كامل وشاشة رئيسية HTML بدون مكتبات.",
-   "last_output": "خلصت. تصميم داشبورد NetWatch جاهز للمراجعة قبل الدمج. الملفات (6): 1. netwatch-dashboard.html — ملف واحد 483KB، RTL، فيه الخطوط مدمجة base64، صفر مكتبات وصفر CDN وصفر طلبات شبكة. بيتفتح بالدبل كليك على ويندوز. 2. netwatch-01-dark.png — الوضع الليلي 1440×900 (الأساسي). 3. netwatch-02-light.png —…",
-   "last_epoch": 1797600130,
-   "last_activity_epoch": 1797600133,
-   "wakes": 0,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "المرحلة (ج) — مرتجع المورد — خلصت ومنشورة: https://arak-pharmacy-chat.web.app (sw v73، يعمل تحديث للصفحة). إزاي بتشتغل: الفاتورة اللي اتسجل استلامها بيظهر فيها زرار «تسجيل مرتجع». تحته قسم فيه سطر لكل صنف: «مستلم كام» والخانة اللي يكتب فيها المرتجع. البرنامج مش بيسمح يرجّع أكتر من المستلم، ولو كتب…",
+   "last_epoch": 1797601141,
+   "last_activity_epoch": 1797601143,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 7
   },
   {
    "id": "agent-01MA47DSGJ4D51YQWNK1WTQ7BQ",
@@ -30,9 +30,9 @@
    "track": "income",
    "state": "working",
    "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
-   "last_output": "v1.0 جاهزة: zip + تقرير قصير + صورة الداشبورد الكاملة (كل الأقسام الجديدة ظاهرة واتراجعت بصريًا). الـ12 + AI — حالة كل واحدة بصراحة: ١) تقرير يومي/أسبوعي بالمصري + زرار نسخ ✅ ٢) انقطاعات: فحص بوابة الراوتر + DNS خارجي، وتركيبة الاتنين بتسمّي الطبقة (LAN/WAN/DNS)، وكل انقطاع بيتسجل بمدة وسبب ✅ ٣)…",
-   "last_epoch": 1797599904,
-   "last_activity_epoch": 1797600651,
+   "last_output": "النسخة المحمولة جاهزة: NetWatch-Portable.zip (11 ميجا، 81 ملف) — بايثون جواه، مش محتاج أي تسطيب. إيه اللي جواها - runtime\\\\ = بايثون 3.12.10 embeddable رسمي من python.org (amd64، متأكد من الاسم على السيرفر وملفات الـrelease). فيه python.exe، sqlite3.dll، _sqlite3.pyd، _ssl.pyd، libssl-3.dll،…",
+   "last_epoch": 1797601098,
+   "last_activity_epoch": 1797601100,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
@@ -44,9 +44,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
-   "last_epoch": 1797586248,
-   "last_activity_epoch": 1797600657,
+   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
+   "last_epoch": 1797600732,
+   "last_activity_epoch": 1797600733,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
@@ -106,20 +106,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "أول نسخة جاهزة في الهارنس على 390px (مش منشورة). الصور: 1) شاشة فاضية: اختيار المورد (قايمة المخازن) + رقم الفاتورة + خانة بحث + الإجمالي/الخصم/الصافي + حفظ. 2) البحث: كتبت «ولت» فطلع «فولتارين 50 مجم» بسعره وآخر سعر شراء معروف، وزرار إضافة. 3) بنود: ٣ أصناف، كل سطر فيه الكمية والوحدة…",
-   "last_epoch": 1797584629,
-   "last_activity_epoch": 1797584631,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 7
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
@@ -274,6 +260,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01MA4MTFC0PY0Z5AV8HK5C030F",
+   "name_ar": "داشبورد NetWatch",
+   "name_en": "NetWatch dashboard design",
+   "track": "income",
+   "state": "finished",
+   "working_on": "بيصمّم شاشة داشبورد عربية RTL لبرنامج إدارة الشبكة NetWatch: نظام تصميم كامل وشاشة رئيسية HTML بدون مكتبات.",
+   "last_output": "خلصت. تصميم داشبورد NetWatch جاهز للمراجعة قبل الدمج. الملفات (6): 1. netwatch-dashboard.html — ملف واحد 483KB، RTL، فيه الخطوط مدمجة base64، صفر مكتبات وصفر CDN وصفر طلبات شبكة. بيتفتح بالدبل كليك على ويندوز. 2. netwatch-01-dark.png — الوضع الليلي 1440×900 (الأساسي). 3. netwatch-02-light.png —…",
+   "last_epoch": 1797600130,
+   "last_activity_epoch": 1797600133,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01MA3GJQFMPS3Z2AS471XSE5E2",
