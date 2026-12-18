@@ -1,26 +1,54 @@
 {
- "generated_at": "2026-12-18T19:10:22+02:00",
- "generated_at_epoch": 1797613822,
+ "generated_at": "2026-12-18T19:25:30+02:00",
+ "generated_at_epoch": 1797614730,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 14,
   "finished": 7
  },
  "agents": [
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Understood, and the numbers are unambiguous: volume was buying nothing. Here is how I will work from tomorrow, and what I have already changed. The five rules are now the top of my standing notes, above everything else, so every pass starts from them: - 3 to 4 strong applications a week, not 24 a…",
-   "last_epoch": 1797598620,
-   "last_activity_epoch": 1797612987,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "This pass found nothing to submit: Aramex UAE has only a warehouse team role and senior posts, Qatar Airways' corporate family has no admin opening that fits, and Azadea's Taleo section is down for maintenance. Both Qatar Airways applications from earlier today remain in review.",
+   "last_epoch": 1797614299,
+   "last_activity_epoch": 1797614300,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
+   "last_epoch": 1797581530,
+   "last_activity_epoch": 1797614037,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797614516,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -36,20 +64,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "The Qatar Airways retry went through. Till Assistant at Qatar Duty Free (Doha, requisition 2600005S) is submitted and acknowledged: their system shows \"Application Acknowledged & Under Review\", updated today, and their confirmation email is in the inbox. Row 2584 now reads Submitted. The thing that…",
-   "last_epoch": 1797608944,
-   "last_activity_epoch": 1797608945,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -94,6 +108,20 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Understood, and the numbers are unambiguous: volume was buying nothing. Here is how I will work from tomorrow, and what I have already changed. The five rules are now the top of my standing notes, above everything else, so every pass starts from them: - 3 to 4 strong applications a week, not 24 a…",
+   "last_epoch": 1797598620,
+   "last_activity_epoch": 1797612987,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -104,34 +132,6 @@
    "last_epoch": 1797583363,
    "last_activity_epoch": 1797583366,
    "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
-   "last_epoch": 1797581530,
-   "last_activity_epoch": 1797603209,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797611323,
-   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
   },
