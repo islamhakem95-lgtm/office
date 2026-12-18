@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T20:26:09+02:00",
- "generated_at_epoch": 1797618369,
+ "generated_at": "2026-12-18T20:41:17+02:00",
+ "generated_at_epoch": 1797619277,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "استلمت الستة. بدأت فيهم على أساس نسخة واحدة (v79) والنشر بعد موافقتك. أول حاجة محتاجها منك دلوقتي — قائمة الفاتورة الإلكترونية، عشان تسأله مرة واحدة وأنا أكمل بناء الباقي: مبني على مخطط مصلحة الضرائب الرسمي (بيانات الإيصال/الفاتورة): https://sdk.invoicing.eta.gov.eg/documents/receipt-v1-2/…",
-   "last_epoch": 1797617648,
-   "last_activity_epoch": 1797617756,
-   "wakes": 2,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
+   "last_epoch": 1797600732,
+   "last_activity_epoch": 1797618910,
+   "wakes": 4,
    "subscriptions": 0,
-   "todo_count": 7
+   "todo_count": 5
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -36,6 +36,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "استلمت الستة. بدأت فيهم على أساس نسخة واحدة (v79) والنشر بعد موافقتك. أول حاجة محتاجها منك دلوقتي — قائمة الفاتورة الإلكترونية، عشان تسأله مرة واحدة وأنا أكمل بناء الباقي: مبني على مخطط مصلحة الضرائب الرسمي (بيانات الإيصال/الفاتورة): https://sdk.invoicing.eta.gov.eg/documents/receipt-v1-2/…",
+   "last_epoch": 1797617648,
+   "last_activity_epoch": 1797617756,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 7
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -92,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
-   "last_epoch": 1797600732,
-   "last_activity_epoch": 1797615378,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
