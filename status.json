@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T08:41:30+02:00",
- "generated_at_epoch": 1797576090,
+ "generated_at": "2026-12-18T08:56:39+02:00",
+ "generated_at_epoch": 1797576999,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -9,6 +9,34 @@
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
+   "track": "masters",
+   "state": "working",
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": "Dec 18 morning portal check completed after the Google connection returned. The student dashboard's رسالة box is empty. A new Knowture ad modal appeared on login, which I closed; it contained no council or similarity information. Similarity form remains blank for request type and titles, with no…",
+   "last_epoch": 1797576751,
+   "last_activity_epoch": 1797576755,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Done, and it was four bounces, not three. The pipeline agent missed one. What I fixed in the tracker (all four were marked Submitted; none of the mail arrived): - Row 1927, Al Yasmin International School, Riyadh, sent 14 Dec to principal@alyasmin.org. Their server refused the connection; every IP…",
+   "last_epoch": 1797576109,
+   "last_activity_epoch": 1797576110,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -22,34 +50,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
-   "last_epoch": 1797529894,
-   "last_activity_epoch": 1797576085,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797574934,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -122,6 +122,20 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797574934,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -148,20 +162,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "I resumed after the Google reconnect. The university Gmail account is now connected under a new ID; searches across the last 2 days found no messages about similarity, the central library, or council/fees/deadlines. Broad terms returned an unrelated Fulbright correspondence (including a…",
-   "last_epoch": 1797494391,
-   "last_activity_epoch": 1797494395,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
