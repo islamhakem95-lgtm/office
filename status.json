@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T16:46:32+02:00",
- "generated_at_epoch": 1797605192,
+ "generated_at": "2026-12-18T17:01:44+02:00",
+ "generated_at_epoch": 1797606104,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 14,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "income",
    "state": "working",
    "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
-   "last_output": "NetWatch-Portable-1.5.zip (11 ميجا) — الباجين اتصلحوا، نسخة واحدة كاملة ومتجرّبة. ١) الخانات اللي بتتمسح وأنت بتكتب — اتصلح. السبب كان زي ما توقعت: الفحص بيعيد رسم الصفحة كل ١.٢ ثانية، والـHTML الجديد خاناته فاضية. الحل مش «وقّف الرسم»: بقى بياخد القيم كلها قبل الرسم ويرجّعها بعده، وكارت الراوتر…",
-   "last_epoch": 1797605111,
-   "last_activity_epoch": 1797605113,
+   "last_output": "NetWatch-Portable-1.6.zip — الراوتر اللي بيطلب باسورد بس بقى مدعوم من غير ما يطلب منه يوزر مش موجود. ١) اليوزر بقى اختياري: اللافتة «اليوزر (اختياري)»، بيتخزن فاضي زي ما هو (مش بيتحول لـadmin)، وجوه الكارت سطر واضح: «لو الراوتر بيطلب باسورد بس، سيب اليوزر فاضي». الصورة المرفقة: العنوان متكتب،…",
+   "last_epoch": 1797605905,
+   "last_activity_epoch": 1797605907,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
@@ -30,9 +30,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Understood on the salary rule, and I have it straight now: Unspecified where the field takes text, and where it forces a number the Egyptian figure is the baseline, so about 2,300 dirhams, never 30,000 in a dirham box. Until he answers, I skip any application with a mandatory current-salary field…",
-   "last_epoch": 1797603417,
-   "last_activity_epoch": 1797605174,
+   "last_output": "Al-Futtaim Lobby Ambassador (Dubai, requisition 182452) is submitted. Their page came back with \"Your application has been sent. Thank you!\" and the tracker row 2583 now reads Submitted. The salary field took 2,300 AED without complaint, so the approved value works on this platform. I am treating…",
+   "last_epoch": 1797605272,
+   "last_activity_epoch": 1797605273,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
@@ -46,24 +46,10 @@
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "تمام على حقل الصلاحية: هيتضاف اختياري على الصنف (إضافة/تعديل) وعلى سطر فاتورة الشراء، والتنبيه يعدّ اللي ليه تاريخ بس — والأصناف من غير تاريخ مش هتتحسب منتهية. اللي متأكد منه دلوقتي في v78 (لسه مش منشورة): - الرئيسية زي الصور اللي بعتها. - شاشة النواقص واخدة عنوان «النواقص» وسهم رجوع للرئيسية،…",
    "last_epoch": 1797603055,
-   "last_activity_epoch": 1797605177,
+   "last_activity_epoch": 1797606040,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
-   "last_epoch": 1797600732,
-   "last_activity_epoch": 1797604407,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -78,6 +64,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
+   "last_epoch": 1797600732,
+   "last_activity_epoch": 1797604407,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
