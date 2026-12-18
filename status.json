@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-18T14:45:06+02:00",
- "generated_at_epoch": 1797597906,
+ "generated_at": "2026-12-18T15:00:18+02:00",
+ "generated_at_epoch": 1797598818,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 14,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Understood, and the numbers are unambiguous: volume was buying nothing. Here is how I will work from tomorrow, and what I have already changed. The five rules are now the top of my standing notes, above everything else, so every pass starts from them: - 3 to 4 strong applications a week, not 24 a…",
+   "last_epoch": 1797598620,
+   "last_activity_epoch": 1797598621,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "تمام، والخمسة هما اللي هشتغل بيهم من بكرة. خلّصت البند ٥ دلوقتي: ردود Mashreq كانت واحد وعشرين مش ستة، وكلها اتقفلت. ربطت كل تأكيد بالصف بتاعه بالاسم، من ٢٣٩١ لـ٢٤٩٧ ومن ٢٤٧٦ لـ٢٤٨١، وكلهم اتسجلوا Y بتاريخ ١٦ ديسمبر. ولقيت كمان إن التأكيدات كانت على أدوار مختلفة كلها من نفس الشركة، فمفيش صف واحد…",
+   "last_epoch": 1797598587,
+   "last_activity_epoch": 1797598589,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -28,7 +56,7 @@
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
    "last_epoch": 1797586248,
@@ -36,20 +64,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "18 Dec 11:00 pass done, cap reached. 8 confirmed, 1 skipped, rows 2566-2574, column S written, lease released. Next fire 15:00 Cairo. Submitted, all UAE: - 2566 Mobipro International - E-commerce Online Sales Executive - Dubai - 2567 The Wheel of Fate Group - CRM Supervisor - Dubai - 2568 Jade Cafe…",
-   "last_epoch": 1797585863,
-   "last_activity_epoch": 1797589887,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -78,20 +92,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Picks for 12-18. A good banking day. 1) \"مساعد مدير فرع — البنك التجاري القطري (Commercial Bank Qatar)، الدوحة. دعم عمليات الفرع وكفاءة الخدمة، قوايم الضبط اليومية، اعتماد أو رفض المستندات، وسمعة تدقيق سليمة. مطلوب ٥ لـ٨ سنين خبرة. الراتب مش معلن. اللينك:…",
-   "last_epoch": 1797581717,
-   "last_activity_epoch": 1797581718,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
