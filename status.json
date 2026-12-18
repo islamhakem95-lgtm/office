@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T21:57:03+02:00",
- "generated_at_epoch": 1797623823,
+ "generated_at": "2026-12-18T22:12:11+02:00",
+ "generated_at_epoch": 1797624731,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 0,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
@@ -14,7 +14,7 @@
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "Evening sweep: nothing submitted, but one role you should put in front of him yourself. Found on Naukrigulf: Customer Service Team Manager at Amazon (Souq.com for E-commerce), Cairo, full time. It is a real match - it leads a team of 20 associates, owns people management, coaching, CSAT and service…",
    "last_epoch": 1797623377,
@@ -28,7 +28,7 @@
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": "فحص المسا (الجمعة 18 ديسمبر): مفيش حاجة مننا نزلت النهاردة، ومفيش حاجة اتشاركت. اللي على الصفحة النهاردة اتنين بوستات، الاتنين مش من خطة المحتوى بتاعتنا (يعني من أدمن تاني على الصفحة): - 12:19 م — «عروض الجمعه: خصم ١٠٪ على كل المستحضرات وخصم ٣٠٪ على منتجات مختارة». - 12:20 م — بوست «Multi media».…",
    "last_epoch": 1797623123,
