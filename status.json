@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T01:51:57+02:00",
- "generated_at_epoch": 1797551517,
+ "generated_at": "2026-12-18T02:07:13+02:00",
+ "generated_at_epoch": 1797552433,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
-   "last_epoch": 1797529894,
-   "last_activity_epoch": 1797551050,
-   "wakes": 3,
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "١) لسه مفيش إعلان مجري. موقع قطاع الشئون الثقافية والبعثات (الصح: cdm.mohesr.gov.eg) نزّل النهاردة إعلانات ٢٠٢٧/٢٠٢٨ للصين (بكالوريوس، وماجستير ودكتوراه) والتشيك، لكن مفيش أي حاجة عن المجر. يعني دفعة إعلانات السنة الجديدة بدأت بالفعل، والمجري متوقع قريب. المستندات المطلوبة لسه مرجعها إعلان…",
+   "last_epoch": 1797494328,
+   "last_activity_epoch": 1797551577,
+   "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 1
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -78,6 +78,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
+   "last_epoch": 1797529894,
+   "last_activity_epoch": 1797551050,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -162,20 +176,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "١) لسه مفيش إعلان مجري. موقع قطاع الشئون الثقافية والبعثات (الصح: cdm.mohesr.gov.eg) نزّل النهاردة إعلانات ٢٠٢٧/٢٠٢٨ للصين (بكالوريوس، وماجستير ودكتوراه) والتشيك، لكن مفيش أي حاجة عن المجر. يعني دفعة إعلانات السنة الجديدة بدأت بالفعل، والمجري متوقع قريب. المستندات المطلوبة لسه مرجعها إعلان…",
-   "last_epoch": 1797494328,
-   "last_activity_epoch": 1797494329,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
