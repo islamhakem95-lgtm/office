@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T17:01:44+02:00",
- "generated_at_epoch": 1797606104,
+ "generated_at": "2026-12-18T17:16:50+02:00",
+ "generated_at_epoch": 1797607010,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "income",
    "state": "working",
    "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
-   "last_output": "NetWatch-Portable-1.6.zip — الراوتر اللي بيطلب باسورد بس بقى مدعوم من غير ما يطلب منه يوزر مش موجود. ١) اليوزر بقى اختياري: اللافتة «اليوزر (اختياري)»، بيتخزن فاضي زي ما هو (مش بيتحول لـadmin)، وجوه الكارت سطر واضح: «لو الراوتر بيطلب باسورد بس، سيب اليوزر فاضي». الصورة المرفقة: العنوان متكتب،…",
-   "last_epoch": 1797605905,
-   "last_activity_epoch": 1797605907,
+   "last_output": "NetWatch-Portable-1.7.zip — واجهة TP-Link الجديدة (اللي فيها «Log in with TP-Link ID») بقى لها مسار دخول مخصوص، وباج شارة الباسورد اتصلح من جذره. ١) باج «مفيش باسورد» + الخانة بتتفضى — لقيت السبب الحقيقي: الواجهة كانت بتقرا إعدادات الراوتر من نتيجة الفحص بدل /api/state نفسه، فكانت دايمًا شايفة…",
+   "last_epoch": 1797606912,
+   "last_activity_epoch": 1797606915,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Al-Futtaim Lobby Ambassador (Dubai, requisition 182452) is submitted. Their page came back with \"Your application has been sent. Thank you!\" and the tracker row 2583 now reads Submitted. The salary field took 2,300 AED without complaint, so the approved value works on this platform. I am treating…",
-   "last_epoch": 1797605272,
-   "last_activity_epoch": 1797605273,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -44,12 +30,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تمام على حقل الصلاحية: هيتضاف اختياري على الصنف (إضافة/تعديل) وعلى سطر فاتورة الشراء، والتنبيه يعدّ اللي ليه تاريخ بس — والأصناف من غير تاريخ مش هتتحسب منتهية. اللي متأكد منه دلوقتي في v78 (لسه مش منشورة): - الرئيسية زي الصور اللي بعتها. - شاشة النواقص واخدة عنوان «النواقص» وسهم رجوع للرئيسية،…",
-   "last_epoch": 1797603055,
-   "last_activity_epoch": 1797606040,
+   "last_output": "تكملة طقم الصور: شاشة التقارير في v78 — هيدر «التقارير» + سهم رجوع، مفيش توب ناف، الشريط السفلي مفعّل على «التقارير». (الباقي في الرسالة اللي قبلها.)",
+   "last_epoch": 1797606304,
+   "last_activity_epoch": 1797606955,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Al-Futtaim Lobby Ambassador (Dubai, requisition 182452) is submitted. Their page came back with \"Your application has been sent. Thank you!\" and the tracker row 2583 now reads Submitted. The salary field took 2,300 AED without complaint, so the approved value works on this platform. I am treating…",
+   "last_epoch": 1797605272,
+   "last_activity_epoch": 1797605273,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
