@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T18:55:12+02:00",
- "generated_at_epoch": 1797612912,
+ "generated_at": "2026-12-18T19:10:22+02:00",
+ "generated_at_epoch": 1797613822,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,11 +10,25 @@
  },
  "agents": [
   {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Understood, and the numbers are unambiguous: volume was buying nothing. Here is how I will work from tomorrow, and what I have already changed. The five rules are now the top of my standing notes, above everything else, so every pass starts from them: - 3 to 4 strong applications a week, not 24 a…",
+   "last_epoch": 1797598620,
+   "last_activity_epoch": 1797612987,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
    "last_output": "Drip piece 7, for the 19:00 slot. No ask. --- الرد السابع: How do you lead a team? صفحة واحدة، ٨ دقايق في اليوم. النص: \"I lead with three things: clear tasks, follow-up, and respect. Every morning I give each person their tasks and the time for each one. During the day I check the difficult cases…",
    "last_epoch": 1797612089,
@@ -78,20 +92,6 @@
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Understood, and the numbers are unambiguous: volume was buying nothing. Here is how I will work from tomorrow, and what I have already changed. The five rules are now the top of my standing notes, above everything else, so every pass starts from them: - 3 to 4 strong applications a week, not 24 a…",
-   "last_epoch": 1797598620,
-   "last_activity_epoch": 1797598621,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
