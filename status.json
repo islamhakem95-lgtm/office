@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T10:27:34+02:00",
- "generated_at_epoch": 1797582454,
+ "generated_at": "2026-12-18T10:42:43+02:00",
+ "generated_at_epoch": 1797583363,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 12,
+  "working": 3,
+  "waiting": 14,
   "finished": 7
  },
  "agents": [
@@ -16,54 +16,12 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Your upload recipe worked, and it fixes a rule we had wrong: SuccessFactors does accept the CV. The missing step was a separate \"Upload\" button after the file is chosen; nothing uploads until it is clicked. The screenshot shows the CBQ profile with his CV on file, dated today. So the SF blocker is…",
-   "last_epoch": 1797582338,
-   "last_activity_epoch": 1797582444,
+   "last_output": "The cheap test did not run, and I want to be straight about why rather than dress it up. CBQ's job search will not execute without a Job Language selection, and that control is a multiselect that would not take a selection from here: I clicked the list item, clicked its checkbox, and it stayed \"No…",
+   "last_epoch": 1797582464,
+   "last_activity_epoch": 1797582467,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Picks for 12-18. A good banking day. 1) \"مساعد مدير فرع — البنك التجاري القطري (Commercial Bank Qatar)، الدوحة. دعم عمليات الفرع وكفاءة الخدمة، قوايم الضبط اليومية، اعتماد أو رفض المستندات، وسمعة تدقيق سليمة. مطلوب ٥ لـ٨ سنين خبرة. الراتب مش معلن. اللينك:…",
-   "last_epoch": 1797581717,
-   "last_activity_epoch": 1797581718,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
-   "last_epoch": 1797581530,
-   "last_activity_epoch": 1797581532,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797582152,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -80,6 +38,48 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
+   "name_ar": "ملخص الصبح ١٠",
+   "name_en": "Daily 10am summary",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
+   "last_output": "I checked the summary todo and current app chat: your 10:28 morning summary and 10:28 top-three jobs already covered the day's digest and job picks. Since then the Arak restore issue is actively being handled in the conversation; no duplicate summary from this wake.",
+   "last_epoch": 1797496960,
+   "last_activity_epoch": 1797583356,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "Picks for 12-18. A good banking day. 1) \"مساعد مدير فرع — البنك التجاري القطري (Commercial Bank Qatar)، الدوحة. دعم عمليات الفرع وكفاءة الخدمة، قوايم الضبط اليومية، اعتماد أو رفض المستندات، وسمعة تدقيق سليمة. مطلوب ٥ لـ٨ سنين خبرة. الراتب مش معلن. اللينك:…",
+   "last_epoch": 1797581717,
+   "last_activity_epoch": 1797581718,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
+   "last_epoch": 1797581530,
+   "last_activity_epoch": 1797581532,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
@@ -92,6 +92,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797582152,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -147,20 +161,6 @@
    "last_activity_epoch": 1797568251,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
-   "name_ar": "ملخص الصبح ١٠",
-   "name_en": "Daily 10am summary",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
-   "last_output": "I checked the summary todo and current app chat: your 10:28 morning summary and 10:28 top-three jobs already covered the day's digest and job picks. Since then the Arak restore issue is actively being handled in the conversation; no duplicate summary from this wake.",
-   "last_epoch": 1797496960,
-   "last_activity_epoch": 1797496962,
-   "wakes": 1,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
