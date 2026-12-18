@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T00:59:04+02:00",
- "generated_at_epoch": 1797634744,
+ "generated_at": "2026-12-19T01:14:12+02:00",
+ "generated_at_epoch": 1797635652,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "v80 حيّة دلوقتي. التحديث الحيّ + الدمج الحقل بحقل + رسايل الصلاحيات. الستة الكبار محجوزين لـv81 زي ما طلبت. علامات النسخة الحيّة: - sw.js = arak-pwa-v80 - index md5 828a6e35ccda469b02b70a50f8c6659a — 1,712,759 بايت، ومطابق بالبايت للنسخة اللي اختبرتها. اتأكدت من الملف الحيّ نفسه (مش من نسختي): -…",
-   "last_epoch": 1797634552,
-   "last_activity_epoch": 1797634554,
+   "last_output": "v81 حيّة. تنضيف رسايل الشبكة بس. الستة الكبار بقوا v82. علامات النسخة الحيّة: - sw.js = arak-pwa-v81 - index md5 3be7c1c35fa3ee684877422cebb3865a — 1,713,768 بايت، مطابق بالبايت للنسخة اللي اختبرتها. اتأكدت من الملف الحيّ: - قاعدة الفشلين: netFails<2 → مفيش رسالة عند أول فشل. ✅ - الاختبار على…",
+   "last_epoch": 1797635055,
+   "last_activity_epoch": 1797635057,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
