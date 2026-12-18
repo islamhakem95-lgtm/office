@@ -1,20 +1,76 @@
 {
- "generated_at": "2026-12-18T15:15:28+02:00",
- "generated_at_epoch": 1797599728,
+ "generated_at": "2026-12-18T15:31:02+02:00",
+ "generated_at_epoch": 1797600662,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
-  "finished": 7
+  "working": 4,
+  "waiting": 15,
+  "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01MA4MTFC0PY0Z5AV8HK5C030F",
+   "name_ar": "داشبورد NetWatch",
+   "name_en": "NetWatch dashboard design",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيصمّم شاشة داشبورد عربية RTL لبرنامج إدارة الشبكة NetWatch: نظام تصميم كامل وشاشة رئيسية HTML بدون مكتبات.",
+   "last_output": "خلصت. تصميم داشبورد NetWatch جاهز للمراجعة قبل الدمج. الملفات (6): 1. netwatch-dashboard.html — ملف واحد 483KB، RTL، فيه الخطوط مدمجة base64، صفر مكتبات وصفر CDN وصفر طلبات شبكة. بيتفتح بالدبل كليك على ويندوز. 2. netwatch-01-dark.png — الوضع الليلي 1440×900 (الأساسي). 3. netwatch-02-light.png —…",
+   "last_epoch": 1797600130,
+   "last_activity_epoch": 1797600133,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01MA47DSGJ4D51YQWNK1WTQ7BQ",
+   "name_ar": "برنامج إدارة الشبكة",
+   "name_en": "Home network app research",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
+   "last_output": "v1.0 جاهزة: zip + تقرير قصير + صورة الداشبورد الكاملة (كل الأقسام الجديدة ظاهرة واتراجعت بصريًا). الـ12 + AI — حالة كل واحدة بصراحة: ١) تقرير يومي/أسبوعي بالمصري + زرار نسخ ✅ ٢) انقطاعات: فحص بوابة الراوتر + DNS خارجي، وتركيبة الاتنين بتسمّي الطبقة (LAN/WAN/DNS)، وكل انقطاع بيتسجل بمدة وسبب ✅ ٣)…",
+   "last_epoch": 1797599904,
+   "last_activity_epoch": 1797600651,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
+   "last_epoch": 1797586248,
+   "last_activity_epoch": 1797600657,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797600502,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": "Understood, and the numbers are unambiguous: volume was buying nothing. Here is how I will work from tomorrow, and what I have already changed. The five rules are now the top of my standing notes, above everything else, so every pass starts from them: - 3 to 4 strong applications a week, not 24 a…",
    "last_epoch": 1797598620,
@@ -28,7 +84,7 @@
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
    "last_output": "تمام، والخمسة هما اللي هشتغل بيهم من بكرة. خلّصت البند ٥ دلوقتي: ردود Mashreq كانت واحد وعشرين مش ستة، وكلها اتقفلت. ربطت كل تأكيد بالصف بتاعه بالاسم، من ٢٣٩١ لـ٢٤٩٧ ومن ٢٤٧٦ لـ٢٤٨١، وكلهم اتسجلوا Y بتاريخ ١٦ ديسمبر. ولقيت كمان إن التأكيدات كانت على أدوار مختلفة كلها من نفس الشركة، فمفيش صف واحد…",
    "last_epoch": 1797598587,
@@ -36,20 +92,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
-   "last_epoch": 1797586248,
-   "last_activity_epoch": 1797598992,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -120,20 +162,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797596544,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -246,20 +274,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
-  },
-  {
-   "id": "agent-01MA47DSGJ4D51YQWNK1WTQ7BQ",
-   "name_ar": "برنامج إدارة الشبكة",
-   "name_en": "Home network app research",
-   "track": "income",
-   "state": "finished",
-   "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
-   "last_output": "v0.7 جاهزة: zip + تقرير حالة + صورة الداشبورد (كارت صحة الشبكة 47/100 بأسباب الخصم، كارت «اسأل عن شبكتي»، وكارت التقارير بزرار النسخ — اتراجعت بصريًا). بيشتغل offline خالص (بايثون ستاندرد بس، مفيش مكتبة خارجية ولا طلب شبكة): - محرك تحليل محلي بيتعلم عادات كل جهاز من تاريخ SQLite: نسبة ظهوره في كل…",
-   "last_epoch": 1797596427,
-   "last_activity_epoch": 1797596428,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01MA3GJQFMPS3Z2AS471XSE5E2",
