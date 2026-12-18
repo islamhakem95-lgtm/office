@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T14:14:52+02:00",
- "generated_at_epoch": 1797596092,
+ "generated_at": "2026-12-18T14:29:56+02:00",
+ "generated_at_epoch": 1797596996,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 17,
+  "working": 3,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -16,12 +16,40 @@
    "track": "income",
    "state": "working",
    "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
-   "last_output": "v0.6 جاهزة: zip + تقرير حالة + صورة الداشبورد (اتراجعت بصريًا: قسم «ثابتة 9 جهاز» وقسم «متنقلة 6 جهاز»، كل كارت فيه أيقونة ولون وقائمة تصنيف وسبب). اللي اتبنى: - تصنيف تلقائي لـ10 أنواع: تلفزيون، كاميرا، راوتر/أكسس بوينت، كمبيوتر/لابتوب، موبايل، تابلت، طابعة، سبيكر، إنترنت أشياء، غير معروف — من اسم…",
-   "last_epoch": 1797595391,
-   "last_activity_epoch": 1797595393,
+   "last_output": "v0.7 جاهزة: zip + تقرير حالة + صورة الداشبورد (كارت صحة الشبكة 47/100 بأسباب الخصم، كارت «اسأل عن شبكتي»، وكارت التقارير بزرار النسخ — اتراجعت بصريًا). بيشتغل offline خالص (بايثون ستاندرد بس، مفيش مكتبة خارجية ولا طلب شبكة): - محرك تحليل محلي بيتعلم عادات كل جهاز من تاريخ SQLite: نسبة ظهوره في كل…",
+   "last_epoch": 1797596427,
+   "last_activity_epoch": 1797596428,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
+   "last_epoch": 1797586248,
+   "last_activity_epoch": 1797596979,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797596544,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -36,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
-   "last_epoch": 1797586248,
-   "last_activity_epoch": 1797593352,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -134,20 +148,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797592938,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
