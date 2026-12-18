@@ -1,42 +1,14 @@
 {
- "generated_at": "2026-12-18T09:42:06+02:00",
- "generated_at_epoch": 1797579726,
+ "generated_at": "2026-12-18T09:57:15+02:00",
+ "generated_at_epoch": 1797580635,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 2,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Got it, and recorded. Nothing goes out on the 20th until you send his answer. If you send nothing, I will follow up on five at most, each written for that company rather than a template, and mark the rest Skipped - cold intro so they never surface again.",
-   "last_epoch": 1797579201,
-   "last_activity_epoch": 1797579202,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Done, and it was four bounces, not three. The pipeline agent missed one. What I fixed in the tracker (all four were marked Submitted; none of the mail arrived): - Row 1927, Al Yasmin International School, Riyadh, sent 14 Dec to principal@alyasmin.org. Their server refused the connection; every IP…",
-   "last_epoch": 1797576109,
-   "last_activity_epoch": 1797578774,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -44,12 +16,40 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797578760,
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797580439,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "21:35 sweep: one more submitted, and this is the best-fit role of the week so far. Submitted: Service Quality Officer (Contact Center), Air Arabia Group, Manama, Bahrain. Bayt listed it (75603011); the actual application went through Air Arabia's own careers site (job 18294). Confirmed submitted:…",
+   "last_epoch": 1797537716,
+   "last_activity_epoch": 1797580627,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Got it, and recorded. Nothing goes out on the 20th until you send his answer. If you send nothing, I will follow up on five at most, each written for that company rather than a template, and mark the rest Skipped - cold intro so they never surface again.",
+   "last_epoch": 1797579201,
+   "last_activity_epoch": 1797579202,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -66,6 +66,20 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Done, and it was four bounces, not three. The pipeline agent missed one. What I fixed in the tracker (all four were marked Submitted; none of the mail arrived): - Row 1927, Al Yasmin International School, Riyadh, sent 14 Dec to principal@alyasmin.org. Their server refused the connection; every IP…",
+   "last_epoch": 1797576109,
+   "last_activity_epoch": 1797578774,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
@@ -78,20 +92,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "21:35 sweep: one more submitted, and this is the best-fit role of the week so far. Submitted: Service Quality Officer (Contact Center), Air Arabia Group, Manama, Bahrain. Bayt listed it (75603011); the actual application went through Air Arabia's own careers site (job 18294). Confirmed submitted:…",
-   "last_epoch": 1797537716,
-   "last_activity_epoch": 1797537718,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
