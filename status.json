@@ -1,41 +1,27 @@
 {
- "generated_at": "2026-12-18T12:43:53+02:00",
- "generated_at_epoch": 1797590633,
+ "generated_at": "2026-12-18T12:59:03+02:00",
+ "generated_at_epoch": 1797591543,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 1,
+  "waiting": 16,
   "finished": 8
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
+   "name_ar": "برنامج الماجستير",
+   "name_en": "Study program",
+   "track": "masters",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
-   "last_epoch": 1797586248,
-   "last_activity_epoch": 1797589697,
-   "wakes": 3,
+   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
+   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
+   "last_epoch": 1797321854,
+   "last_activity_epoch": 1797591214,
+   "wakes": 5,
    "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "18 Dec 11:00 pass done, cap reached. 8 confirmed, 1 skipped, rows 2566-2574, column S written, lease released. Next fire 15:00 Cairo. Submitted, all UAE: - 2566 Mobipro International - E-commerce Online Sales Executive - Dubai - 2567 The Wheel of Fate Group - CRM Supervisor - Dubai - 2568 Jade Cafe…",
-   "last_epoch": 1797585863,
-   "last_activity_epoch": 1797589887,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
+   "todo_count": 4
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -50,6 +36,34 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
+   "last_epoch": 1797586248,
+   "last_activity_epoch": 1797589697,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "18 Dec 11:00 pass done, cap reached. 8 confirmed, 1 skipped, rows 2566-2574, column S written, lease released. Next fire 15:00 Cairo. Submitted, all UAE: - 2566 Mobipro International - E-commerce Online Sales Executive - Dubai - 2567 The Wheel of Fate Group - CRM Supervisor - Dubai - 2568 Jade Cafe…",
+   "last_epoch": 1797585863,
+   "last_activity_epoch": 1797589887,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -190,20 +204,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
-   "name_ar": "برنامج الماجستير",
-   "name_en": "Study program",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
-   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
-   "last_epoch": 1797321854,
-   "last_activity_epoch": 1797418387,
-   "wakes": 5,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
