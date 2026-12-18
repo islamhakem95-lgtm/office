@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-18T19:40:43+02:00",
- "generated_at_epoch": 1797615643,
+ "generated_at": "2026-12-18T19:55:51+02:00",
+ "generated_at_epoch": 1797616551,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 1,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "تقرير المنافسين الأسبوعي (الجمعة 18 ديسمبر) — قرأته من الصفحات العامة نفسها، وكل رقم معاه اللينك. أرقام المتابعين (من الصفحة نفسها): - صيدلية الشوا — 2.1K — facebook.com/pharmacyelshawwa - صيدلية ثروت (فرع بنك مصر) — 11K — facebook.com/1445553179018154 - صيدليات الرديني — 626 —…",
-   "last_epoch": 1797615012,
-   "last_activity_epoch": 1797615017,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -38,18 +24,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797614516,
-   "wakes": 2,
+   "state": "waiting",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": "تقرير المنافسين الأسبوعي (الجمعة 18 ديسمبر) — قرأته من الصفحات العامة نفسها، وكل رقم معاه اللينك. أرقام المتابعين (من الصفحة نفسها): - صيدلية الشوا — 2.1K — facebook.com/pharmacyelshawwa - صيدلية ثروت (فرع بنك مصر) — 11K — facebook.com/1445553179018154 - صيدليات الرديني — 626 —…",
+   "last_epoch": 1797615012,
+   "last_activity_epoch": 1797615017,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 4
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -147,6 +133,20 @@
    "last_activity_epoch": 1797614037,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797614516,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
