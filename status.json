@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-18T17:31:59+02:00",
- "generated_at_epoch": 1797607919,
+ "generated_at": "2026-12-18T17:54:18+02:00",
+ "generated_at_epoch": 1797609258,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 14,
-  "finished": 6
+  "working": 1,
+  "waiting": 16,
+  "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "The Qatar Airways retry went through. Till Assistant at Qatar Duty Free (Doha, requisition 2600005S) is submitted and acknowledged: their system shows \"Application Acknowledged & Under Review\", updated today, and their confirmation email is in the inbox. Row 2584 now reads Submitted. The thing that…",
+   "last_epoch": 1797608944,
+   "last_activity_epoch": 1797608945,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "تكملة طقم الفاتح — شاشة البيع، ومعاها دليل المقارنة: الصورة الأولى: البيع في v78 والوضع الفاتح. التانية: نفس الشاشة في v77 (النسخة اللي كانت منشورة قبل النشر ده) والوضع الفاتح برضه. الاتنين بنفس ألوان الكاشير الغامقة، يعني مش تغيير جبته مع v78. الفرق الوحيد اللي بينهم: v77 كان فيها الشريط العلوي…",
    "last_epoch": 1797607205,
@@ -22,62 +36,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
-  },
-  {
-   "id": "agent-01MA47DSGJ4D51YQWNK1WTQ7BQ",
-   "name_ar": "برنامج إدارة الشبكة",
-   "name_en": "Home network app research",
-   "track": "income",
-   "state": "working",
-   "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
-   "last_output": "NetWatch-Portable-1.7.zip — واجهة TP-Link الجديدة (اللي فيها «Log in with TP-Link ID») بقى لها مسار دخول مخصوص، وباج شارة الباسورد اتصلح من جذره. ١) باج «مفيش باسورد» + الخانة بتتفضى — لقيت السبب الحقيقي: الواجهة كانت بتقرا إعدادات الراوتر من نتيجة الفحص بدل /api/state نفسه، فكانت دايمًا شايفة…",
-   "last_epoch": 1797606912,
-   "last_activity_epoch": 1797606915,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
-   "last_epoch": 1797600732,
-   "last_activity_epoch": 1797607903,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797607647,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Al-Futtaim Lobby Ambassador (Dubai, requisition 182452) is submitted. Their page came back with \"Your application has been sent. Thank you!\" and the tracker row 2583 now reads Submitted. The salary field took 2,300 AED without complaint, so the approved value works on this platform. I am treating…",
-   "last_epoch": 1797605272,
-   "last_activity_epoch": 1797605273,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -92,6 +50,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
+   "last_epoch": 1797600732,
+   "last_activity_epoch": 1797607969,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -147,6 +119,20 @@
    "last_activity_epoch": 1797603209,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797607647,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -260,6 +246,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01MA47DSGJ4D51YQWNK1WTQ7BQ",
+   "name_ar": "برنامج إدارة الشبكة",
+   "name_en": "Home network app research",
+   "track": "income",
+   "state": "finished",
+   "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
+   "last_output": "NetWatch-Portable-1.7.zip — واجهة TP-Link الجديدة (اللي فيها «Log in with TP-Link ID») بقى لها مسار دخول مخصوص، وباج شارة الباسورد اتصلح من جذره. ١) باج «مفيش باسورد» + الخانة بتتفضى — لقيت السبب الحقيقي: الواجهة كانت بتقرا إعدادات الراوتر من نتيجة الفحص بدل /api/state نفسه، فكانت دايمًا شايفة…",
+   "last_epoch": 1797606912,
+   "last_activity_epoch": 1797606915,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01MA3GJQFMPS3Z2AS471XSE5E2",
