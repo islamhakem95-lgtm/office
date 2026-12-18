@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T04:54:30+02:00",
- "generated_at_epoch": 1797562470,
+ "generated_at": "2026-12-18T05:09:22+02:00",
+ "generated_at_epoch": 1797563362,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 16,
-  "finished": 6
+  "working": 0,
+  "waiting": 17,
+  "finished": 7
  },
  "agents": [
   {
@@ -14,7 +14,7 @@
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "١) اتعدل ومنشور (sw بقى v70، نفس اللينك https://arak-pharmacy-chat.web.app): - صنف واحد: «الصنف خلص واتضاف للنواقص · شامبو تفاح أحمر» - أكتر من واحد: «2 أصناف خلصوا واتضافوا للنواقص» وتحتها سطر صغير بالأسماء، ولو أكتر من ٣ يبقى أول ٣ أسماء + «+N غيرهم». الصورة المرفقة فيها الحالات التلاتة (صنف /…",
    "last_epoch": 1797562061,
@@ -22,20 +22,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01MA3GJQFMPS3Z2AS471XSE5E2",
-   "name_ar": "حساب الإعلانات الممولة",
-   "name_en": "Facebook ads billing",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيراجع حساب الإعلانات الممولة على فيسبوك: كل الحسابات، المستحق، طريقة الدفع، وأي إنذار — من غير أي دفع.",
-   "last_output": "تكملة مهمة للقرار: اكتشفت إن الخطر ده محمول بالفعل على حسابه كل ساعة. وكيل «Facebook page comments watch» بيدخل Business Suite على نفس حساب إسلام الشخصي كل ساعة، وآخر مرة كان ٤:٢٢ الصبح النهاردة وخرج سليم (success، مفيش checkpoint). يعني جلسة آلية على حسابه شغالة من أسابيع. يعني: - الخطر الحقيقي مش…",
-   "last_epoch": 1797561919,
-   "last_activity_epoch": 1797561920,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -260,6 +246,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
+  },
+  {
+   "id": "agent-01MA3GJQFMPS3Z2AS471XSE5E2",
+   "name_ar": "حساب الإعلانات الممولة",
+   "name_en": "Facebook ads billing",
+   "track": "pharmacy",
+   "state": "finished",
+   "working_on": "بيراجع حساب الإعلانات الممولة على فيسبوك: كل الحسابات، المستحق، طريقة الدفع، وأي إنذار — من غير أي دفع.",
+   "last_output": "تكملة مهمة للقرار: اكتشفت إن الخطر ده محمول بالفعل على حسابه كل ساعة. وكيل «Facebook page comments watch» بيدخل Business Suite على نفس حساب إسلام الشخصي كل ساعة، وآخر مرة كان ٤:٢٢ الصبح النهاردة وخرج سليم (success، مفيش checkpoint). يعني جلسة آلية على حسابه شغالة من أسابيع. يعني: - الخطر الحقيقي مش…",
+   "last_epoch": 1797561919,
+   "last_activity_epoch": 1797561920,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
