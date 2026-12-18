@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-18T06:55:23+02:00",
- "generated_at_epoch": 1797569723,
+ "generated_at": "2026-12-18T07:10:37+02:00",
+ "generated_at_epoch": 1797570637,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
+   "last_epoch": 1797536229,
+   "last_activity_epoch": 1797570444,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -50,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
-   "last_epoch": 1797536229,
-   "last_activity_epoch": 1797559590,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
