@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T02:22:23+02:00",
- "generated_at_epoch": 1797553343,
+ "generated_at": "2026-12-18T02:37:35+02:00",
+ "generated_at_epoch": 1797554255,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
@@ -16,12 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "كيبورد الصفوف اتعمل واتنشر — sw v68. اللي بيحصل دلوقتي على شاشة النواقص: ١) السهم تحت/فوق: بينقل الفوكس بين الصفوف (إطار أزرق حوالين الصف الحالي) وبيعمل scrollIntoView عشان الصف يفضل ظاهر — ومن غير ما يلغي أي علامة اتعلّمت، ومع preventDefault فالصفحة مش بتنزل. ٢) المسطرة (Space): بتعلّم/تشيل…",
-   "last_epoch": 1797553106,
-   "last_activity_epoch": 1797553108,
+   "last_output": "المرحلة (أ) جاهزة على مسار تجريبي منفصل — index.html الأساسي متلمسش. - الصفحة التجريبية: https://arak-pharmacy-chat.web.app/dev.html (شغالة 200، وحجمها 1,633,008، وفيها كود local-first). - الموقع الأساسي زي ما هو بالحرف: / = 200 وحجمه 1,629,760، ومفيش فيه أي كود من التجربة (اتأكدت: صفر). اللي…",
+   "last_epoch": 1797553697,
+   "last_activity_epoch": 1797553698,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
+   "last_epoch": 1797536229,
+   "last_activity_epoch": 1797554167,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -32,7 +46,7 @@
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
    "last_epoch": 1797506613,
-   "last_activity_epoch": 1797553338,
+   "last_activity_epoch": 1797553341,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
@@ -64,20 +78,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "One correction to what I just said: I released the browser session rather than holding it for hours. Holding it would block the shared browser for other work, and AURAK cannot save a half-finished form anyway, so the state would not have survived the wait. Nothing is lost: the field values and the…",
-   "last_epoch": 1797536229,
-   "last_activity_epoch": 1797543313,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
