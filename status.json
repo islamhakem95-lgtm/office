@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T08:56:39+02:00",
- "generated_at_epoch": 1797576999,
+ "generated_at": "2026-12-18T09:11:48+02:00",
+ "generated_at_epoch": 1797577908,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 2,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
@@ -32,7 +32,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Done, and it was four bounces, not three. The pipeline agent missed one. What I fixed in the tracker (all four were marked Submitted; none of the mail arrived): - Row 1927, Al Yasmin International School, Riyadh, sent 14 Dec to principal@alyasmin.org. Their server refused the connection; every IP…",
    "last_epoch": 1797576109,
-   "last_activity_epoch": 1797576110,
+   "last_activity_epoch": 1797577361,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
@@ -42,7 +42,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Morning pass (08:37). Nothing submitted, and two things you should know. 1. AURAK is still waiting on him: no referee details and no transcript have come through overnight, so the application stays staged. 2. Three delivery failures in his Gmail overnight, all from the school-email side, not from…",
    "last_epoch": 1797575962,
