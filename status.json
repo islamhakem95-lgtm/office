@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T16:16:14+02:00",
- "generated_at_epoch": 1797603374,
+ "generated_at": "2026-12-18T16:31:24+02:00",
+ "generated_at_epoch": 1797604284,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 14,
+  "working": 6,
+  "waiting": 12,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "income",
    "state": "working",
    "working_on": "بيخطّط لبرنامج إدارة شبكة النت في البيت زي Fing: اكتشاف الأجهزة، التنبيهات، وإيه اللي محتاج صلاحيات الراوتر.",
-   "last_output": "اتصلحت الأربع نقاط، والملف بنفس الاسم NetWatch-Portable-1.2.zip (11 ميجا) — مش نسخة جديدة في نظره، نفس v1.2. ١) عدّاد «المشاكل الحالية» بقى للمشاكل الحقيقية بس (خطر + تحذير). «ماركة مش معروفة في القائمة المحلية» بقت سطر واحد رمادي صغير تحت: «8 جهاز ماركته مش في القائمة المحلية · 1 جهاز بماك عشوائي…",
-   "last_epoch": 1797603245,
-   "last_activity_epoch": 1797603248,
+   "last_output": "جهّزت كل اللي طلبه في NetWatch-Portable-1.3.zip (11 ميجا) — نفس طريقة التشغيل. ١) بصمة صفحة الويب لكل جهاز (netwatch/webfp.py) - بيجرّب 80 / 8080 / 443 / 8443 / 8000 على كل جهاز، بيقرا: <title> + Server header + WWW-Authenticate realm + <meta generator> + أول 60 كيلو من الصفحة. - شهادات SSL الذاتية…",
+   "last_epoch": 1797603925,
+   "last_activity_epoch": 1797604256,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
@@ -30,9 +30,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Second SuccessFactors site tested: Al-Futtaim (Majid Al Futtaim's careers site). The upload recipe holds there too, and his old Al Futtaim account signs in, but this application stopped on a salary field rather than on the platform. The role: Lobby Ambassador, Dubai, hotel front office under…",
-   "last_epoch": 1797603232,
-   "last_activity_epoch": 1797603366,
+   "last_output": "Understood on the salary rule, and I have it straight now: Unspecified where the field takes text, and where it forces a number the Egyptian figure is the baseline, so about 2,300 dirhams, never 30,000 in a dirham box. Until he answers, I skip any application with a mandatory current-salary field…",
+   "last_epoch": 1797603417,
+   "last_activity_epoch": 1797603418,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
@@ -52,6 +52,20 @@
    "todo_count": 7
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
+   "last_epoch": 1797600732,
+   "last_activity_epoch": 1797604274,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
    "name_en": "Inbox replies",
@@ -63,6 +77,20 @@
    "last_activity_epoch": 1797603209,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797603806,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -78,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
-   "last_epoch": 1797600732,
-   "last_activity_epoch": 1797600733,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -132,20 +146,6 @@
    "last_epoch": 1797583363,
    "last_activity_epoch": 1797583366,
    "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797600502,
-   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
   },
