@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T15:00:18+02:00",
- "generated_at_epoch": 1797598818,
+ "generated_at": "2026-12-18T15:15:28+02:00",
+ "generated_at_epoch": 1797599728,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -38,11 +38,25 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
+   "last_epoch": 1797586248,
+   "last_activity_epoch": 1797598992,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Qatar Airways Administration Officer is submitted. Their own system shows it under Completed Applications: Job Number 239077, Doha, \"Application Acknowledged & Under Review\", updated 18 Dec 2026. A confirmation email from their talent acquisition address is in the inbox (subject \"Administration…",
    "last_epoch": 1797597855,
@@ -50,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "New application submitted: Ain Al Faydah School, Al Ain (Bloom Education Charter Schools). PE Teacher, January 2027 start, closes 25 December. Tes 2363242, applied through the Tes quick-apply route into Schrole Connect. What the site said: their applications list shows \"PE Teacher | January 2027,…",
-   "last_epoch": 1797586248,
-   "last_activity_epoch": 1797596979,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
