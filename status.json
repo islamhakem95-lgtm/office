@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T04:39:04+02:00",
- "generated_at_epoch": 1797561544,
+ "generated_at": "2026-12-18T04:54:30+02:00",
+ "generated_at_epoch": 1797562470,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
   "working": 2,
-  "waiting": 15,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,26 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تمام، قاعدة ٤:١٨ مفهومة ومنفذة: النواقص متجمدة زي ما هي (sw v68 + Version 425)، ومفيش أي لمسة على منطقها أو مسار حفظها إلا لو طلب هو صريح. وكمان شلت صفحة التجربة /dev.html اللي كنت عملتها للـlocal-first لأنها بتعدّل مسار الحفظ نفسه — بقت 404 دلوقتي، والموقع الرئيسي زي ما هو (200، نفس الحجم…",
-   "last_epoch": 1797560350,
-   "last_activity_epoch": 1797560351,
+   "last_output": "١) اتعدل ومنشور (sw بقى v70، نفس اللينك https://arak-pharmacy-chat.web.app): - صنف واحد: «الصنف خلص واتضاف للنواقص · شامبو تفاح أحمر» - أكتر من واحد: «2 أصناف خلصوا واتضافوا للنواقص» وتحتها سطر صغير بالأسماء، ولو أكتر من ٣ يبقى أول ٣ أسماء + «+N غيرهم». الصورة المرفقة فيها الحالات التلاتة (صنف /…",
+   "last_epoch": 1797562061,
+   "last_activity_epoch": 1797562063,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 6
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01MA3GJQFMPS3Z2AS471XSE5E2",
+   "name_ar": "حساب الإعلانات الممولة",
+   "name_en": "Facebook ads billing",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797560542,
-   "wakes": 2,
+   "working_on": "بيراجع حساب الإعلانات الممولة على فيسبوك: كل الحسابات، المستحق، طريقة الدفع، وأي إنذار — من غير أي دفع.",
+   "last_output": "تكملة مهمة للقرار: اكتشفت إن الخطر ده محمول بالفعل على حسابه كل ساعة. وكيل «Facebook page comments watch» بيدخل Business Suite على نفس حساب إسلام الشخصي كل ساعة، وآخر مرة كان ٤:٢٢ الصبح النهاردة وخرج سليم (success، مفيش checkpoint). يعني جلسة آلية على حسابه شغالة من أسابيع. يعني: - الخطر الحقيقي مش…",
+   "last_epoch": 1797561919,
+   "last_activity_epoch": 1797561920,
+   "wakes": 0,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 1
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -120,6 +120,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797560542,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
