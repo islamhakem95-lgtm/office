@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T09:26:58+02:00",
- "generated_at_epoch": 1797578818,
+ "generated_at": "2026-12-18T09:42:06+02:00",
+ "generated_at_epoch": 1797579726,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,9 +16,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "j4 scan (09:13): no new role that fits and is reachable. Nothing to send him. Checked: - Bayt UAE admin: unchanged, same ten listings as yesterday, all applied or blocked at the employer's site. - Bayt Egypt admin, which is new ground for me: Mashreq's Assistant Manager Ops-Imports (Egypt, remote)…",
-   "last_epoch": 1797578138,
-   "last_activity_epoch": 1797578140,
+   "last_output": "Got it, and recorded. Nothing goes out on the 20th until you send his answer. If you send nothing, I will follow up on five at most, each written for that company rather than a template, and mark the rest Skipped - cold intro so they never surface again.",
+   "last_epoch": 1797579201,
+   "last_activity_epoch": 1797579202,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
