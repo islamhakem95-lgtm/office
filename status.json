@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T00:43:51+02:00",
- "generated_at_epoch": 1797633831,
+ "generated_at": "2026-12-19T00:59:04+02:00",
+ "generated_at_epoch": 1797634744,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
@@ -14,11 +14,11 @@
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "اتنشرت. v79 حيّة دلوقتي — إصلاح التأكيد بس، مفيش أي حاجة من الستة الكبار فيها. علامة النسخة الحيّة: sw.js = arak-pwa-v79، والـindex الحيّ md5 96796abac4fa00a86867208d1bf4f79f (1,708,881 بايت) — مطابق بالبايت للنسخة اللي اختبرتها. فحص الحفظ على نفس البايتات اللي على السيرفر (شغّلت الملف الحيّ نفسه،…",
-   "last_epoch": 1797632159,
-   "last_activity_epoch": 1797632170,
+   "last_output": "v80 حيّة دلوقتي. التحديث الحيّ + الدمج الحقل بحقل + رسايل الصلاحيات. الستة الكبار محجوزين لـv81 زي ما طلبت. علامات النسخة الحيّة: - sw.js = arak-pwa-v80 - index md5 828a6e35ccda469b02b70a50f8c6659a — 1,712,759 بايت، ومطابق بالبايت للنسخة اللي اختبرتها. اتأكدت من الملف الحيّ نفسه (مش من نسختي): -…",
+   "last_epoch": 1797634552,
+   "last_activity_epoch": 1797634554,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
