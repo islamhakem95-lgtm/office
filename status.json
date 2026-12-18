@@ -1,27 +1,41 @@
 {
- "generated_at": "2026-12-18T02:07:13+02:00",
- "generated_at_epoch": 1797552433,
+ "generated_at": "2026-12-18T02:22:23+02:00",
+ "generated_at_epoch": 1797553343,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
   {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "١) لسه مفيش إعلان مجري. موقع قطاع الشئون الثقافية والبعثات (الصح: cdm.mohesr.gov.eg) نزّل النهاردة إعلانات ٢٠٢٧/٢٠٢٨ للصين (بكالوريوس، وماجستير ودكتوراه) والتشيك، لكن مفيش أي حاجة عن المجر. يعني دفعة إعلانات السنة الجديدة بدأت بالفعل، والمجري متوقع قريب. المستندات المطلوبة لسه مرجعها إعلان…",
-   "last_epoch": 1797494328,
-   "last_activity_epoch": 1797551577,
-   "wakes": 1,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "كيبورد الصفوف اتعمل واتنشر — sw v68. اللي بيحصل دلوقتي على شاشة النواقص: ١) السهم تحت/فوق: بينقل الفوكس بين الصفوف (إطار أزرق حوالين الصف الحالي) وبيعمل scrollIntoView عشان الصف يفضل ظاهر — ومن غير ما يلغي أي علامة اتعلّمت، ومع preventDefault فالصفحة مش بتنزل. ٢) المسطرة (Space): بتعلّم/تشيل…",
+   "last_epoch": 1797553106,
+   "last_activity_epoch": 1797553108,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 7
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797553338,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -108,34 +122,6 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "قايمة الـ14 اللي على «الدوائية» مع الفئة والمخزن المقترح — من غير أي كتابة، جاهزة تتبعتله: الصنف | الفئة (المخزنة في الشيت) | الفئة بالاستنتاج | المخزن المقترح | دليل 1. Colgyto 10Sachtes | دواء | دواء (أكياس) | الدوائية | — 2. Dopa Plus Syrup 75ML | دواء | دواء (شراب) | الدوائية | — 3. Isis Regime…",
-   "last_epoch": 1797508444,
-   "last_activity_epoch": 1797508445,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797549734,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -176,6 +162,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "١) لسه مفيش إعلان مجري. موقع قطاع الشئون الثقافية والبعثات (الصح: cdm.mohesr.gov.eg) نزّل النهاردة إعلانات ٢٠٢٧/٢٠٢٨ للصين (بكالوريوس، وماجستير ودكتوراه) والتشيك، لكن مفيش أي حاجة عن المجر. يعني دفعة إعلانات السنة الجديدة بدأت بالفعل، والمجري متوقع قريب. المستندات المطلوبة لسه مرجعها إعلان…",
+   "last_epoch": 1797494328,
+   "last_activity_epoch": 1797551577,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
