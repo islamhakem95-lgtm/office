@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-18T04:08:44+02:00",
- "generated_at_epoch": 1797559724,
+ "generated_at": "2026-12-18T04:23:54+02:00",
+ "generated_at_epoch": 1797560634,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 4,
+  "waiting": 13,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "تمام، قاعدة ٤:١٨ مفهومة ومنفذة: النواقص متجمدة زي ما هي (sw v68 + Version 425)، ومفيش أي لمسة على منطقها أو مسار حفظها إلا لو طلب هو صريح. وكمان شلت صفحة التجربة /dev.html اللي كنت عملتها للـlocal-first لأنها بتعدّل مسار الحفظ نفسه — بقت 404 دلوقتي، والموقع الرئيسي زي ما هو (200، نفس الحجم…",
+   "last_epoch": 1797560350,
+   "last_activity_epoch": 1797560351,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 7
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -24,18 +38,32 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
    "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "المرحلة (أ) جاهزة على مسار تجريبي منفصل — index.html الأساسي متلمسش. - الصفحة التجريبية: https://arak-pharmacy-chat.web.app/dev.html (شغالة 200، وحجمها 1,633,008، وفيها كود local-first). - الموقع الأساسي زي ما هو بالحرف: / = 200 وحجمه 1,629,760، ومفيش فيه أي كود من التجربة (اتأكدت: صفر). اللي…",
-   "last_epoch": 1797553697,
-   "last_activity_epoch": 1797553698,
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797560542,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 7
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
+   "last_epoch": 1797494917,
+   "last_activity_epoch": 1797559871,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -108,20 +136,6 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797556938,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -133,20 +147,6 @@
    "last_activity_epoch": 1797496962,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
-   "last_epoch": 1797494917,
-   "last_activity_epoch": 1797549051,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
