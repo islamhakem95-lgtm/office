@@ -1,42 +1,14 @@
 {
- "generated_at": "2026-12-18T10:42:43+02:00",
- "generated_at_epoch": 1797583363,
+ "generated_at": "2026-12-18T10:57:51+02:00",
+ "generated_at_epoch": 1797584271,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 1,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "The cheap test did not run, and I want to be straight about why rather than dress it up. CBQ's job search will not execute without a Job Language selection, and that control is a multiselect that would not take a selection from here: I clicked the list item, clicked its checkbox, and it stayed \"No…",
-   "last_epoch": 1797582464,
-   "last_activity_epoch": 1797582467,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Done, and it was four bounces, not three. The pipeline agent missed one. What I fixed in the tracker (all four were marked Submitted; none of the mail arrived): - Row 1927, Al Yasmin International School, Riyadh, sent 14 Dec to principal@alyasmin.org. Their server refused the connection; every IP…",
-   "last_epoch": 1797576109,
-   "last_activity_epoch": 1797582429,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
@@ -44,12 +16,26 @@
    "track": "jobs",
    "state": "working",
    "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
-   "last_output": "I checked the summary todo and current app chat: your 10:28 morning summary and 10:28 top-three jobs already covered the day's digest and job picks. Since then the Arak restore issue is actively being handled in the conversation; no duplicate summary from this wake.",
-   "last_epoch": 1797496960,
-   "last_activity_epoch": 1797583356,
+   "last_output": "Confirmed the live todo and app chat: today's summary went at 10:12, and the top-three job picks followed at 10:15. The summary covered overnight applications, corrected school status, Arak v70, open decisions and the CDCS note. No further daily-summary message is needed from this wake.",
+   "last_epoch": 1797583363,
+   "last_activity_epoch": 1797583366,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "The cheap test did not run, and I want to be straight about why rather than dress it up. CBQ's job search will not execute without a Job Language selection, and that control is a multiselect that would not take a selection from here: I clicked the list item, clicked its checkbox, and it stayed \"No…",
+   "last_epoch": 1797582464,
+   "last_activity_epoch": 1797582467,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -120,6 +106,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Done, and it was four bounces, not three. The pipeline agent missed one. What I fixed in the tracker (all four were marked Submitted; none of the mail arrived): - Row 1927, Al Yasmin International School, Riyadh, sent 14 Dec to principal@alyasmin.org. Their server refused the connection; every IP…",
+   "last_epoch": 1797576109,
+   "last_activity_epoch": 1797582429,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
