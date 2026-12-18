@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T05:54:49+02:00",
- "generated_at_epoch": 1797566089,
+ "generated_at": "2026-12-18T06:09:56+02:00",
+ "generated_at_epoch": 1797566996,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -18,7 +18,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "New application submitted: Yasmina American School, Abu Dhabi. Physical Education Teacher, AY27/28, August 2027 start. Aldar job 3368, posted today. What the site said: profile shows it under Active Job Applications, Status Under Consideration, Applied on 12/17/2026. Tracker row 2544. Two things…",
    "last_epoch": 1797529894,
-   "last_activity_epoch": 1797565538,
+   "last_activity_epoch": 1797566526,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
