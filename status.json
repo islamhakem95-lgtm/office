@@ -1,14 +1,56 @@
 {
- "generated_at": "2026-12-18T09:57:15+02:00",
- "generated_at_epoch": 1797580635,
+ "generated_at": "2026-12-18T10:12:24+02:00",
+ "generated_at_epoch": 1797581544,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 4,
+  "waiting": 13,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
+   "last_epoch": 1797581530,
+   "last_activity_epoch": 1797581532,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "10:00 pass: nothing new to apply to, so I closed out yesterday's work instead. All five applications from yesterday now have their employer confirmation email recorded against the row (2510, 2534, 2541, 2543, 2556), not just the confirmation page. No replies from any employer yet. Checked this pass…",
+   "last_epoch": 1797581347,
+   "last_activity_epoch": 1797581349,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Checked it, and the good news is nothing is broken. The number is right; my wording was what was wrong. What I actually typed into the Udrive form was 201500095195 - twelve digits, no plus, no spaces. I read the field back before submitting to be sure. That twelve-digit string is exactly \"+20 150…",
+   "last_epoch": 1797580939,
+   "last_activity_epoch": 1797580941,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
@@ -22,34 +64,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "21:35 sweep: one more submitted, and this is the best-fit role of the week so far. Submitted: Service Quality Officer (Contact Center), Air Arabia Group, Manama, Bahrain. Bayt listed it (75603011); the actual application went through Air Arabia's own careers site (job 18294). Confirmed submitted:…",
-   "last_epoch": 1797537716,
-   "last_activity_epoch": 1797580627,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Got it, and recorded. Nothing goes out on the 20th until you send his answer. If you send nothing, I will follow up on five at most, each written for that company rather than a template, and mark the rest Skipped - cold intro so they never surface again.",
-   "last_epoch": 1797579201,
-   "last_activity_epoch": 1797579202,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -147,20 +161,6 @@
    "last_activity_epoch": 1797496962,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
-   "last_epoch": 1797494917,
-   "last_activity_epoch": 1797570692,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
