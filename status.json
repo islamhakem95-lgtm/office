@@ -1,56 +1,14 @@
 {
- "generated_at": "2026-12-18T06:40:14+02:00",
- "generated_at_epoch": 1797568814,
+ "generated_at": "2026-12-18T06:55:23+02:00",
+ "generated_at_epoch": 1797569723,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 0,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "You are right, and the live rate is even less flattering to my mistake: 1 AED is 14.744 EGP as of 17 Dec, not 13. So 3,000 AED is about 44,200 EGP and 3,499 AED about 51,600 EGP. His 30,000 EGP is roughly 2,035 AED, and his 12,000 AED expectation is roughly 176,900 EGP. My sentence that those UAE…",
-   "last_epoch": 1797532050,
-   "last_activity_epoch": 1797568251,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
-   "last_epoch": 1797506613,
-   "last_activity_epoch": 1797567737,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
-   "last_epoch": 1797494917,
-   "last_activity_epoch": 1797568179,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -108,6 +66,20 @@
    "todo_count": 6
   },
   {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "You are right, and the live rate is even less flattering to my mistake: 1 AED is 14.744 EGP as of 17 Dec, not 13. So 3,000 AED is about 44,200 EGP and 3,499 AED about 51,600 EGP. His 30,000 EGP is roughly 2,035 AED, and his 12,000 AED expectation is roughly 176,900 EGP. My sentence that those UAE…",
+   "last_epoch": 1797532050,
+   "last_activity_epoch": 1797568251,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
@@ -136,6 +108,20 @@
    "todo_count": 3
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "تمام. مش هعمل شير ومش هراقب عدادات الشير تاني. الشيك الساعي بقى الماسنجر والكومنتات على آخر البوستات بس، ولو شفت حاجة غريبة في الشير هقولك مرة واحدة وأكمل.",
+   "last_epoch": 1797506613,
+   "last_activity_epoch": 1797567737,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -147,6 +133,20 @@
    "last_activity_epoch": 1797496962,
    "wakes": 1,
    "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary, short one. Nothing new to act on overnight: no rejections since FARFETCH and FAENA yesterday, no fresh bounces beyond three delivery delays that keep retrying, no embassy mail. One clock still running: the Humanloop AI interview lapses around 20:50 tomorrow, Friday. Nothing has come…",
+   "last_epoch": 1797494917,
+   "last_activity_epoch": 1797568179,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
   },
   {
