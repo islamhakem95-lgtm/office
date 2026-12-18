@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-18T12:59:03+02:00",
- "generated_at_epoch": 1797591543,
+ "generated_at": "2026-12-18T13:14:12+02:00",
+ "generated_at_epoch": 1797592452,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 15,
   "finished": 8
  },
  "agents": [
-  {
-   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
-   "name_ar": "برنامج الماجستير",
-   "name_en": "Study program",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
-   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
-   "last_epoch": 1797321854,
-   "last_activity_epoch": 1797591214,
-   "wakes": 5,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "I used the new SuccessFactors recipe to go back to Qatar Airways, and it opened a real door, with one snag I caused. What I found: Qatar Airways has an Administration Officer role in Doha, Group Strategy & Transformation, requisition 239077, closing 3 January 2027. Requirements are a Bachelor's…",
    "last_epoch": 1797586982,
-   "last_activity_epoch": 1797586985,
+   "last_activity_epoch": 1797592440,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
+   "last_epoch": 1797581530,
+   "last_activity_epoch": 1797592353,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -106,20 +106,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
-   "last_epoch": 1797581530,
-   "last_activity_epoch": 1797581532,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -204,6 +190,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
+   "name_ar": "برنامج الماجستير",
+   "name_en": "Study program",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
+   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
+   "last_epoch": 1797321854,
+   "last_activity_epoch": 1797591214,
+   "wakes": 5,
+   "subscriptions": 0,
+   "todo_count": 4
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
