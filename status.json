@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-19T03:30:35+02:00",
- "generated_at_epoch": 1797643835,
+ "generated_at": "2026-12-19T03:45:43+02:00",
+ "generated_at_epoch": 1797644743,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
-  "finished": 7
+  "working": 0,
+  "waiting": 17,
+  "finished": 6
  },
  "agents": [
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797643315,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -150,6 +136,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797643315,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -257,20 +257,6 @@
    "last_output": "NetWatch-Portable-1.7.zip — واجهة TP-Link الجديدة (اللي فيها «Log in with TP-Link ID») بقى لها مسار دخول مخصوص، وباج شارة الباسورد اتصلح من جذره. ١) باج «مفيش باسورد» + الخانة بتتفضى — لقيت السبب الحقيقي: الواجهة كانت بتقرا إعدادات الراوتر من نتيجة الفحص بدل /api/state نفسه، فكانت دايمًا شايفة…",
    "last_epoch": 1797606912,
    "last_activity_epoch": 1797606915,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01MA3GJQFMPS3Z2AS471XSE5E2",
-   "name_ar": "حساب الإعلانات الممولة",
-   "name_en": "Facebook ads billing",
-   "track": "pharmacy",
-   "state": "finished",
-   "working_on": "بيراجع حساب الإعلانات الممولة على فيسبوك: كل الحسابات، المستحق، طريقة الدفع، وأي إنذار — من غير أي دفع.",
-   "last_output": "تكملة مهمة للقرار: اكتشفت إن الخطر ده محمول بالفعل على حسابه كل ساعة. وكيل «Facebook page comments watch» بيدخل Business Suite على نفس حساب إسلام الشخصي كل ساعة، وآخر مرة كان ٤:٢٢ الصبح النهاردة وخرج سليم (success، مفيش checkpoint). يعني جلسة آلية على حسابه شغالة من أسابيع. يعني: - الخطر الحقيقي مش…",
-   "last_epoch": 1797561919,
-   "last_activity_epoch": 1797561920,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
