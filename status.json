@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-19T05:47:00+02:00",
- "generated_at_epoch": 1797652020,
+ "generated_at": "2026-12-19T06:02:09+02:00",
+ "generated_at_epoch": 1797652929,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "j4 scan, evening: nothing new that fits. Bayt's UAE customer service page is all applied or UAE-nationals-only, Wuzzuf's Mansoura admin search returns Cairo on-site roles with pay confidential (which the Cairo rule excludes), and Qatar Airways has posted no new admin role since this morning. Both…",
+   "last_epoch": 1797621361,
+   "last_activity_epoch": 1797652142,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -50,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "j4 scan, evening: nothing new that fits. Bayt's UAE customer service page is all applied or UAE-nationals-only, Wuzzuf's Mansoura admin search returns Cairo on-site roles with pay confidential (which the Cairo rule excludes), and Qatar Airways has posted no new admin role since this morning. Both…",
-   "last_epoch": 1797621361,
-   "last_activity_epoch": 1797641291,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
