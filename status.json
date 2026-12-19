@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T17:54:17+02:00",
- "generated_at_epoch": 1797695657,
+ "generated_at": "2026-12-19T18:09:25+02:00",
+ "generated_at_epoch": 1797696565,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,32 +10,32 @@
  },
  "agents": [
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "v99 مش محتاج بناء — (أ) شغال فعلاً، وأنا اللي كنت غلط في القراءة الأولى. جرّبته دلوقتي في الهارنس على بياناته الحقيقية (385 صنف)، مش على الكود بس: 1. فتحت شاشة النواقص، علّمت 3 أصناف من التشيك بوكس الحقيقي (مش برمجياً). 2. ضغطت «🏥 المخزن» في شريط التحديد → فتح شيت «تغيير المخزن — 3 صنف» فيه الـ16…",
-   "last_epoch": 1797695546,
-   "last_activity_epoch": 1797695646,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
-  },
-  {
    "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
    "name_ar": "NetWatch: التطبيق نفسه",
    "name_en": "NetWatch continue",
    "track": "income",
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "تصحيحين صغيرين قبل ما يستقر على حاجة: ١) النسخة في الصورة كانت قديمة، مش البناء. البناء اللي اتبعت فعلًا 2.3.0 — اتأكدت من جوه الـzip نفسه (netwatch/init.py = 2.3.0، وrun.bat بيطبع NetWatch 2.3). اللي في الصورة كان سيرفر معاينة شغال من قبل الترقية. جرّبت دلوقتي بسيرفر جديد والتطبيق بيعرض v2.3.0 فوق…",
-   "last_epoch": 1797695369,
-   "last_activity_epoch": 1797695372,
+   "last_output": "NetWatch 2.4 is ready. File: NetWatch-Portable-2.4-e4098db5.zip (11,873,088 bytes) sha256: e4098db52c488ae9563a365ded4206f4835fc84a839b8040420eaf4b87304207 Tests: 171 pass, 0 fail. The on-screen version now reads v2.4.0 (screenshot of the header attached), so it matches the build. One-line…",
+   "last_epoch": 1797695990,
+   "last_activity_epoch": 1797695992,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "v99 live — «توزيع المخازن» بقى لكل فرع لوحده، ومفيش أي رقم مجمّع بين الفروع في الشاشة. الحيّ: sw arak-pwa-v99b, index md5 02e2215e11a924d88c04d491cf23b5d5, 1,806,931 بايت — متأكد 3 مرات. الرجوع: /tmp/deploy_rb98 → v98. متسجل في ROLLBACK.md و NEXT_v79.md. (نشرت الأول بـv99 وطلعت مشكلة التفاف على…",
+   "last_epoch": 1797695688,
+   "last_activity_epoch": 1797695690,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -44,9 +44,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Two more checked and skipped, both on Bayt, rows 2603 and 2604: a Reception Supervisor at Al-Futtaim Distribution (Genesis) that screens on dealer systems and OEM warranty like the BYD one this morning, and a freight documentation role in Dubai paying $500-1,000 a month, well under his target.…",
-   "last_epoch": 1797690283,
-   "last_activity_epoch": 1797695648,
+   "last_output": "No fourth application this pass. Al-Futtaim has posted nothing new since the morning, Doha Bank's site will not load at all (SSL error on both domains), and CBQ's job search still refuses to accept the required language selection, so their openings stay out of reach through that search page.…",
+   "last_epoch": 1797695652,
+   "last_activity_epoch": 1797695654,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
@@ -60,7 +60,7 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
    "last_epoch": 1797665504,
-   "last_activity_epoch": 1797694601,
+   "last_activity_epoch": 1797696407,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
