@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T13:36:41+02:00",
- "generated_at_epoch": 1797680201,
+ "generated_at": "2026-12-19T13:51:50+02:00",
+ "generated_at_epoch": 1797681110,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,32 +10,46 @@
  },
  "agents": [
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
+   "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
+   "name_ar": "الدخل وأفكار البلد",
+   "name_en": "Income & town",
+   "track": "income",
    "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Third submission today: Sr. Call Center Agent at Alghanim Industries, Kuwait, requisition 22028. Their page confirmed the send. Row 2599. The role supports the team leader with monitoring, coaching and training of the call centre team, which lines up with his supervisor background, and Kuwait is…",
-   "last_epoch": 1797679448,
-   "last_activity_epoch": 1797679450,
-   "wakes": 7,
+   "working_on": "بينفّذ أفكار الدخل وأفكار البلد: عروض، صفحات، وخطط، من غير ما يصرف.",
+   "last_output": "Two answers, and one of them changes the picture on Upwork. 1. PAYTABS ADDRESS: I could not change it, and it was not my choice to leave it. The onboarding only lets you go back one stage at a time, and only from the current stage. From stage 3 I went back to stage 2 (it asks \"are you sure you want…",
+   "last_epoch": 1797681083,
+   "last_activity_epoch": 1797681098,
+   "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 6
+   "todo_count": 5
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797679634,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "v85 حيّة — الرئيسية بقت داشبورد. الصورة من الملف الحيّ نفسه على 390 بكسل. علامات النسخة: sw.js = arak-pwa-v85، index md5 db328bff8b94d53328751ac6ab44a384 (1,729,536 بايت) — مطابق بالبايت للنسخة اللي اختبرتها. اللي اتنشر: شاشة رئيسية جديدة بتحل محل كروت v78، بنفس فكرة الصورة: ٤ كروت KPI فوق، شبكة…",
+   "last_epoch": 1797680892,
+   "last_activity_epoch": 1797681086,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 7
+  },
+  {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "working",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "الموافقات اتقبلت والطلب اتفتح. في حاجتين بيانات موقفاني، وحاجة مهمة لازم تتقال. اللي اتعمل - الحساب اتفعل، والموافقات الأربعة اتقبلت. ملاحظة: المنصة بتعلّم موافقة النشرات البريدية (newsletters) كإجبارية كمان، فقبلتها عشان أقدر أفتح الطلب. لو مش عايزها، ممكن يلغي الاشتراك من أي إيميل بيوصل منه. -…",
+   "last_epoch": 1797680835,
+   "last_activity_epoch": 1797680840,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -52,18 +66,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "تصحيح لازم قبل ما القائمة توصل له. دخلت منصة التقديم الرسمية النهاردة بجنسية مصر، وطلعت القائمة مختلفة عن اللي بعتها أمس. المفتوح فعلًا لمصر في ٢٠٢٧/٢٠٢٨: تلات برامج ماجستير بس في الرياضة. 1. HUSS بودابست — MSc Sports Elite Coaching، ٤ فصول، إنجليزي، مفتوح للتقديم الآن. آيلتس ٥.٥+ أو توفل ٦٩+ أو أي…",
-   "last_epoch": 1797660079,
-   "last_activity_epoch": 1797680188,
-   "wakes": 1,
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Third submission today: Sr. Call Center Agent at Alghanim Industries, Kuwait, requisition 22028. Their page confirmed the send. Row 2599. The role supports the team leader with monitoring, coaching and training of the call centre team, which lines up with his supervisor background, and Kuwait is…",
+   "last_epoch": 1797679448,
+   "last_activity_epoch": 1797679450,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -136,6 +150,20 @@
    "todo_count": 4
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797679634,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -148,20 +176,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "اتنشر: Apps Script Version 427 — 19 Dec 2026، 8:14 صباحًا. نفس الـdeployment ID ونفس /exec (مفيش رابط جديد، فالجهاز اللي عنده التطبيق مش هيحتاج أي حاجة). اللي اتحقن: بلوك v387 في آخر Code.gs (زيادة بس، مفيش أي سطر قديم اتغيّر): - twSnapGet_ / twSnapMerge_ — لقطة الأسعار في ScriptProperties…",
-   "last_epoch": 1797660905,
-   "last_activity_epoch": 1797660906,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 7
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -204,20 +218,6 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
-   "name_ar": "الدخل وأفكار البلد",
-   "name_en": "Income & town",
-   "track": "income",
-   "state": "waiting",
-   "working_on": "بينفّذ أفكار الدخل وأفكار البلد: عروض، صفحات، وخطط، من غير ما يصرف.",
-   "last_output": "Item 30 done: the free-trial offer, the questions to ask, and the sheet that measures the answers. Tracker attached. The offer message, ready to send from his own WhatsApp. Nothing was sent by me: «السلام عليكم، أنا إسلام، بشتغل في صيدليات في كوم الدربي. عامل برنامج صغير لإدارة الصيدلية: الأصناف…",
-   "last_epoch": 1797143227,
-   "last_activity_epoch": 1797143231,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M88WBKSC6Y7MHZBV3T8444PF",
