@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T00:58:29+02:00",
- "generated_at_epoch": 1797721109,
+ "generated_at": "2026-12-20T01:13:39+02:00",
+ "generated_at_epoch": 1797722019,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 1,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تلات حاجات، معاينة بس، مفيش أي نشر ومفيش أي كتابة على الشيت (الفريز شغال). 1) السايدبار فوق الفاتورة — السبب الحقيقي التطبيق أصلًا بيخفي شريط التنقل لما تفتح شاشة (style=\"display:none\")، لكن قاعدة نسخة الكمبيوتر @media(min-width:1024px){#nav432{display:flex!important;...}} بتتغلّب عليها، فالسايدبار…",
-   "last_epoch": 1797721064,
-   "last_activity_epoch": 1797721070,
+   "last_output": "تلات نسخ جاهزة على المعاينة (prevS_A / prevS_B / prevS_C)، مفيش أي نشر ومفيش أي كتابة على الشيت. النسخ: - A — حلقة حوالين اللوجو: قوس أزرق بيلف ويملأ، ولما السيرفر يأكد بتتحول دايرة خضرا كاملة بـ ✓ لثانية وسبع، ولو فشل بتبقى حمرا وبتبان كلمة الحالة العادية، ودوس على الحلقة يعيد المحاولة. - B — خط…",
+   "last_epoch": 1797721734,
+   "last_activity_epoch": 1797721745,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797719909,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -176,6 +162,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797719909,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
