@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T01:28:45+02:00",
- "generated_at_epoch": 1797722925,
+ "generated_at": "2026-12-20T01:43:53+02:00",
+ "generated_at_epoch": 1797723833,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 13,
+  "working": 3,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "قِست. مش انحدار من اللي عملناه النهاردة — مسار الحفظ نفسه متطابق حرف بحرف بين v100 وv102، والحلقة بس خلّت الانتظار اللي كان موجود أصلًا باين. 1) الأرقام الحقيقية من عندنا للسيرفر بتاعه (3 قراءات على /exec بنفس الطريقة اللي التطبيق بيستخدمها): - 1.738 ثانية / 1.406 ثانية / 1.698 ثانية للطلب الواحد…",
-   "last_epoch": 1797722811,
-   "last_activity_epoch": 1797722875,
+   "last_output": "راجعت لوج محمود كله (648 عملية) وكل نسخ الباك أب. النتيجة بصراحة، وفيها حاجة مهمة: اللوج بيسجّل عدد الأصناف في التعديل الجماعي، مش أسماءهم — فمش كل حاجة ممكن نتبعها صنف صنف. مش هكمّل الفراغات بتخمين. اللي محمود علّمه على «زين فارفا» (من اللوج): | التاريخ | العملية | العدد | |---|---|---| | 10/12…",
+   "last_epoch": 1797723637,
+   "last_activity_epoch": 1797723639,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
@@ -36,20 +36,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
-   "last_epoch": 1797668176,
-   "last_activity_epoch": 1797722285,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -161,6 +147,20 @@
    "last_activity_epoch": 1797669761,
    "wakes": 1,
    "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
+   "last_epoch": 1797668176,
+   "last_activity_epoch": 1797722285,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
   },
   {
