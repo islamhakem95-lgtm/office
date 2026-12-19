@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-19T23:27:37+02:00",
- "generated_at_epoch": 1797715657,
+ "generated_at": "2026-12-19T23:42:45+02:00",
+ "generated_at_epoch": 1797716565,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "تلات نسخ على نسخة معاينة (مش على الهواء، ومفيش أي نشر ولا كتابة بيانات). كلها على قائمته الحقيقية (385 صنف، 262 مطلوب). القياس أول حاجة، عشان قاعدة الـ13 صف: قايمته الحالية على الموبايل بتوري 7 صفوف في الشاشة (390×844، ارتفاع الصف 55px، الجدول بيبدأ على 402px). يعني 13 مش موجودة أصلاً في البناء…",
+   "last_epoch": 1797716248,
+   "last_activity_epoch": 1797716249,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
+  },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
@@ -17,11 +31,25 @@
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": null,
-   "last_epoch": 1797714402,
-   "last_activity_epoch": 1797714477,
-   "wakes": 11,
+   "last_epoch": 1797716003,
+   "last_activity_epoch": 1797716059,
+   "wakes": 10,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797715703,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -50,20 +78,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "v100 live — (ب) سعر البيع مقابل سعر المرجع في كارت الصنف. - sw: arak-pwa-v100 - index md5 (متأكد 3 مرات بـcurl + cache-buster): 7cc88ada32878a203b580110c1397396 — 1,809,945 بايت، مطابق للملف اللي اختبرته. - الرجوع: /tmp/deploy_rb99 → v99b (md5 02e2215e…). متسجل في ROLLBACK.md و NEXT_v79.md. الصورة…",
-   "last_epoch": 1797706854,
-   "last_activity_epoch": 1797706856,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -147,20 +161,6 @@
    "last_activity_epoch": 1797711454,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797711795,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
