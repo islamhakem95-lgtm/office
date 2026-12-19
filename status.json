@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T18:09:25+02:00",
- "generated_at_epoch": 1797696565,
+ "generated_at": "2026-12-19T18:24:33+02:00",
+ "generated_at_epoch": 1797697473,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 14,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
@@ -16,40 +16,12 @@
    "track": "income",
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "NetWatch 2.4 is ready. File: NetWatch-Portable-2.4-e4098db5.zip (11,873,088 bytes) sha256: e4098db52c488ae9563a365ded4206f4835fc84a839b8040420eaf4b87304207 Tests: 171 pass, 0 fail. The on-screen version now reads v2.4.0 (screenshot of the header attached), so it matches the build. One-line…",
-   "last_epoch": 1797695990,
-   "last_activity_epoch": 1797695992,
+   "last_output": "NetWatch 2.5 is ready. Security first, then the rest. File: NetWatch-Portable-2.5-01ee23a0.zip (11,875,963 bytes) sha256: 01ee23a0a7d69a6b5c6416e612191363ad9d45818bfbf63f2acdd7e0c6930ab7 Tests: 185 pass, 0 fail. On-screen version v2.5.0. One-line instruction for him: \"فك الضغط عن الملف، افتح…",
+   "last_epoch": 1797696920,
+   "last_activity_epoch": 1797696922,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "v99 live — «توزيع المخازن» بقى لكل فرع لوحده، ومفيش أي رقم مجمّع بين الفروع في الشاشة. الحيّ: sw arak-pwa-v99b, index md5 02e2215e11a924d88c04d491cf23b5d5, 1,806,931 بايت — متأكد 3 مرات. الرجوع: /tmp/deploy_rb98 → v98. متسجل في ROLLBACK.md و NEXT_v79.md. (نشرت الأول بـv99 وطلعت مشكلة التفاف على…",
-   "last_epoch": 1797695688,
-   "last_activity_epoch": 1797695690,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "No fourth application this pass. Al-Futtaim has posted nothing new since the morning, Doha Bank's site will not load at all (SSL error on both domains), and CBQ's job search still refuses to accept the required language selection, so their openings stay out of reach through that search page.…",
-   "last_epoch": 1797695652,
-   "last_activity_epoch": 1797695654,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -64,6 +36,34 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "v99 live — «توزيع المخازن» بقى لكل فرع لوحده، ومفيش أي رقم مجمّع بين الفروع في الشاشة. الحيّ: sw arak-pwa-v99b, index md5 02e2215e11a924d88c04d491cf23b5d5, 1,806,931 بايت — متأكد 3 مرات. الرجوع: /tmp/deploy_rb98 → v98. متسجل في ROLLBACK.md و NEXT_v79.md. (نشرت الأول بـv99 وطلعت مشكلة التفاف على…",
+   "last_epoch": 1797695688,
+   "last_activity_epoch": 1797695690,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "No fourth application this pass. Al-Futtaim has posted nothing new since the morning, Doha Bank's site will not load at all (SSL error on both domains), and CBQ's job search still refuses to accept the required language selection, so their openings stay out of reach through that search page.…",
+   "last_epoch": 1797695652,
+   "last_activity_epoch": 1797695654,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
