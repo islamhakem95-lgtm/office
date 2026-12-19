@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T21:11:18+02:00",
- "generated_at_epoch": 1797707478,
+ "generated_at": "2026-12-19T21:26:26+02:00",
+ "generated_at_epoch": 1797708386,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,6 +10,20 @@
  },
  "agents": [
   {
+   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
+   "name_ar": "محتوى صفحة الصيدلية",
+   "name_en": "Pharmacy content engine",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
+   "last_output": null,
+   "last_epoch": 1797708240,
+   "last_activity_epoch": 1797708350,
+   "wakes": 9,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
@@ -17,25 +31,11 @@
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": null,
-   "last_epoch": 1797707334,
-   "last_activity_epoch": 1797707472,
+   "last_epoch": 1797708136,
+   "last_activity_epoch": 1797708137,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "v100 live — (ب) سعر البيع مقابل سعر المرجع في كارت الصنف. - sw: arak-pwa-v100 - index md5 (متأكد 3 مرات بـcurl + cache-buster): 7cc88ada32878a203b580110c1397396 — 1,809,945 بايت، مطابق للملف اللي اختبرته. - الرجوع: /tmp/deploy_rb99 → v99b (md5 02e2215e…). متسجل في ROLLBACK.md و NEXT_v79.md. الصورة…",
-   "last_epoch": 1797706854,
-   "last_activity_epoch": 1797706856,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -52,18 +52,18 @@
    "todo_count": 5
   },
   {
-   "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
-   "name_ar": "محتوى صفحة الصيدلية",
-   "name_en": "Pharmacy content engine",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
    "track": "pharmacy",
    "state": "waiting",
-   "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
-   "last_output": "تمام، (ب) ومفيش ريلز. جهزت الكابشنين على شكل كابشناته (سطر افتتاحي، الجسم، وآخر سطر دعوة واحدة، من غير بلوك ختامي ومن غير مواعيد أو توصيل)، عشان أول ما الصور توصل أبنيهم على طول: الثلاثاء 22 — شنطة الدوا في البيت: شنطة الدوا في البيت محتاجة ٤ حاجات. ترمومتر، وشاش ولاصق ومطهر للجروح الصغيرة، ومسكن…",
-   "last_epoch": 1797703898,
-   "last_activity_epoch": 1797703910,
-   "wakes": 8,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "v100 live — (ب) سعر البيع مقابل سعر المرجع في كارت الصنف. - sw: arak-pwa-v100 - index md5 (متأكد 3 مرات بـcurl + cache-buster): 7cc88ada32878a203b580110c1397396 — 1,809,945 بايت، مطابق للملف اللي اختبرته. - الرجوع: /tmp/deploy_rb99 → v99b (md5 02e2215e…). متسجل في ROLLBACK.md و NEXT_v79.md. الصورة…",
+   "last_epoch": 1797706854,
+   "last_activity_epoch": 1797706856,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 4
+   "todo_count": 8
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
