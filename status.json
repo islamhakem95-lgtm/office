@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T09:49:23+02:00",
- "generated_at_epoch": 1797666563,
+ "generated_at": "2026-12-19T10:04:33+02:00",
+ "generated_at_epoch": 1797667473,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,11 +10,39 @@
  },
  "agents": [
   {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Morning sweep: nothing submitted. One role worth doing properly, and I need a decision from you on how. The role: Client Services Supervisor at Mediclinic Middle East (Bourn Hall Dubai / virtual clinic), UAE. Fit is good - 2-3 years supervising customer service, patient administration, billing and…",
+   "last_epoch": 1797667000,
+   "last_activity_epoch": 1797667462,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797666841,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Daily follow-up check: one employer was due, and the email is sent. Middlesex University Dubai, rows 1507 and 1517, both applied by email on 12 December and now seven days old. One bilingual follow-up went to hr@mdx.ac.ae at 09:33 today, on the existing thread, naming both roles (Accounts Payable…",
    "last_epoch": 1797665666,
@@ -28,7 +56,7 @@
    "name_ar": "مدارس الخليج",
    "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
    "last_epoch": 1797665504,
@@ -78,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Evening sweep: nothing submitted, but one role you should put in front of him yourself. Found on Naukrigulf: Customer Service Team Manager at Amazon (Souq.com for E-commerce), Cairo, full time. It is a real match - it leads a team of 20 associates, owns people management, coaching, CSAT and service…",
-   "last_epoch": 1797623377,
-   "last_activity_epoch": 1797623379,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -161,20 +175,6 @@
    "last_activity_epoch": 1797657331,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797665066,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
