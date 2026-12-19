@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-19T19:09:58+02:00",
- "generated_at_epoch": 1797700198,
+ "generated_at": "2026-12-19T19:25:09+02:00",
+ "generated_at_epoch": 1797701109,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "No fourth application this pass. Al-Futtaim has posted nothing new since the morning, Doha Bank's site will not load at all (SSL error on both domains), and CBQ's job search still refuses to accept the required language selection, so their openings stay out of reach through that search page.…",
+   "last_epoch": 1797695652,
+   "last_activity_epoch": 1797701100,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
+   "last_epoch": 1797668176,
+   "last_activity_epoch": 1797700644,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
@@ -36,20 +64,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "No fourth application this pass. Al-Futtaim has posted nothing new since the morning, Doha Bank's site will not load at all (SSL error on both domains), and CBQ's job search still refuses to accept the required language selection, so their openings stay out of reach through that search page.…",
-   "last_epoch": 1797695652,
-   "last_activity_epoch": 1797695654,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -119,20 +133,6 @@
    "last_activity_epoch": 1797669761,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
-   "last_epoch": 1797668176,
-   "last_activity_epoch": 1797689810,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
