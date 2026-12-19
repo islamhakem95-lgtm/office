@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T15:53:02+02:00",
- "generated_at_epoch": 1797688382,
+ "generated_at": "2026-12-19T16:08:11+02:00",
+ "generated_at_epoch": 1797689291,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,32 +10,32 @@
  },
  "agents": [
   {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "v89 live — one build with both fixes (panel toggle + slim selection bar). LIVE: https://arak-pharmacy-chat.web.app index md5 c06934376a4131509cd7bf51b2755916, 1,755,455 bytes (checked 3x with cache-buster), sw.js = arak-pwa-v89. Hosting only, no server change. Rollback: /tmp/deploy_rb88 (v88, md5…",
+   "last_epoch": 1797689091,
+   "last_activity_epoch": 1797689281,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 7
+  },
+  {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
    "state": "working",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Mediclinic registration: started it, did not get through. Here is exactly where it stands so nothing is left half-done in a way that matters. What I did: created the vault login first (as you asked), then went through Mediclinic's signup. Their careers site runs on SuccessFactors at…",
-   "last_epoch": 1797667594,
-   "last_activity_epoch": 1797688375,
+   "last_output": "Third submission, and that is where I am stopping this sweep (run time limit). Client Support Specialist, Al Kuwait, Kuwait — PROCAPITA Management Consulting, Bayt Easy Apply. https://www.bayt.com/en/kuwait/jobs/client-support-specialist-5500249/ Same \"apply anyway\" gate as the last one; job page…",
+   "last_epoch": 1797688757,
+   "last_activity_epoch": 1797688774,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797687321,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -50,20 +50,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Fixed both. v88 is live and verified. Nothing was announced. 1. THE NUMBERS — it was the screenshot profile, not a source mismatch. Proof and cause: - The dashboard and the items database read the same object: the dashboard's render() reads state.items, state.branches, state.activity, and the items…",
-   "last_epoch": 1797683539,
-   "last_activity_epoch": 1797683541,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 7
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
@@ -162,6 +148,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797687321,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
