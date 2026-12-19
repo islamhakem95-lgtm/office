@@ -42,6 +42,8 @@ CFG = {
    "مكمّل شغل فولبرايت: اختبار الإنجليزي في جامعة المنصورة، وسؤال تخصص Sport Management في أمريكا."),
  "Purchases and returns research": ("بحث المشتريات والمرتجعات", "Purchases & returns research", "pharmacy",
    "بيحلّل شاشة المشتريات والمرتجعات في أقوى برامج الصيدلية (Odoo، SAP، Dynamics، Lightspeed) ويطلّع أحسن تصميم لأراك."),
+ "NetWatch continue": ("NetWatch: التطبيق نفسه", "NetWatch continue", "income",
+   "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج."),
  "NetWatch dashboard design": ("داشبورد NetWatch", "NetWatch dashboard design", "income",
    "بيصمّم شاشة داشبورد عربية RTL لبرنامج إدارة الشبكة NetWatch: نظام تصميم كامل وشاشة رئيسية HTML بدون مكتبات."),
  "Home network app research": ("برنامج إدارة الشبكة", "Home network app research", "income",
