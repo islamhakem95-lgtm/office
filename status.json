@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T22:27:03+02:00",
- "generated_at_epoch": 1797712023,
+ "generated_at": "2026-12-19T22:42:11+02:00",
+ "generated_at_epoch": 1797712931,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -17,9 +17,9 @@
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": null,
-   "last_epoch": 1797711474,
-   "last_activity_epoch": 1797711509,
-   "wakes": 13,
+   "last_epoch": 1797712824,
+   "last_activity_epoch": 1797712922,
+   "wakes": 12,
    "subscriptions": 0,
    "todo_count": 4
   },
@@ -38,20 +38,6 @@
    "todo_count": 6
   },
   {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
-   "last_epoch": 1797668176,
-   "last_activity_epoch": 1797711454,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
@@ -64,6 +50,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797712828,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -164,18 +164,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797709177,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
+   "last_epoch": 1797668176,
+   "last_activity_epoch": 1797711454,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
