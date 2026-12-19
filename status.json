@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T09:19:06+02:00",
- "generated_at_epoch": 1797664746,
+ "generated_at": "2026-12-19T09:34:14+02:00",
+ "generated_at_epoch": 1797665654,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,6 +10,20 @@
  },
  "agents": [
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797665510,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
@@ -18,17 +32,31 @@
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "j4 scan, morning: one new role worth his attention, and it needs something from him. VOIS Egypt (Vodafone), Customer Service Specialist for the UK and Ireland accounts, Cairo, hybrid, posted yesterday. Hybrid is what makes it eligible under the Cairo rule, and the pay is confidential but comes with…",
    "last_epoch": 1797664525,
-   "last_activity_epoch": 1797664527,
+   "last_activity_epoch": 1797665607,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797665066,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
    "track": "masters",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
    "last_output": "Dec 19 update. Gmail account is connected and searches completed: no mail in the last 2 days about similarity, تشابه, the central library, or council/fees/deadlines. The only broader search match is an unrelated English-test/Fulbright email from Dec 17. Portal: I could not complete today's check. I…",
    "last_epoch": 1797663735,
@@ -36,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
-   "last_epoch": 1797600732,
-   "last_activity_epoch": 1797663955,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -161,20 +175,6 @@
    "last_activity_epoch": 1797657331,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797661756,
-   "wakes": 2,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
