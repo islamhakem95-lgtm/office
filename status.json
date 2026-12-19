@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-19T14:06:59+02:00",
- "generated_at_epoch": 1797682019,
+ "generated_at": "2026-12-19T14:22:08+02:00",
+ "generated_at_epoch": 1797682928,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 1,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
-   "name_ar": "الدخل وأفكار البلد",
-   "name_en": "Income & town",
-   "track": "income",
-   "state": "working",
-   "working_on": "بينفّذ أفكار الدخل وأفكار البلد: عروض، صفحات، وخطط، من غير ما يصرف.",
-   "last_output": "Before closing the browser I went back through Upwork steps 1 to 9, because if the profile is going in front of him we should know what is already in it. It is better than I expected: the whole profile is already built and positioned as spreadsheet work, not as customer service. What is in there: -…",
-   "last_epoch": 1797681590,
-   "last_activity_epoch": 1797681594,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -32,17 +18,31 @@
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "v86 حيّة — نفس التطبيق بقى ليه شكل كمبيوتر حقيقي. الصورتين من الملف الحيّ: ١٤٤٠×٩٠٠ و٣٩٠×٩٠٠. علامات النسخة: sw.js = arak-pwa-v86، index md5 58bb219246921ebcb7a9992afdfc8c71 (1,731,290 بايت) — مطابق للنسخة اللي اختبرتها. اللي اتغير على الكمبيوتر (١٠٢٤ بكسل وأكبر): - الشريط السفلي بقى سايدبار على…",
    "last_epoch": 1797681182,
-   "last_activity_epoch": 1797681185,
+   "last_activity_epoch": 1797682910,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
+  },
+  {
+   "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
+   "name_ar": "الدخل وأفكار البلد",
+   "name_en": "Income & town",
+   "track": "income",
+   "state": "waiting",
+   "working_on": "بينفّذ أفكار الدخل وأفكار البلد: عروض، صفحات، وخطط، من غير ما يصرف.",
+   "last_output": "Before closing the browser I went back through Upwork steps 1 to 9, because if the profile is going in front of him we should know what is already in it. It is better than I expected: the whole profile is already built and positioned as spreadsheet work, not as customer service. What is in there: -…",
+   "last_epoch": 1797681590,
+   "last_activity_epoch": 1797681594,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
    "name_ar": "منح وكورسات رياضية",
    "name_en": "Funded sports courses",
    "track": "masters",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
    "last_output": "الموافقات اتقبلت والطلب اتفتح. في حاجتين بيانات موقفاني، وحاجة مهمة لازم تتقال. اللي اتعمل - الحساب اتفعل، والموافقات الأربعة اتقبلت. ملاحظة: المنصة بتعلّم موافقة النشرات البريدية (newsletters) كإجبارية كمان، فقبلتها عشان أقدر أفتح الطلب. لو مش عايزها، ممكن يلغي الاشتراك من أي إيميل بيوصل منه. -…",
    "last_epoch": 1797680835,
