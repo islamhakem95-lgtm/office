@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-19T13:06:23+02:00",
- "generated_at_epoch": 1797678383,
+ "generated_at": "2026-12-19T13:21:32+02:00",
+ "generated_at_epoch": 1797679292,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 15,
   "finished": 5
  },
  "agents": [
-  {
-   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
-   "name_ar": "برنامج الماجستير",
-   "name_en": "Study program",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
-   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
-   "last_epoch": 1797321854,
-   "last_activity_epoch": 1797677619,
-   "wakes": 5,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "waiting",
+   "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": "Something came in this morning that needs his eyes before anyone acts on it: an \"interview invitation\" that I think is a scam. The email claims to be from Apparel Group (the Dubai retail group) and invites him to an online interview for \"Contact Center Admin - Remote\" on 6 January 2027 at 18:10…",
    "last_epoch": 1797673896,
-   "last_activity_epoch": 1797673905,
+   "last_activity_epoch": 1797679285,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
+   "last_epoch": 1797668176,
+   "last_activity_epoch": 1797678977,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -78,20 +78,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
-   "last_epoch": 1797668176,
-   "last_activity_epoch": 1797668177,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -204,6 +190,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
+   "name_ar": "برنامج الماجستير",
+   "name_en": "Study program",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
+   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
+   "last_epoch": 1797321854,
+   "last_activity_epoch": 1797677619,
+   "wakes": 5,
+   "subscriptions": 0,
+   "todo_count": 4
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
