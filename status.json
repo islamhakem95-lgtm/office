@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T14:37:33+02:00",
- "generated_at_epoch": 1797683853,
+ "generated_at": "2026-12-19T14:52:25+02:00",
+ "generated_at_epoch": 1797684745,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -16,9 +16,9 @@
    "track": "income",
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "NetWatch 1.8 جاهز: NetWatch-Portable-1.8-e0684b5c.zip (١٢ ميجا، مرفق) — إعادة بناء كاملة للواجهة والمميزات على اللي البنشمارك قاله. الواجهة اتبنت من الأول، والمحرك الجديد (الاكتشاف + الراوتر) اتكتب واتجرب من الصفر. اللي في الصور المرفقة: الشاشة كاملة بالوضع الليلي والنهاري، على ١٢ جهاز حقيقي الشكل.…",
-   "last_epoch": 1797683661,
-   "last_activity_epoch": 1797683668,
+   "last_output": "NetWatch 1.9 جاهز: NetWatch-Portable-1.9-bc4cb74d.zip (١٢ ميجا، مرفق). ٦١ اختبار، ٠ فشل. الصور المرفقة: عرض الموبايل (٣٩٠ بكسل) بالعربي والإنجليزي، مقسومة نصين عشان تبان التفاصيل. ## ١) على الموبايل - السيرفر بقى شغال على الشبكة المحلية (0.0.0.0:8899) مش على 127.0.0.1 بس. - كارت جديد «افتحه على…",
+   "last_epoch": 1797684604,
+   "last_activity_epoch": 1797684621,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
@@ -38,18 +38,18 @@
    "todo_count": 7
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797683358,
-   "wakes": 2,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Third submission today: Sr. Call Center Agent at Alghanim Industries, Kuwait, requisition 22028. Their page confirmed the send. Row 2599. The role supports the team leader with monitoring, coaching and training of the call centre team, which lines up with his supervisor background, and Kuwait is…",
+   "last_epoch": 1797679448,
+   "last_activity_epoch": 1797684711,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 6
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -92,20 +92,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Third submission today: Sr. Call Center Agent at Alghanim Industries, Kuwait, requisition 22028. Their page confirmed the send. Row 2599. The role supports the team leader with monitoring, coaching and training of the call centre team, which lines up with his supervisor background, and Kuwait is…",
-   "last_epoch": 1797679448,
-   "last_activity_epoch": 1797679450,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -176,6 +162,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797683358,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
