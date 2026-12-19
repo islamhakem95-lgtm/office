@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T21:41:35+02:00",
- "generated_at_epoch": 1797709295,
+ "generated_at": "2026-12-19T21:56:44+02:00",
+ "generated_at_epoch": 1797710204,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 13,
+  "working": 3,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
@@ -17,39 +17,25 @@
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": null,
-   "last_epoch": 1797708240,
-   "last_activity_epoch": 1797708350,
+   "last_epoch": 1797710033,
+   "last_activity_epoch": 1797710196,
    "wakes": 9,
    "subscriptions": 0,
    "todo_count": 4
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
    "track": "jobs",
    "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797708136,
-   "last_activity_epoch": 1797708137,
-   "wakes": 7,
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Third submission, and that is where I am stopping this sweep (run time limit). Client Support Specialist, Al Kuwait, Kuwait — PROCAPITA Management Consulting, Bayt Easy Apply. https://www.bayt.com/en/kuwait/jobs/client-support-specialist-5500249/ Same \"apply anyway\" gate as the last one; job page…",
+   "last_epoch": 1797688757,
+   "last_activity_epoch": 1797710200,
+   "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797708472,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 4
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -64,6 +50,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797708136,
+   "last_activity_epoch": 1797708137,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -92,20 +92,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Third submission, and that is where I am stopping this sweep (run time limit). Client Support Specialist, Al Kuwait, Kuwait — PROCAPITA Management Consulting, Bayt Easy Apply. https://www.bayt.com/en/kuwait/jobs/client-support-specialist-5500249/ Same \"apply anyway\" gate as the last one; job page…",
-   "last_epoch": 1797688757,
-   "last_activity_epoch": 1797688774,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
@@ -175,6 +161,20 @@
    "last_activity_epoch": 1797700644,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797708472,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
