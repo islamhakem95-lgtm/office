@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T23:42:45+02:00",
- "generated_at_epoch": 1797716565,
+ "generated_at": "2026-12-19T23:57:55+02:00",
+ "generated_at_epoch": 1797717475,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,20 +10,6 @@
  },
  "agents": [
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "تلات نسخ على نسخة معاينة (مش على الهواء، ومفيش أي نشر ولا كتابة بيانات). كلها على قائمته الحقيقية (385 صنف، 262 مطلوب). القياس أول حاجة، عشان قاعدة الـ13 صف: قايمته الحالية على الموبايل بتوري 7 صفوف في الشاشة (390×844، ارتفاع الصف 55px، الجدول بيبدأ على 402px). يعني 13 مش موجودة أصلاً في البناء…",
-   "last_epoch": 1797716248,
-   "last_activity_epoch": 1797716249,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
-  },
-  {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
@@ -31,25 +17,39 @@
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": null,
-   "last_epoch": 1797716003,
-   "last_activity_epoch": 1797716059,
-   "wakes": 10,
+   "last_epoch": 1797717317,
+   "last_activity_epoch": 1797717373,
+   "wakes": 9,
    "subscriptions": 0,
    "todo_count": 4
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
    "track": "pharmacy",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797715703,
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "١) فلتر النواقص — الوضع الحالي بالحرف: - ديسكتوب: فوق الجدول فيه شريط عدّادات: «الكل 385 · مطلوب 262 · تم الطلب 106 · وصل 17 · ناقص 0 · القيمة». الضغط على «مطلوب» بيفلتر فعلاً — جربته: 385 صف بقوا 262، وكلهم حالتهم مطلوب. الضغط على «الكل» بيرجّعهم. - موبايل: الشريط ده مخفي (الكارت بتاعه…",
+   "last_epoch": 1797716986,
+   "last_activity_epoch": 1797716988,
    "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 8
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797708136,
+   "last_activity_epoch": 1797717269,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -64,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797708136,
-   "last_activity_epoch": 1797711840,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -161,6 +147,20 @@
    "last_activity_epoch": 1797711454,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797715703,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
