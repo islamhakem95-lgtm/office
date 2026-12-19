@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T01:43:53+02:00",
- "generated_at_epoch": 1797723833,
+ "generated_at": "2026-12-20T01:59:02+02:00",
+ "generated_at_epoch": 1797724742,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 1,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
@@ -22,34 +22,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797708136,
-   "last_activity_epoch": 1797722694,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797722775,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -78,6 +50,20 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797708136,
+   "last_activity_epoch": 1797722694,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -161,6 +147,20 @@
    "last_activity_epoch": 1797722285,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797722775,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
