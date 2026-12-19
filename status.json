@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T17:23:57+02:00",
- "generated_at_epoch": 1797693837,
+ "generated_at": "2026-12-19T17:39:06+02:00",
+ "generated_at_epoch": 1797694746,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 3,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
@@ -16,12 +16,40 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Feature 2 landed: build v92, live now. (Stock display: partly already there — details below.) https://arak-pharmacy-chat.web.app — index md5 af5a0463969a693619929c6cf081d13e, 1,778,400 bytes, sw.js = arak-pwa-v92. Rollback: /tmp/deploy_rb91 (v91). 1) COST FROM THE PURCHASE INVOICE — VERIFIED - Cost…",
-   "last_epoch": 1797693788,
-   "last_activity_epoch": 1797693828,
+   "last_output": "Feature 3 done, plus the global dialog layer. Both in build v95, live. LIVE: https://arak-pharmacy-chat.web.app — index md5 c36fe70bba22f7a25beb8cb23b41986a, 1,780,492 bytes, sw.js = arak-pwa-v95 (checked 3x; the first fetch still served v94 for a few seconds, then settled). Rollback:…",
+   "last_epoch": 1797694161,
+   "last_activity_epoch": 1797694737,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797694160,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797694601,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -134,34 +162,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797690259,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797691010,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
