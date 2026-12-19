@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-19T09:03:57+02:00",
- "generated_at_epoch": 1797663837,
+ "generated_at": "2026-12-19T09:19:06+02:00",
+ "generated_at_epoch": 1797664746,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "j4 scan, morning: one new role worth his attention, and it needs something from him. VOIS Egypt (Vodafone), Customer Service Specialist for the UK and Ireland accounts, Cairo, hybrid, posted yesterday. Hybrid is what makes it eligible under the Cairo rule, and the pay is confidential but comes with…",
+   "last_epoch": 1797664525,
+   "last_activity_epoch": 1797664527,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
@@ -24,18 +38,18 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
    "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Morning pass: one new application submitted, one rejection logged. Submitted: Operation Executive at Al-Futtaim Electric Mobility (BYD), Dubai, requisition 180857. Back-office operations: office procedures, coordination, SAP-adjacent work. Their page confirmed \"Your application has been sent\". Row…",
-   "last_epoch": 1797663225,
-   "last_activity_epoch": 1797663226,
-   "wakes": 7,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
+   "last_epoch": 1797600732,
+   "last_activity_epoch": 1797663955,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 6
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -106,20 +120,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
-   "last_epoch": 1797600732,
-   "last_activity_epoch": 1797661821,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
