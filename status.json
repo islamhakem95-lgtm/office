@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T00:43:21+02:00",
- "generated_at_epoch": 1797720201,
+ "generated_at": "2026-12-20T00:58:29+02:00",
+ "generated_at_epoch": 1797721109,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 2,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "«ناقص من السوق» مبني على المعاينة (prevM، مش على الهواء، ومفيش أي نشر). اللي اتعمل: 1. حالة جديدة «ناقص من السوق» بلون بنفسجي، ظاهرة في قائمة حالة الصف. 2. التحويل تلقائي بالقاعدة اللي وافقت عليها بالحرف: المصادر المطلوبة = توريد + الطرشوبي + سالي، لازم التلاتة يردوا رد واضح (متاح/خلص/مفيش منتج)…",
-   "last_epoch": 1797720100,
-   "last_activity_epoch": 1797720193,
+   "last_output": "تلات حاجات، معاينة بس، مفيش أي نشر ومفيش أي كتابة على الشيت (الفريز شغال). 1) السايدبار فوق الفاتورة — السبب الحقيقي التطبيق أصلًا بيخفي شريط التنقل لما تفتح شاشة (style=\"display:none\")، لكن قاعدة نسخة الكمبيوتر @media(min-width:1024px){#nav432{display:flex!important;...}} بتتغلّب عليها، فالسايدبار…",
+   "last_epoch": 1797721064,
+   "last_activity_epoch": 1797721070,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797719362,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -175,6 +161,20 @@
    "last_activity_epoch": 1797711454,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797719362,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
