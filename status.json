@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T15:07:36+02:00",
- "generated_at_epoch": 1797685656,
+ "generated_at": "2026-12-19T15:22:44+02:00",
+ "generated_at_epoch": 1797686564,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 16,
   "finished": 5
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "income",
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "NetWatch 2.0 جاهز: NetWatch-Portable-2.0-db5dc5ce.zip (١٢ ميجا، مرفق). ٦٤ اختبار، ٠ فشل. ## ١) كود الـQR — اتصلح واتفك بنفسي السبب الحقيقي: مش ترتيب البتات زي ما قلت قبل كده — كان في حساب كودات تصحيح الخطأ (Reed-Solomon). كنت ببني كثيرة الحدود المولّدة بترتيب معكوس، فكودات الداتا كانت صح ١٠٠٪…",
-   "last_epoch": 1797685579,
-   "last_activity_epoch": 1797685644,
+   "last_output": "NetWatch 2.2 جاهز: NetWatch-Portable-2.2-482d5ff7.zip (١٢ ميجا، مرفق). ١٢٤ اختبار، ٠ فشل — والاختبارات اشتغلت من جوه النسخة المضغوطة نفسها بعد فكها. فيه كل اللي طلبته: شاشة الراوتر، محرّك الخطة، التنفيذ والرجوع، وباسورد لكل جهاز. ## ١) شاشة الراوتر (v2.1) لما تدوس على الجهاز اللي على عنوان الراوتر…",
+   "last_epoch": 1797686211,
+   "last_activity_epoch": 1797686213,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Nothing new to submit this pass. Qatar Airways has posted no new admin role, alfanar's careers site is unreachable, and AMSI (the school group) lists only teaching posts plus a chief accountant, none of which are his. Today's three applications stand.",
-   "last_epoch": 1797684873,
-   "last_activity_epoch": 1797684878,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -50,6 +36,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Nothing new to submit this pass. Qatar Airways has posted no new admin role, alfanar's careers site is unreachable, and AMSI (the school group) lists only teaching posts plus a chief accountant, none of which are his. Today's three applications stand.",
+   "last_epoch": 1797684873,
+   "last_activity_epoch": 1797684878,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
