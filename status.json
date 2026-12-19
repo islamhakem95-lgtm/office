@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T08:48:47+02:00",
- "generated_at_epoch": 1797662927,
+ "generated_at": "2026-12-19T09:03:57+02:00",
+ "generated_at_epoch": 1797663837,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,32 +10,32 @@
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
+   "track": "masters",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
-   "last_epoch": 1797600732,
-   "last_activity_epoch": 1797661821,
-   "wakes": 3,
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": "Dec 19 update. Gmail account is connected and searches completed: no mail in the last 2 days about similarity, تشابه, the central library, or council/fees/deadlines. The only broader search match is an unrelated English-test/Fulbright email from Dec 17. Portal: I could not complete today's check. I…",
+   "last_epoch": 1797663735,
+   "last_activity_epoch": 1797663739,
+   "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 3
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
-   "last_epoch": 1797580439,
-   "last_activity_epoch": 1797661756,
-   "wakes": 2,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Morning pass: one new application submitted, one rejection logged. Submitted: Operation Executive at Al-Futtaim Electric Mobility (BYD), Dubai, requisition 180857. Back-office operations: office procedures, coordination, SAP-adjacent work. Their page confirmed \"Your application has been sent\". Row…",
+   "last_epoch": 1797663225,
+   "last_activity_epoch": 1797663226,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 6
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -94,20 +94,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "j4 scan, evening: nothing new that fits. Bayt's UAE customer service page is all applied or UAE-nationals-only, Wuzzuf's Mansoura admin search returns Cairo on-site roles with pay confidential (which the Cairo rule excludes), and Qatar Airways has posted no new admin role since this morning. Both…",
-   "last_epoch": 1797621361,
-   "last_activity_epoch": 1797657570,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -120,6 +106,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One small item for the morning list, nothing else pending. Schrole profile still says the Al-Ferdaws job started \"01 Jan 2015\"; the corrected CV says July 2015. I tried to fix it on the profile itself: the Edit dialog for that entry has a start-date control that would not take a new value (typed…",
+   "last_epoch": 1797600732,
+   "last_activity_epoch": 1797661821,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -164,18 +164,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
    "state": "waiting",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "Dec 18 morning portal check completed after the Google connection returned. The student dashboard's رسالة box is empty. A new Knowture ad modal appeared on login, which I closed; it contained no council or similarity information. Similarity form remains blank for request type and titles, with no…",
-   "last_epoch": 1797576751,
-   "last_activity_epoch": 1797576755,
-   "wakes": 1,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 18 (last 24 hours). Sharing: I stayed out of it, as you said. Yesterday's 12:30 card «القدم بتاعة الشتا غير الصيف…» was still at 1 share when I flagged it at 1:22 PM, and the owner took it from there. The سوبر كيدز post from 3 AM reads 10 shares. I have not shared or watched…",
+   "last_epoch": 1797580439,
+   "last_activity_epoch": 1797661756,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 3
+   "todo_count": 2
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
