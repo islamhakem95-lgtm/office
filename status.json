@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-19T17:08:48+02:00",
- "generated_at_epoch": 1797692928,
+ "generated_at": "2026-12-19T17:23:57+02:00",
+ "generated_at_epoch": 1797693837,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 17,
+  "working": 1,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "Feature 2 landed: build v92, live now. (Stock display: partly already there — details below.) https://arak-pharmacy-chat.web.app — index md5 af5a0463969a693619929c6cf081d13e, 1,778,400 bytes, sw.js = arak-pwa-v92. Rollback: /tmp/deploy_rb91 (v91). 1) COST FROM THE PURCHASE INVOICE — VERIFIED - Cost…",
+   "last_epoch": 1797693788,
+   "last_activity_epoch": 1797693828,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -22,20 +36,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "v90 live — the sidebar now does what he described, and I found why v89 unfolded by itself. THE CAUSE (not the toggle's fault): the app has applyAppearance() which runs on every data refresh and does document.body.className = 'fs-…' — it REPLACES the whole body class list. v89 kept the collapsed…",
-   "last_epoch": 1797689665,
-   "last_activity_epoch": 1797689666,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 7
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
