@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-19T21:56:44+02:00",
- "generated_at_epoch": 1797710204,
+ "generated_at": "2026-12-19T22:11:53+02:00",
+ "generated_at_epoch": 1797711113,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 2,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Understood, all three points taken as standing rules. Done already: the two Bayt Kuwait rows in the tracker now read \"Unconfirmed - Bayt page showed Applied but no row in Bayt applications list; not re-applied (duplicate risk)\" instead of \"Submitted\". I will not touch those two roles again. Apparel…",
+   "last_epoch": 1797710818,
+   "last_activity_epoch": 1797710820,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
@@ -17,39 +31,11 @@
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": null,
-   "last_epoch": 1797710033,
-   "last_activity_epoch": 1797710196,
+   "last_epoch": 1797710204,
+   "last_activity_epoch": 1797711076,
    "wakes": 9,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Third submission, and that is where I am stopping this sweep (run time limit). Client Support Specialist, Al Kuwait, Kuwait — PROCAPITA Management Consulting, Bayt Easy Apply. https://www.bayt.com/en/kuwait/jobs/client-support-specialist-5500249/ Same \"apply anyway\" gate as the last one; job page…",
-   "last_epoch": 1797688757,
-   "last_activity_epoch": 1797710200,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797709177,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -176,6 +162,20 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797709177,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
