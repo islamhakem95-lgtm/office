@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T23:57:55+02:00",
- "generated_at_epoch": 1797717475,
+ "generated_at": "2026-12-20T00:13:04+02:00",
+ "generated_at_epoch": 1797718384,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -24,20 +24,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "١) فلتر النواقص — الوضع الحالي بالحرف: - ديسكتوب: فوق الجدول فيه شريط عدّادات: «الكل 385 · مطلوب 262 · تم الطلب 106 · وصل 17 · ناقص 0 · القيمة». الضغط على «مطلوب» بيفلتر فعلاً — جربته: 385 صف بقوا 262، وكلهم حالتهم مطلوب. الضغط على «الكل» بيرجّعهم. - موبايل: الشريط ده مخفي (الكارت بتاعه…",
-   "last_epoch": 1797716986,
-   "last_activity_epoch": 1797716988,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
-  },
-  {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
@@ -50,6 +36,34 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797718035,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "١) فلتر النواقص — الوضع الحالي بالحرف: - ديسكتوب: فوق الجدول فيه شريط عدّادات: «الكل 385 · مطلوب 262 · تم الطلب 106 · وصل 17 · ناقص 0 · القيمة». الضغط على «مطلوب» بيفلتر فعلاً — جربته: 385 صف بقوا 262، وكلهم حالتهم مطلوب. الضغط على «الكل» بيرجّعهم. - موبايل: الشريط ده مخفي (الكارت بتاعه…",
+   "last_epoch": 1797716986,
+   "last_activity_epoch": 1797716988,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -162,20 +176,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797712828,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
