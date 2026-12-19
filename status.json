@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-19T10:04:33+02:00",
- "generated_at_epoch": 1797667473,
+ "generated_at": "2026-12-19T10:19:41+02:00",
+ "generated_at_epoch": 1797668381,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "لا. صفر. دورت في كل الصفوف (٢٥٩١) على عمود الشركة وعمود الوظيفة مع بعض: مفيش ولا صف فيه \"Apparel\" ولا \"Apparal\" بأي تهجئة، ومفيش ولا وظيفة اسمها \"Contact Center Admin\" ولا أي حاجة قريبة منها. يعني مفيش أي تقديم من أي وكيل عندنا لمجموعة Apparel. يبقى الإيميل ده جه من غير أي طلب من ناحيته، ومش مربوط…",
+   "last_epoch": 1797668190,
+   "last_activity_epoch": 1797668191,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
+   "last_epoch": 1797668176,
+   "last_activity_epoch": 1797668177,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
@@ -16,9 +44,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Morning sweep: nothing submitted. One role worth doing properly, and I need a decision from you on how. The role: Client Services Supervisor at Mediclinic Middle East (Bourn Hall Dubai / virtual clinic), UAE. Fit is good - 2-3 years supervising customer service, patient administration, billing and…",
-   "last_epoch": 1797667000,
-   "last_activity_epoch": 1797667462,
+   "last_output": "Mediclinic registration: started it, did not get through. Here is exactly where it stands so nothing is left half-done in a way that matters. What I did: created the vault login first (as you asked), then went through Mediclinic's signup. Their careers site runs on SuccessFactors at…",
+   "last_epoch": 1797667594,
+   "last_activity_epoch": 1797667597,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
@@ -28,7 +56,7 @@
    "name_ar": "تعليقات فيسبوك",
    "name_en": "Page comments watch",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
    "last_epoch": 1797666840,
@@ -122,20 +150,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Drip piece 7, for the 19:00 slot. No ask. --- الرد السابع: How do you lead a team? صفحة واحدة، ٨ دقايق في اليوم. النص: \"I lead with three things: clear tasks, follow-up, and respect. Every morning I give each person their tasks and the time for each one. During the day I check the difficult cases…",
-   "last_epoch": 1797612089,
-   "last_activity_epoch": 1797612098,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
@@ -161,20 +175,6 @@
    "last_activity_epoch": 1797583366,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
-   "last_epoch": 1797581530,
-   "last_activity_epoch": 1797657331,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
