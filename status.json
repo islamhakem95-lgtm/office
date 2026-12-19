@@ -1,42 +1,14 @@
 {
- "generated_at": "2026-12-19T16:38:29+02:00",
- "generated_at_epoch": 1797691109,
+ "generated_at": "2026-12-19T16:53:38+02:00",
+ "generated_at_epoch": 1797692018,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 1,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Two more checked and skipped, both on Bayt, rows 2603 and 2604: a Reception Supervisor at Al-Futtaim Distribution (Genesis) that screens on dealer systems and OEM warranty like the BYD one this morning, and a freight documentation role in Dubai paying $500-1,000 a month, well under his target.…",
-   "last_epoch": 1797690283,
-   "last_activity_epoch": 1797690285,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797690259,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -50,6 +22,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Two more checked and skipped, both on Bayt, rows 2603 and 2604: a Reception Supervisor at Al-Futtaim Distribution (Genesis) that screens on dealer systems and OEM warranty like the BYD one this morning, and a freight documentation role in Dubai paying $500-1,000 a month, well under his target.…",
+   "last_epoch": 1797690283,
+   "last_activity_epoch": 1797690285,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -161,6 +147,20 @@
    "last_activity_epoch": 1797689810,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797690259,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
