@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T18:39:42+02:00",
- "generated_at_epoch": 1797698382,
+ "generated_at": "2026-12-19T18:54:50+02:00",
+ "generated_at_epoch": 1797699290,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797697580,
-   "wakes": 2,
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": "Drip piece 8, for the 19:00 slot. No ask. --- الرد التامن: Tell me about a difficult customer صفحة واحدة، ٨ دقايق في اليوم. النص: \"One customer came to the branch very angry, because his file was late and he was shouted at on the phone. I took him to a desk, I let him finish, and I did not argue.…",
+   "last_epoch": 1797698464,
+   "last_activity_epoch": 1797698469,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 3
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -136,20 +136,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "لا. صفر. دورت في كل الصفوف (٢٥٩١) على عمود الشركة وعمود الوظيفة مع بعض: مفيش ولا صف فيه \"Apparel\" ولا \"Apparal\" بأي تهجئة، ومفيش ولا وظيفة اسمها \"Contact Center Admin\" ولا أي حاجة قريبة منها. يعني مفيش أي تقديم من أي وكيل عندنا لمجموعة Apparel. يبقى الإيميل ده جه من غير أي طلب من ناحيته، ومش مربوط…",
-   "last_epoch": 1797668190,
-   "last_activity_epoch": 1797668191,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
    "name_en": "Inbox replies",
@@ -161,6 +147,20 @@
    "last_activity_epoch": 1797689810,
    "wakes": 1,
    "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797697580,
+   "wakes": 2,
+   "subscriptions": 0,
    "todo_count": 2
   },
   {
