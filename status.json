@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T12:51:14+02:00",
- "generated_at_epoch": 1797677474,
+ "generated_at": "2026-12-19T13:06:23+02:00",
+ "generated_at_epoch": 1797678383,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
+   "name_ar": "برنامج الماجستير",
+   "name_en": "Study program",
+   "track": "masters",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797676419,
-   "wakes": 3,
+   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
+   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
+   "last_epoch": 1797321854,
+   "last_activity_epoch": 1797677619,
+   "wakes": 5,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 4
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -122,6 +122,20 @@
    "todo_count": 2
   },
   {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797676419,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -190,20 +204,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
-   "name_ar": "برنامج الماجستير",
-   "name_en": "Study program",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
-   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
-   "last_epoch": 1797321854,
-   "last_activity_epoch": 1797591214,
-   "wakes": 5,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
