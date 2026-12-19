@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T16:08:11+02:00",
- "generated_at_epoch": 1797689291,
+ "generated_at": "2026-12-19T16:23:19+02:00",
+ "generated_at_epoch": 1797690199,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 14,
   "finished": 6
  },
  "agents": [
@@ -16,19 +16,47 @@
    "track": "pharmacy",
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "v89 live — one build with both fixes (panel toggle + slim selection bar). LIVE: https://arak-pharmacy-chat.web.app index md5 c06934376a4131509cd7bf51b2755916, 1,755,455 bytes (checked 3x with cache-buster), sw.js = arak-pwa-v89. Hosting only, no server change. Rollback: /tmp/deploy_rb88 (v88, md5…",
-   "last_epoch": 1797689091,
-   "last_activity_epoch": 1797689281,
+   "last_output": "v90 live — the sidebar now does what he described, and I found why v89 unfolded by itself. THE CAUSE (not the toggle's fault): the app has applyAppearance() which runs on every data refresh and does document.body.className = 'fs-…' — it REPLACES the whole body class list. v89 kept the collapsed…",
+   "last_epoch": 1797689665,
+   "last_activity_epoch": 1797689666,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": "Nothing new to submit this pass. Qatar Airways has posted no new admin role, alfanar's careers site is unreachable, and AMSI (the school group) lists only teaching posts plus a chief accountant, none of which are his. Today's three applications stand.",
+   "last_epoch": 1797684873,
+   "last_activity_epoch": 1797690192,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
+   "last_epoch": 1797668176,
+   "last_activity_epoch": 1797689810,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "Third submission, and that is where I am stopping this sweep (run time limit). Client Support Specialist, Al Kuwait, Kuwait — PROCAPITA Management Consulting, Bayt Easy Apply. https://www.bayt.com/en/kuwait/jobs/client-support-specialist-5500249/ Same \"apply anyway\" gate as the last one; job page…",
    "last_epoch": 1797688757,
@@ -36,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Nothing new to submit this pass. Qatar Airways has posted no new admin role, alfanar's careers site is unreachable, and AMSI (the school group) lists only teaching posts plus a chief accountant, none of which are his. Today's three applications stand.",
-   "last_epoch": 1797684873,
-   "last_activity_epoch": 1797684878,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
@@ -120,20 +134,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Possible phishing aimed at him, dressed as an interview. I have clicked nothing and replied to nothing. The email: \"interview invitation for Islam Abdelhakim\", from careers@apparalgroup.email, for a \"Contact Center Admin - Remote\", dated 6 January 2027 at 18:10 Dubai time, with a meetify.live…",
-   "last_epoch": 1797668176,
-   "last_activity_epoch": 1797678977,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
