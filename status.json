@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-19T08:03:21+02:00",
- "generated_at_epoch": 1797660201,
+ "generated_at": "2026-12-19T08:18:29+02:00",
+ "generated_at_epoch": 1797661109,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "اتنشر: Apps Script Version 427 — 19 Dec 2026، 8:14 صباحًا. نفس الـdeployment ID ونفس /exec (مفيش رابط جديد، فالجهاز اللي عنده التطبيق مش هيحتاج أي حاجة). اللي اتحقن: بلوك v387 في آخر Code.gs (زيادة بس، مفيش أي سطر قديم اتغيّر): - twSnapGet_ / twSnapMerge_ — لقطة الأسعار في ScriptProperties…",
+   "last_epoch": 1797660905,
+   "last_activity_epoch": 1797660906,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 7
+  },
   {
    "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
    "name_ar": "منح وكورسات رياضية",
@@ -22,20 +36,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "v84 حيّة. التحديد الجماعي شغال على الموقع. علامات النسخة الحيّة: - sw.js = arak-pwa-v84 - index md5 bbf0446049ed5959f0bc04e2a912d3f2 — 1,720,024 بايت، مطابق بالبايت للنسخة اللي اختبرتها. - ملاحظة: أول قراءة بعد النشر رجّعت v83 (تأخير انتشار الـCDN) — أعدت القراءة بعد ثواني وطلعت v84. اللي على…",
-   "last_epoch": 1797650021,
-   "last_activity_epoch": 1797650024,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 7
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
