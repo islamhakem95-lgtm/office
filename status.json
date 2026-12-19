@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T04:00:54+02:00",
- "generated_at_epoch": 1797645654,
+ "generated_at": "2026-12-19T04:16:03+02:00",
+ "generated_at_epoch": 1797646563,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 17,
+  "working": 2,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -14,14 +14,28 @@
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "v82 حيّة. تاب النواقص على الموبايل بقى يفتح. علامات النسخة الحيّة: - sw.js = arak-pwa-v82 - index md5 a70e0177db2aed86a80246fef4dd1840 — 1,714,002 بايت، مطابق بالبايت للنسخة اللي اختبرتها. إعادة اختبار الضغط على الملف الحيّ عند 390 بكسل (بعد النشر): - الرئيسية ظاهرة → ضغطت تاب «النواقص» → homeScr…",
    "last_epoch": 1797640284,
-   "last_activity_epoch": 1797640286,
+   "last_activity_epoch": 1797646555,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 7
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
+   "last_epoch": 1797581530,
+   "last_activity_epoch": 1797646487,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -119,20 +133,6 @@
    "last_activity_epoch": 1797583366,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:00 summary: quiet, one thing expires today. The Humanloop AI interview closes tonight, around 20:50 Cairo, 72 hours after the invitation. Nothing has come back from them, so it has not been taken. If he wants that role it needs him at a laptop with camera, mic and screen share before then; after…",
-   "last_epoch": 1797581530,
-   "last_activity_epoch": 1797635675,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
