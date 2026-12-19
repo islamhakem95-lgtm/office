@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T14:52:25+02:00",
- "generated_at_epoch": 1797684745,
+ "generated_at": "2026-12-19T15:07:36+02:00",
+ "generated_at_epoch": 1797685656,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 14,
+  "working": 3,
+  "waiting": 15,
   "finished": 5
  },
  "agents": [
@@ -16,26 +16,12 @@
    "track": "income",
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "NetWatch 1.9 جاهز: NetWatch-Portable-1.9-bc4cb74d.zip (١٢ ميجا، مرفق). ٦١ اختبار، ٠ فشل. الصور المرفقة: عرض الموبايل (٣٩٠ بكسل) بالعربي والإنجليزي، مقسومة نصين عشان تبان التفاصيل. ## ١) على الموبايل - السيرفر بقى شغال على الشبكة المحلية (0.0.0.0:8899) مش على 127.0.0.1 بس. - كارت جديد «افتحه على…",
-   "last_epoch": 1797684604,
-   "last_activity_epoch": 1797684621,
+   "last_output": "NetWatch 2.0 جاهز: NetWatch-Portable-2.0-db5dc5ce.zip (١٢ ميجا، مرفق). ٦٤ اختبار، ٠ فشل. ## ١) كود الـQR — اتصلح واتفك بنفسي السبب الحقيقي: مش ترتيب البتات زي ما قلت قبل كده — كان في حساب كودات تصحيح الخطأ (Reed-Solomon). كنت ببني كثيرة الحدود المولّدة بترتيب معكوس، فكودات الداتا كانت صح ١٠٠٪…",
+   "last_epoch": 1797685579,
+   "last_activity_epoch": 1797685644,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "Fixed both. v88 is live and verified. Nothing was announced. 1. THE NUMBERS — it was the screenshot profile, not a source mismatch. Proof and cause: - The dashboard and the items database read the same object: the dashboard's render() reads state.items, state.branches, state.activity, and the items…",
-   "last_epoch": 1797683539,
-   "last_activity_epoch": 1797683541,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 7
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -44,9 +30,9 @@
    "track": "jobs",
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": "Third submission today: Sr. Call Center Agent at Alghanim Industries, Kuwait, requisition 22028. Their page confirmed the send. Row 2599. The role supports the team leader with monitoring, coaching and training of the call centre team, which lines up with his supervisor background, and Kuwait is…",
-   "last_epoch": 1797679448,
-   "last_activity_epoch": 1797684711,
+   "last_output": "Nothing new to submit this pass. Qatar Airways has posted no new admin role, alfanar's careers site is unreachable, and AMSI (the school group) lists only teaching posts plus a chief accountant, none of which are his. Today's three applications stand.",
+   "last_epoch": 1797684873,
+   "last_activity_epoch": 1797684878,
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
@@ -60,10 +46,24 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
    "last_epoch": 1797665504,
-   "last_activity_epoch": 1797683677,
+   "last_activity_epoch": 1797685624,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "Fixed both. v88 is live and verified. Nothing was announced. 1. THE NUMBERS — it was the screenshot profile, not a source mismatch. Proof and cause: - The dashboard and the items database read the same object: the dashboard's render() reads state.items, state.branches, state.activity, and the items…",
+   "last_epoch": 1797683539,
+   "last_activity_epoch": 1797683541,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 7
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
