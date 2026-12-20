@@ -1,14 +1,56 @@
 {
- "generated_at": "2026-12-20T10:34:28+02:00",
- "generated_at_epoch": 1797755668,
+ "generated_at": "2026-12-20T10:49:38+02:00",
+ "generated_at_epoch": 1797756578,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 7,
-  "waiting": 10,
+  "working": 5,
+  "waiting": 12,
   "finished": 8
  },
  "agents": [
+  {
+   "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
+   "name_ar": "ملخص الصبح ١٠",
+   "name_en": "Daily 10am summary",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
+   "last_output": "This duplicate wake is fully covered too. You sent the job/email summary at 10:19, I reported calendar plus unread Firebase/Business Profile mail at 10:21, and he's continued the live Arak thread since. No new summary to send from me.",
+   "last_epoch": 1797756089,
+   "last_activity_epoch": 1797756090,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": null,
+   "last_epoch": 1797756002,
+   "last_activity_epoch": 1797756003,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797755963,
+   "last_activity_epoch": 1797755965,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
@@ -21,48 +63,6 @@
    "last_activity_epoch": 1797755591,
    "wakes": 1,
    "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797755511,
-   "last_activity_epoch": 1797755659,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": null,
-   "last_epoch": 1797755066,
-   "last_activity_epoch": 1797755067,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 7
-  },
-  {
-   "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
-   "name_ar": "ملخص الصبح ١٠",
-   "name_en": "Daily 10am summary",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "ملخص يومي الساعة ١٠: الطلبات، الردود، إيميل الجامعة، والمواعيد.",
-   "last_output": "التقويم: النهارده الأحد ٢٠ ديسمبر فيه حدث واحد ٦:٠٠–٦:٣٠ م: تذكير يسأل د. خالد فريد عن موعد مجلس القسم وآخر موعد لتسليم الخطة، مش اجتماع مؤكد. https://www.google.com/calendar/event?eid=c3BubTdodnI3Mjgxc2dpdTlqZDExdWdyaDQgaXNsYW1oYWtlbTk1QG0&ctz=Africa/Cairo&authuser=islamhakem95%40gmail.com بكرة…",
-   "last_epoch": 1797754908,
-   "last_activity_epoch": 1797754909,
-   "wakes": 1,
-   "subscriptions": 0,
    "todo_count": 2
   },
   {
@@ -84,7 +84,7 @@
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
    "last_output": null,
    "last_epoch": 1797754743,
@@ -92,20 +92,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
-   "last_epoch": 1797752784,
-   "last_activity_epoch": 1797755241,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -148,6 +134,20 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797755241,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
