@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T22:11:30+02:00",
- "generated_at_epoch": 1797797490,
+ "generated_at": "2026-12-20T22:26:37+02:00",
+ "generated_at_epoch": 1797798397,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
@@ -17,8 +17,8 @@
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": null,
-   "last_epoch": 1797797453,
-   "last_activity_epoch": 1797797481,
+   "last_epoch": 1797797806,
+   "last_activity_epoch": 1797797811,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 10
@@ -32,10 +32,24 @@
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
    "last_epoch": 1797796326,
-   "last_activity_epoch": 1797796347,
-   "wakes": 1,
+   "last_activity_epoch": 1797798391,
+   "wakes": 0,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "19:18 EET check. No bounces. Three arrivals, one of them a rejection. Rejection Al-Futtaim, Lobby Ambassador (ref 182452, Dubai): \"Unsuccessful After Review\", 20 Dec 15:01 UTC. There was no row for that title or reference anywhere in the sheet, so I added one marked Rejected (row 2639). It sits…",
+   "last_epoch": 1797787293,
+   "last_activity_epoch": 1797798075,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -92,20 +106,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "19:18 EET check. No bounces. Three arrivals, one of them a rejection. Rejection Al-Futtaim, Lobby Ambassador (ref 182452, Dubai): \"Unsuccessful After Review\", 20 Dec 15:01 UTC. There was no row for that title or reference anywhere in the sheet, so I added one marked Rejected (row 2639). It sits…",
-   "last_epoch": 1797787293,
-   "last_activity_epoch": 1797787294,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
