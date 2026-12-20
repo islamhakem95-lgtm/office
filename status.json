@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-20T18:09:00+02:00",
- "generated_at_epoch": 1797782940,
+ "generated_at": "2026-12-20T18:24:08+02:00",
+ "generated_at_epoch": 1797783848,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
+   "name_ar": "NetWatch: التطبيق نفسه",
+   "name_en": "NetWatch continue",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
+   "last_output": null,
+   "last_epoch": 1797783814,
+   "last_activity_epoch": 1797783835,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
@@ -17,11 +31,25 @@
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": null,
-   "last_epoch": 1797782932,
-   "last_activity_epoch": 1797782936,
+   "last_epoch": 1797783152,
+   "last_activity_epoch": 1797783155,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 10
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One new school worth knowing about, then nothing else. Gordonstoun Abu Dhabi is opening its first campus outside Scotland on Jubail Island in September 2027, English National Curriculum with GCSE and A Level, and it has posted a PE Teacher vacancy (posted 14 Dec, closes 30 Dec). It is a new name,…",
+   "last_epoch": 1797782988,
+   "last_activity_epoch": 1797782998,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -36,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
-   "name_ar": "NetWatch: التطبيق نفسه",
-   "name_en": "NetWatch continue",
-   "track": "income",
-   "state": "waiting",
-   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": null,
-   "last_epoch": 1797781168,
-   "last_activity_epoch": 1797781181,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -78,20 +92,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Done. The coverage watch is now every two hours, starting with the fire at 16:07 today; the three-hourly aggregator watch is untouched. I will switch it back to hourly the day there is real movement, meaning a new Gulf PE post that is not a republish, a school opening a round, or any reply from a…",
-   "last_epoch": 1797775582,
-   "last_activity_epoch": 1797775584,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
