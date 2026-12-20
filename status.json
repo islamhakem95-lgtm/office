@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T05:01:18+02:00",
- "generated_at_epoch": 1797735678,
+ "generated_at": "2026-12-20T05:16:21+02:00",
+ "generated_at_epoch": 1797736581,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
