@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-20T14:36:57+02:00",
- "generated_at_epoch": 1797770217,
+ "generated_at": "2026-12-20T14:52:20+02:00",
+ "generated_at_epoch": 1797771140,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01MA9R095CVBTM8GX4P7VJY2PG",
+   "name_ar": "تقديم جامعة عجلون",
+   "name_en": "Ajloun National University",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على وظيفة تدريس تربية رياضية (ماجستير) في جامعة عجلون الوطنية بالأردن: النموذج والمستندات.",
+   "last_output": null,
+   "last_epoch": 1797771094,
+   "last_activity_epoch": 1797771095,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
   {
    "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
    "name_ar": "NetWatch: التطبيق نفسه",
@@ -16,19 +30,19 @@
    "track": "income",
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "خطة الـ25 الجداد، بنفس ترتيب المرة اللي فاتت: الصغير الأول، كل مجموعة ليها ميعاد، وكل باتش بيتبعت أول ما يخلص مش في الميعاد. باتش 1 — 15:30 (خمسة صغيرة كلها قراءة، مفيش أي كتابة على الراوتر) 5. مقارنة سرعة الأسبوع ده باللي فات. 13. أسرع DNS ومقارنته بسيرفر الشركة. 14. اختبار MTU (المواقع اللي بتفتح…",
-   "last_epoch": 1797770084,
-   "last_activity_epoch": 1797770210,
+   "last_output": "تحديث قصير: باتش 3 نصه خلص في v3.9 (2 و10 جاهزين واتجربوا، 335 اختبار ناجح) وفاضل 11 و22. مش هبعت باتش ناقص — هكمّل بعد دقايق وأبعته كامل بالصور والزيب زي المعتاد، قبل ميعاده 17:10.",
+   "last_epoch": 1797770720,
+   "last_activity_epoch": 1797771128,
    "wakes": 0,
    "subscriptions": 0,
-   "todo_count": 2
+   "todo_count": 1
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": null,
    "last_epoch": 1797769324,
@@ -36,20 +50,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
-   "last_epoch": 1797752784,
-   "last_activity_epoch": 1797769640,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -162,6 +162,20 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797769640,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
