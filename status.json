@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-20T19:24:43+02:00",
- "generated_at_epoch": 1797787483,
+ "generated_at": "2026-12-20T19:39:52+02:00",
+ "generated_at_epoch": 1797788392,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797788005,
+   "last_activity_epoch": 1797788006,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
    "name_ar": "ردود الإيميل والمتابعة",
@@ -32,10 +46,24 @@
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
    "last_epoch": 1797787216,
-   "last_activity_epoch": 1797787221,
-   "wakes": 1,
+   "last_activity_epoch": 1797788380,
+   "wakes": 0,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797787635,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -78,20 +106,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797782661,
-   "last_activity_epoch": 1797782662,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -190,20 +204,6 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
-   "last_epoch": 1797752784,
-   "last_activity_epoch": 1797784099,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
