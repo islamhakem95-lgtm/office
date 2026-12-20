@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-20T21:56:19+02:00",
- "generated_at_epoch": 1797796579,
+ "generated_at": "2026-12-20T22:11:30+02:00",
+ "generated_at_epoch": 1797797490,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": null,
+   "last_epoch": 1797797453,
+   "last_activity_epoch": 1797797481,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 10
+  },
   {
    "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
    "name_ar": "NetWatch: التطبيق نفسه",
@@ -24,25 +38,25 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": null,
-   "last_epoch": 1797796291,
-   "last_activity_epoch": 1797796575,
-   "wakes": 4,
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One new school worth knowing about, then nothing else. Gordonstoun Abu Dhabi is opening its first campus outside Scotland on Jubail Island in September 2027, English National Curriculum with GCSE and A Level, and it has posted a PE Teacher vacancy (posted 14 Dec, closes 30 Dec). It is a new name,…",
+   "last_epoch": 1797782988,
+   "last_activity_epoch": 1797797444,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 10
+   "todo_count": 5
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "Understood, and I have corrected my working notes so it cannot come back as pending: the Apparel Group email is recorded as a hostile lookalike, with the standing instruction never to reply, never open the links or join the meeting, never send any personal detail or document, and never list it as…",
    "last_epoch": 1797796057,
@@ -56,7 +70,7 @@
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": null,
    "last_epoch": 1797795957,
@@ -106,20 +120,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One new school worth knowing about, then nothing else. Gordonstoun Abu Dhabi is opening its first campus outside Scotland on Jubail Island in September 2027, English National Curriculum with GCSE and A Level, and it has posted a PE Teacher vacancy (posted 14 Dec, closes 30 Dec). It is a new name,…",
-   "last_epoch": 1797782988,
-   "last_activity_epoch": 1797793775,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01MA9R095CVBTM8GX4P7VJY2PG",
