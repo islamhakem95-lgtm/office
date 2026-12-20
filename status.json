@@ -1,14 +1,56 @@
 {
- "generated_at": "2026-12-20T11:04:46+02:00",
- "generated_at_epoch": 1797757486,
+ "generated_at": "2026-12-20T11:19:55+02:00",
+ "generated_at_epoch": 1797758395,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
-  "finished": 8
+  "working": 6,
+  "waiting": 12,
+  "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
+   "name_ar": "NetWatch: التطبيق نفسه",
+   "name_en": "NetWatch continue",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
+   "last_output": "يشوف الشبكة صح 1. خريطة «مين على أنهي بوكس»: كل جهاز متوصل بالراوتر الرئيسي ولا بأي أكسس بوينت، مرسومة شجرة. ليه: دلوقتي بتشوف الأجهزة بس مش شايف مين مربوط بمين، وده أول حاجة بتلزمك لما الشبكة تبوظ. (متوسط) 2. كشف تعارض الأبوات: أي بوكس شغال DHCP تاني، وأي اتنين شغالين بنفس الـSSID على قنوات…",
+   "last_epoch": 1797758307,
+   "last_activity_epoch": 1797758308,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "FAB 3382 Senior Officer, Complaints Management is submitted, as he said. Confirmation, from the site itself: the application returned \"Thank you for your job application\", and his FAB account now lists Senior Officer, Complaints Management, Abu Dhabi, status Under Consideration, FAB 3382, Applied…",
+   "last_epoch": 1797758008,
+   "last_activity_epoch": 1797758009,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": null,
+   "last_epoch": 1797757935,
+   "last_activity_epoch": 1797757937,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
+  },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
    "name_ar": "تقديم الطلبات",
@@ -17,8 +59,8 @@
    "state": "working",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": null,
-   "last_epoch": 1797757475,
-   "last_activity_epoch": 1797757483,
+   "last_epoch": 1797757912,
+   "last_activity_epoch": 1797757914,
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
@@ -63,34 +105,6 @@
    "last_activity_epoch": 1797756090,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": null,
-   "last_epoch": 1797756002,
-   "last_activity_epoch": 1797756003,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "10:18 EET check (fuller summary as usual for this one). Mail since 07:18: no bounces, three messages. 1. Property Finder: \"We have received your application\" for Premium Partner Support Team Leader, 20 Dec 07:58 UTC. A real confirmation from their Teamtailor careers system. There was no tracker row…",
-   "last_epoch": 1797754815,
-   "last_activity_epoch": 1797755598,
-   "wakes": 1,
-   "subscriptions": 1,
    "todo_count": 2
   },
   {
@@ -274,20 +288,6 @@
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 0
-  },
-  {
-   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
-   "name_ar": "NetWatch: التطبيق نفسه",
-   "name_en": "NetWatch continue",
-   "track": "income",
-   "state": "finished",
-   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "NetWatch 2.6 is ready. His idea is in, and it works. File: NetWatch-Portable-2.6-74cfea33.zip (11,885,926 bytes) sha256: 74cfea332ea555e22374cf1f7072116933bb7f80421c97377081c43dc277198c Tests: 190 pass, 0 fail. On-screen version v2.6.0. ONE LINE FOR HIM \"افتح البرنامج ← شاشة الراوتر ← اضغط «افتح…",
-   "last_epoch": 1797728938,
-   "last_activity_epoch": 1797728939,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
