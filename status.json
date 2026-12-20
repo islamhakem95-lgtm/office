@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-20T19:09:34+02:00",
- "generated_at_epoch": 1797786574,
+ "generated_at": "2026-12-20T19:24:43+02:00",
+ "generated_at_epoch": 1797787483,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "19:18 EET check. No bounces. Three arrivals, one of them a rejection. Rejection Al-Futtaim, Lobby Ambassador (ref 182452, Dubai): \"Unsuccessful After Review\", 20 Dec 15:01 UTC. There was no row for that title or reference anywhere in the sheet, so I added one marked Rejected (row 2639). It sits…",
+   "last_epoch": 1797787293,
+   "last_activity_epoch": 1797787294,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
    "name_ar": "NetWatch: التطبيق نفسه",
@@ -17,8 +31,8 @@
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
-   "last_epoch": 1797786492,
-   "last_activity_epoch": 1797786562,
+   "last_epoch": 1797787216,
+   "last_activity_epoch": 1797787221,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
@@ -92,20 +106,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "16:18 EET check. One bounce, two confirmations, nothing for him to do. Bounce (needs the sending agent to know) Oman Arab Bank did not receive the CV. The mail sent from his account today at 13:30 EET to career@oman-arabbank.com came back undeliverable at 15:33: the bank's postmaster says the…",
-   "last_epoch": 1797776483,
-   "last_activity_epoch": 1797776485,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
