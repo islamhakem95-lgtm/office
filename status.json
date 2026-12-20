@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T07:47:49+02:00",
- "generated_at_epoch": 1797745669,
+ "generated_at": "2026-12-20T08:02:58+02:00",
+ "generated_at_epoch": 1797746578,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,18 +10,18 @@
  },
  "agents": [
   {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
    "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Follow-up on the FAB item from the 07:18 sweep. I worked it through to one click short of submitting, and there is one decision for you. What the reminder was Genuine FAB recruiting mail, confirmed: I signed into his FAB candidate account on the bank's own careers site and the one-time code FAB…",
-   "last_epoch": 1797744971,
-   "last_activity_epoch": 1797744972,
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "الموافقات اتقبلت والطلب اتفتح. في حاجتين بيانات موقفاني، وحاجة مهمة لازم تتقال. اللي اتعمل - الحساب اتفعل، والموافقات الأربعة اتقبلت. ملاحظة: المنصة بتعلّم موافقة النشرات البريدية (newsletters) كإجبارية كمان، فقبلتها عشان أقدر أفتح الطلب. لو مش عايزها، ممكن يلغي الاشتراك من أي إيميل بيوصل منه. -…",
+   "last_epoch": 1797680835,
+   "last_activity_epoch": 1797746360,
    "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
+   "subscriptions": 0,
+   "todo_count": 1
   },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
@@ -32,10 +32,24 @@
    "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
    "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
    "last_epoch": 1797665504,
-   "last_activity_epoch": 1797745666,
+   "last_activity_epoch": 1797745720,
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Follow-up on the FAB item from the 07:18 sweep. I worked it through to one click short of submitting, and there is one decision for you. What the reminder was Genuine FAB recruiting mail, confirmed: I signed into his FAB candidate account on the bank's own careers site and the one-time code FAB…",
+   "last_epoch": 1797744971,
+   "last_activity_epoch": 1797744972,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M896EC931NREWGJKC85CM9D0",
@@ -134,20 +148,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "الموافقات اتقبلت والطلب اتفتح. في حاجتين بيانات موقفاني، وحاجة مهمة لازم تتقال. اللي اتعمل - الحساب اتفعل، والموافقات الأربعة اتقبلت. ملاحظة: المنصة بتعلّم موافقة النشرات البريدية (newsletters) كإجبارية كمان، فقبلتها عشان أقدر أفتح الطلب. لو مش عايزها، ممكن يلغي الاشتراك من أي إيميل بيوصل منه. -…",
-   "last_epoch": 1797680835,
-   "last_activity_epoch": 1797681425,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
