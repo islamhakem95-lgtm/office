@@ -1,34 +1,20 @@
 {
- "generated_at": "2026-12-20T12:35:47+02:00",
- "generated_at_epoch": 1797762947,
+ "generated_at": "2026-12-20T12:50:55+02:00",
+ "generated_at_epoch": 1797763855,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
-  "finished": 7
+  "working": 0,
+  "waiting": 17,
+  "finished": 8
  },
  "agents": [
-  {
-   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
-   "name_ar": "NetWatch: التطبيق نفسه",
-   "name_en": "NetWatch continue",
-   "track": "income",
-   "state": "working",
-   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "Batch 7 delivered at 12:26 (slot was 16:05 tomorrow). File: NetWatch-Portable-3.3-a3394ad9.zip (11,915,082 bytes) sha256: a3394ad9ec7bf598c23d8e367cf919ae571c6f74f62af7a3583b8486d0d6cc19 Tests: 269 pass, 0 fail. Version v3.3.0. WHAT LANDED (items 17, 23, 25) 17. التطبيق التلقائي مع الرجوع: a…",
-   "last_epoch": 1797762419,
-   "last_activity_epoch": 1797762421,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": null,
    "last_epoch": 1797762323,
@@ -36,20 +22,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
-   "last_epoch": 1797752784,
-   "last_activity_epoch": 1797762380,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
@@ -164,6 +136,20 @@
    "todo_count": 4
   },
   {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797762380,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -262,6 +248,20 @@
    "todo_count": 0
   },
   {
+   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
+   "name_ar": "NetWatch: التطبيق نفسه",
+   "name_en": "NetWatch continue",
+   "track": "income",
+   "state": "finished",
+   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
+   "last_output": "Batch 7 delivered at 12:26 (slot was 16:05 tomorrow). File: NetWatch-Portable-3.3-a3394ad9.zip (11,915,082 bytes) sha256: a3394ad9ec7bf598c23d8e367cf919ae571c6f74f62af7a3583b8486d0d6cc19 Tests: 269 pass, 0 fail. Version v3.3.0. WHAT LANDED (items 17, 23, 25) 17. التطبيق التلقائي مع الرجوع: a…",
+   "last_epoch": 1797762419,
+   "last_activity_epoch": 1797762421,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01MA93K0EE9YW9Z6YFYFM36AX6",
    "name_ar": "اختبار أراك الشامل",
    "name_en": "Arak full audit",
@@ -273,7 +273,7 @@
    "last_activity_epoch": 1797750566,
    "wakes": 0,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 0
   },
   {
    "id": "agent-01MA93RV0KRGNJTJDZF3RDRYVV",
