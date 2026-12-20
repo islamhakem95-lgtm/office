@@ -1,27 +1,41 @@
 {
- "generated_at": "2026-12-20T08:18:07+02:00",
- "generated_at_epoch": 1797747487,
+ "generated_at": "2026-12-20T08:33:16+02:00",
+ "generated_at_epoch": 1797748396,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
   {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
    "track": "masters",
    "state": "working",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "الموافقات اتقبلت والطلب اتفتح. في حاجتين بيانات موقفاني، وحاجة مهمة لازم تتقال. اللي اتعمل - الحساب اتفعل، والموافقات الأربعة اتقبلت. ملاحظة: المنصة بتعلّم موافقة النشرات البريدية (newsletters) كإجبارية كمان، فقبلتها عشان أقدر أفتح الطلب. لو مش عايزها، ممكن يلغي الاشتراك من أي إيميل بيوصل منه. -…",
-   "last_epoch": 1797680835,
-   "last_activity_epoch": 1797746360,
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": "Dec 20 check complete. The university mailbox searches (connected again) found no mail in the last day about similarity, the central library, council, fees or deadlines. Portal, signed in as طالب: dashboard message box remains empty. Similarity page is still a request form, with no…",
+   "last_epoch": 1797747715,
+   "last_activity_epoch": 1797747717,
    "wakes": 1,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797748093,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -136,6 +150,20 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "الموافقات اتقبلت والطلب اتفتح. في حاجتين بيانات موقفاني، وحاجة مهمة لازم تتقال. اللي اتعمل - الحساب اتفعل، والموافقات الأربعة اتقبلت. ملاحظة: المنصة بتعلّم موافقة النشرات البريدية (newsletters) كإجبارية كمان، فقبلتها عشان أقدر أفتح الطلب. لو مش عايزها، ممكن يلغي الاشتراك من أي إيميل بيوصل منه. -…",
+   "last_epoch": 1797680835,
+   "last_activity_epoch": 1797746360,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -146,20 +174,6 @@
    "last_epoch": 1797669760,
    "last_activity_epoch": 1797669761,
    "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797744436,
-   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
   },
@@ -176,20 +190,6 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "Dec 19 update. Gmail account is connected and searches completed: no mail in the last 2 days about similarity, تشابه, the central library, or council/fees/deadlines. The only broader search match is an unrelated English-test/Fulbright email from Dec 17. Portal: I could not complete today's check. I…",
-   "last_epoch": 1797663735,
-   "last_activity_epoch": 1797663739,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
