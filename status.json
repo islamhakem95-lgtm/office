@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T01:13:15+02:00",
- "generated_at_epoch": 1797808395,
+ "generated_at": "2026-12-21T01:28:22+02:00",
+ "generated_at_epoch": 1797809302,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
@@ -17,11 +17,25 @@
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
-   "last_epoch": 1797808348,
-   "last_activity_epoch": 1797808390,
-   "wakes": 2,
+   "last_epoch": 1797808858,
+   "last_activity_epoch": 1797808860,
+   "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "19:18 EET check. No bounces. Three arrivals, one of them a rejection. Rejection Al-Futtaim, Lobby Ambassador (ref 182452, Dubai): \"Unsuccessful After Review\", 20 Dec 15:01 UTC. There was no row for that title or reference anywhere in the sheet, so I added one marked Rejected (row 2639). It sits…",
+   "last_epoch": 1797787293,
+   "last_activity_epoch": 1797808907,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -78,20 +92,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "19:18 EET check. No bounces. Three arrivals, one of them a rejection. Rejection Al-Futtaim, Lobby Ambassador (ref 182452, Dubai): \"Unsuccessful After Review\", 20 Dec 15:01 UTC. There was no row for that title or reference anywhere in the sheet, so I added one marked Rejected (row 2639). It sits…",
-   "last_epoch": 1797787293,
-   "last_activity_epoch": 1797798075,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
