@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T01:59:02+02:00",
- "generated_at_epoch": 1797724742,
+ "generated_at": "2026-12-20T02:14:11+02:00",
+ "generated_at_epoch": 1797725651,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 0,
+  "waiting": 17,
   "finished": 6
  },
  "agents": [
@@ -14,7 +14,7 @@
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": "راجعت لوج محمود كله (648 عملية) وكل نسخ الباك أب. النتيجة بصراحة، وفيها حاجة مهمة: اللوج بيسجّل عدد الأصناف في التعديل الجماعي، مش أسماءهم — فمش كل حاجة ممكن نتبعها صنف صنف. مش هكمّل الفراغات بتخمين. اللي محمود علّمه على «زين فارفا» (من اللوج): | التاريخ | العملية | العدد | |---|---|---| | 10/12…",
    "last_epoch": 1797723637,
