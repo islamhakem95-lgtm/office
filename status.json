@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T22:26:37+02:00",
- "generated_at_epoch": 1797798397,
+ "generated_at": "2026-12-20T22:41:45+02:00",
+ "generated_at_epoch": 1797799305,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -17,8 +17,8 @@
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": null,
-   "last_epoch": 1797797806,
-   "last_activity_epoch": 1797797811,
+   "last_epoch": 1797798874,
+   "last_activity_epoch": 1797798882,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 10
@@ -31,39 +31,39 @@
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
-   "last_epoch": 1797796326,
-   "last_activity_epoch": 1797798391,
-   "wakes": 0,
+   "last_epoch": 1797798481,
+   "last_activity_epoch": 1797798483,
+   "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
   },
   {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
    "track": "jobs",
    "state": "working",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "19:18 EET check. No bounces. Three arrivals, one of them a rejection. Rejection Al-Futtaim, Lobby Ambassador (ref 182452, Dubai): \"Unsuccessful After Review\", 20 Dec 15:01 UTC. There was no row for that title or reference anywhere in the sheet, so I added one marked Rejected (row 2639). It sits…",
-   "last_epoch": 1797787293,
-   "last_activity_epoch": 1797798075,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797794143,
+   "last_activity_epoch": 1797798688,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
    "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One new school worth knowing about, then nothing else. Gordonstoun Abu Dhabi is opening its first campus outside Scotland on Jubail Island in September 2027, English National Curriculum with GCSE and A Level, and it has posted a PE Teacher vacancy (posted 14 Dec, closes 30 Dec). It is a new name,…",
-   "last_epoch": 1797782988,
-   "last_activity_epoch": 1797797444,
-   "wakes": 3,
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797798558,
+   "wakes": 2,
    "subscriptions": 0,
-   "todo_count": 5
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
@@ -94,18 +94,18 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
    "track": "jobs",
    "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797794143,
-   "last_activity_epoch": 1797794144,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "19:18 EET check. No bounces. Three arrivals, one of them a rejection. Rejection Al-Futtaim, Lobby Ambassador (ref 182452, Dubai): \"Unsuccessful After Review\", 20 Dec 15:01 UTC. There was no row for that title or reference anywhere in the sheet, so I added one marked Rejected (row 2639). It sits…",
+   "last_epoch": 1797787293,
+   "last_activity_epoch": 1797798075,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
@@ -120,6 +120,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One new school worth knowing about, then nothing else. Gordonstoun Abu Dhabi is opening its first campus outside Scotland on Jubail Island in September 2027, English National Curriculum with GCSE and A Level, and it has posted a PE Teacher vacancy (posted 14 Dec, closes 30 Dec). It is a new name,…",
+   "last_epoch": 1797782988,
+   "last_activity_epoch": 1797797444,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01MA9R095CVBTM8GX4P7VJY2PG",
@@ -190,20 +204,6 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
-   "last_epoch": 1797752784,
-   "last_activity_epoch": 1797794898,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
