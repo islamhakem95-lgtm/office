@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T02:29:20+02:00",
- "generated_at_epoch": 1797726560,
+ "generated_at": "2026-12-20T02:44:29+02:00",
+ "generated_at_epoch": 1797727469,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 15,
   "finished": 6
  },
  "agents": [
@@ -18,10 +18,24 @@
    "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
    "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
    "last_epoch": 1797666840,
-   "last_activity_epoch": 1797726557,
+   "last_activity_epoch": 1797726558,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797727148,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -162,20 +176,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797719909,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
