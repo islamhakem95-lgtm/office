@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-20T14:06:39+02:00",
- "generated_at_epoch": 1797768399,
+ "generated_at": "2026-12-20T14:21:47+02:00",
+ "generated_at_epoch": 1797769307,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
-  "finished": 8
+  "working": 3,
+  "waiting": 15,
+  "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": null,
+   "last_epoch": 1797769266,
+   "last_activity_epoch": 1797769295,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
+  },
+  {
+   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
+   "name_ar": "NetWatch: التطبيق نفسه",
+   "name_en": "NetWatch continue",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
+   "last_output": "لأ، 7 و24 لسه مش مبنيين — واقفين على إذنك (7: هل البرنامج يقفل جهاز من الراوتر؟ 24: عايز نسخة الفني ولا لأ؟)، والباقي كله شغال: 22 من 25 متسلّمين، آخر نسخة 3.4.0 الساعة 13:14 (274 اختبار ناجح).",
+   "last_epoch": 1797769146,
+   "last_activity_epoch": 1797769297,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
    "name_ar": "مدارس الخليج",
@@ -36,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": null,
-   "last_epoch": 1797765250,
-   "last_activity_epoch": 1797765251,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -246,20 +260,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
-  },
-  {
-   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
-   "name_ar": "NetWatch: التطبيق نفسه",
-   "name_en": "NetWatch continue",
-   "track": "income",
-   "state": "finished",
-   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "Batch 8 delivered at 13:14, ahead of the 13:45 I promised. File: NetWatch-Portable-3.4-71b1ef3d.zip (11,916,134 bytes) sha256: 71b1ef3d739790c8165d63a2412b7c51e347b39bc54a263f64c25a80dde3fa6a Tests: 274 pass, 0 fail. Version v3.4.0. WHAT LANDED (item 10) 10. سجل الدخول على الراوتر: after a…",
-   "last_epoch": 1797765255,
-   "last_activity_epoch": 1797765256,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01MA93K0EE9YW9Z6YFYFM36AX6",
