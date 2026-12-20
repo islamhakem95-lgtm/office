@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T20:25:20+02:00",
- "generated_at_epoch": 1797791120,
+ "generated_at": "2026-12-20T20:40:35+02:00",
+ "generated_at_epoch": 1797792035,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 16,
+  "working": 2,
+  "waiting": 17,
   "finished": 7
  },
  "agents": [
@@ -17,25 +17,11 @@
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
-   "last_epoch": 1797790971,
-   "last_activity_epoch": 1797791104,
+   "last_epoch": 1797791117,
+   "last_activity_epoch": 1797791134,
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "One new school worth knowing about, then nothing else. Gordonstoun Abu Dhabi is opening its first campus outside Scotland on Jubail Island in September 2027, English National Curriculum with GCSE and A Level, and it has posted a PE Teacher vacancy (posted 14 Dec, closes 30 Dec). It is a new name,…",
-   "last_epoch": 1797782988,
-   "last_activity_epoch": 1797790263,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -106,6 +92,20 @@
    "wakes": 3,
    "subscriptions": 0,
    "todo_count": 10
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "One new school worth knowing about, then nothing else. Gordonstoun Abu Dhabi is opening its first campus outside Scotland on Jubail Island in September 2027, English National Curriculum with GCSE and A Level, and it has posted a PE Teacher vacancy (posted 14 Dec, closes 30 Dec). It is a new name,…",
+   "last_epoch": 1797782988,
+   "last_activity_epoch": 1797790263,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
