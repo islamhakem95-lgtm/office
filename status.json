@@ -1,24 +1,38 @@
 {
- "generated_at": "2026-12-20T13:06:03+02:00",
- "generated_at_epoch": 1797764763,
+ "generated_at": "2026-12-20T13:21:12+02:00",
+ "generated_at_epoch": 1797765672,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 0,
-  "waiting": 17,
-  "finished": 8
+  "working": 2,
+  "waiting": 16,
+  "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
+   "name_ar": "NetWatch: التطبيق نفسه",
+   "name_en": "NetWatch continue",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
+   "last_output": "Batch 8 delivered at 13:14, ahead of the 13:45 I promised. File: NetWatch-Portable-3.4-71b1ef3d.zip (11,916,134 bytes) sha256: 71b1ef3d739790c8165d63a2412b7c51e347b39bc54a263f64c25a80dde3fa6a Tests: 274 pass, 0 fail. Version v3.4.0. WHAT LANDED (item 10) 10. سجل الدخول على الراوتر: after a…",
+   "last_epoch": 1797765255,
+   "last_activity_epoch": 1797765256,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": null,
-   "last_epoch": 1797762323,
-   "last_activity_epoch": 1797762325,
+   "last_epoch": 1797765250,
+   "last_activity_epoch": 1797765251,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
@@ -246,20 +260,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
-  },
-  {
-   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
-   "name_ar": "NetWatch: التطبيق نفسه",
-   "name_en": "NetWatch continue",
-   "track": "income",
-   "state": "finished",
-   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "Batch 7 delivered at 12:26 (slot was 16:05 tomorrow). File: NetWatch-Portable-3.3-a3394ad9.zip (11,915,082 bytes) sha256: a3394ad9ec7bf598c23d8e367cf919ae571c6f74f62af7a3583b8486d0d6cc19 Tests: 269 pass, 0 fail. Version v3.3.0. WHAT LANDED (items 17, 23, 25) 17. التطبيق التلقائي مع الرجوع: a…",
-   "last_epoch": 1797762419,
-   "last_activity_epoch": 1797762421,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01MA93K0EE9YW9Z6YFYFM36AX6",
