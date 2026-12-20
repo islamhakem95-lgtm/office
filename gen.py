@@ -6,6 +6,10 @@ OUT = '/tmp/office/status.json'
 LOOKBACK_DAYS = 10
 
 CFG = {
+ "Arak UX reviewer": ("مراجعة تجربة أراك", "Arak UX reviewer", "pharmacy",
+   "بيراجع أراك بعين صيدلي واقف مستعجل: إيد واحدة، شاشات كبيرة، وحاجات مدفونة — ويقول اللي يتصلّح."),
+ "Arak full audit": ("اختبار أراك الشامل", "Arak full audit", "pharmacy",
+   "بيختبر أراك من الأول للآخر: الكود والمنطق والحاجات الزايدة، وبيطلّع تقرير بالأخطاء."),
  "Arak: WhatsApp inbox module": ("وارد واتساب أراك", "Arak WhatsApp inbox", "pharmacy",
    "بيبني وارد واتساب جوّه أراك: الـWorker وقاعدة البيانات، وبعدها شاشة المحادثات للصيدلية."),
  "Arak: adopt shortages design": ("تصميم نواقص أراك", "Arak shortages design", "pharmacy",
