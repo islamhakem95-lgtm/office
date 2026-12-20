@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T00:58:05+02:00",
- "generated_at_epoch": 1797807485,
+ "generated_at": "2026-12-21T01:13:15+02:00",
+ "generated_at_epoch": 1797808395,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -17,9 +17,9 @@
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
-   "last_epoch": 1797807172,
-   "last_activity_epoch": 1797807191,
-   "wakes": 1,
+   "last_epoch": 1797808348,
+   "last_activity_epoch": 1797808390,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 3
   },
