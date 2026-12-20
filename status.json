@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-20T02:59:37+02:00",
- "generated_at_epoch": 1797728377,
+ "generated_at": "2026-12-20T03:14:47+02:00",
+ "generated_at_epoch": 1797729287,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 16,
-  "finished": 6
+  "working": 3,
+  "waiting": 15,
+  "finished": 5
  },
  "agents": [
+  {
+   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
+   "name_ar": "NetWatch: التطبيق نفسه",
+   "name_en": "NetWatch continue",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
+   "last_output": "NetWatch 2.6 is ready. His idea is in, and it works. File: NetWatch-Portable-2.6-74cfea33.zip (11,885,926 bytes) sha256: 74cfea332ea555e22374cf1f7072116933bb7f80421c97377081c43dc277198c Tests: 190 pass, 0 fail. On-screen version v2.6.0. ONE LINE FOR HIM \"افتح البرنامج ← شاشة الراوتر ← اضغط «افتح…",
+   "last_epoch": 1797728938,
+   "last_activity_epoch": 1797728939,
+   "wakes": 0,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -22,6 +36,20 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797728855,
+   "wakes": 4,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -164,20 +192,6 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797727148,
-   "wakes": 4,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -246,20 +260,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 0
-  },
-  {
-   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
-   "name_ar": "NetWatch: التطبيق نفسه",
-   "name_en": "NetWatch continue",
-   "track": "income",
-   "state": "finished",
-   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "NetWatch 2.5 is ready. Security first, then the rest. File: NetWatch-Portable-2.5-01ee23a0.zip (11,875,963 bytes) sha256: 01ee23a0a7d69a6b5c6416e612191363ad9d45818bfbf63f2acdd7e0c6930ab7 Tests: 185 pass, 0 fail. On-screen version v2.5.0. One-line instruction for him: \"فك الضغط عن الملف، افتح…",
-   "last_epoch": 1797696920,
-   "last_activity_epoch": 1797696922,
-   "wakes": 0,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01MA1N35WMEP5QSTJHKFEKF6JX",
