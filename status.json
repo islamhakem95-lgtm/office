@@ -1,14 +1,70 @@
 {
- "generated_at": "2026-12-20T09:49:01+02:00",
- "generated_at_epoch": 1797752941,
+ "generated_at": "2026-12-20T10:04:11+02:00",
+ "generated_at_epoch": 1797753851,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 14,
+  "working": 7,
+  "waiting": 10,
   "finished": 8
  },
  "agents": [
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797753704,
+   "last_activity_epoch": 1797753706,
+   "wakes": 7,
+   "subscriptions": 0,
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Morning sweep, 20 Dec. Two applications, both confirmed by the employer's own confirmation page. 1) Premium Partner Support Team Leader, Property Finder Egypt, Cairo (hybrid) — Teamtailor. https://propertyfinder.teamtailor.com/jobs/8773861-premium-partner-support-team-leader Best fit of the day:…",
+   "last_epoch": 1797753669,
+   "last_activity_epoch": 1797753838,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
+   "name_ar": "أوراق الحياة اليومية",
+   "name_en": "Life admin",
+   "track": "documents",
+   "state": "working",
+   "working_on": "بيجهّز سجل التواريخ المهمة، تذكير المناسبات، وفحص أمان الحسابات.",
+   "last_output": "تقرير في ملف مرفق (msg8.txt)",
+   "last_epoch": 1797753646,
+   "last_activity_epoch": 1797753648,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": null,
+   "last_epoch": 1797753505,
+   "last_activity_epoch": 1797753506,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
+  },
   {
    "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
    "name_ar": "برنامج الماجستير",
@@ -38,32 +94,18 @@
    "todo_count": 2
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": null,
-   "last_epoch": 1797752247,
-   "last_activity_epoch": 1797752893,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
    "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797749897,
-   "last_activity_epoch": 1797750913,
-   "wakes": 7,
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797753708,
+   "wakes": 3,
    "subscriptions": 0,
-   "todo_count": 6
+   "todo_count": 5
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -122,20 +164,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Understood, all three points taken as standing rules. Done already: the two Bayt Kuwait rows in the tracker now read \"Unconfirmed - Bayt page showed Applied but no row in Bayt applications list; not re-applied (duplicate risk)\" instead of \"Submitted\". I will not touch those two roles again. Apparel…",
-   "last_epoch": 1797710818,
-   "last_activity_epoch": 1797710820,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
    "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
    "name_ar": "التراكر وأفضل ٣",
    "name_en": "Tracker & daily picks",
@@ -190,34 +218,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797750522,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
-  },
-  {
-   "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
-   "name_ar": "أوراق الحياة اليومية",
-   "name_en": "Life admin",
-   "track": "documents",
-   "state": "waiting",
-   "working_on": "بيجهّز سجل التواريخ المهمة، تذكير المناسبات، وفحص أمان الحسابات.",
-   "last_output": "تقرير في ملف مرفق (msg7.txt)",
-   "last_epoch": 1797474549,
-   "last_activity_epoch": 1797546606,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 1
   },
   {
    "id": "agent-01M88WBKSC6Y7MHZBV3T8444PF",
