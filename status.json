@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T09:33:53+02:00",
- "generated_at_epoch": 1797752033,
+ "generated_at": "2026-12-20T09:49:01+02:00",
+ "generated_at_epoch": 1797752941,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,6 +10,34 @@
  },
  "agents": [
   {
+   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
+   "name_ar": "برنامج الماجستير",
+   "name_en": "Study program",
+   "track": "masters",
+   "state": "working",
+   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
+   "last_output": "الملخص الأسبوعي لدعم البحث — 20 ديسمبر دراسات جديدة (14–18 ديسمبر)، أربعة، كلها متحققة من Crossref/الناشر وأُضيفت لملف المراجع: https://docs.google.com/document/d/1GNo8-lxDU43WGQj-l0vIsXjSB7kQQvUb/edit • مراجعة نطاق عن القياس القابل للارتداء وبدون علامات في المنازلات (Sports, 14(12), 581) — تخدم…",
+   "last_epoch": 1797752893,
+   "last_activity_epoch": 1797752897,
+   "wakes": 5,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797752785,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
@@ -17,8 +45,8 @@
    "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": null,
-   "last_epoch": 1797751363,
-   "last_activity_epoch": 1797751364,
+   "last_epoch": 1797752247,
+   "last_activity_epoch": 1797752893,
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
@@ -28,7 +56,7 @@
    "name_ar": "خط الوظايف الأسبوعي",
    "name_en": "Job pipeline weekly",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": null,
    "last_epoch": 1797749897,
@@ -36,20 +64,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797751600,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -204,20 +218,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
-   "name_ar": "برنامج الماجستير",
-   "name_en": "Study program",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
-   "last_output": "دُفعة 15 ديسمبر — حاجتين اتعملوا من غير ما يحتاج حاجة منه، وملاحظة موعد 1) نموذج إدخال البيانات وأوامر التحليل جاهزين (دي الحاجة اللي بتوقف كل تحليل بعد جمع البيانات) https://docs.google.com/spreadsheets/d/1Z640DLRxVLjdQBo9RhYi0I7P5Fetj47s/edit…",
-   "last_epoch": 1797321854,
-   "last_activity_epoch": 1797677619,
-   "wakes": 5,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M88WBKSC6Y7MHZBV3T8444PF",
