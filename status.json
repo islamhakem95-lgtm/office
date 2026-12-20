@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T11:35:04+02:00",
- "generated_at_epoch": 1797759304,
+ "generated_at": "2026-12-20T11:50:13+02:00",
+ "generated_at_epoch": 1797760213,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 3,
-  "waiting": 15,
+  "working": 2,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
@@ -16,9 +16,9 @@
    "track": "income",
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "Batch 4 delivered at 11:34 (slot was 19:35). File: NetWatch-Portable-3.0-555b2568.zip (11,907,936 bytes) sha256: 555b2568885a79ef6a5eec556d7e32085a888f318f4e04056ee4a49b915bd1b5 Tests: 256 pass, 0 fail. Version v3.0.0. WHAT LANDED (items 2, 11, 12) 2. تعارض الأبوات: the program now finds the same…",
-   "last_epoch": 1797759277,
-   "last_activity_epoch": 1797759296,
+   "last_output": "يشوف أكتر 1. سجل ظهور واختفاء كل جهاز في آخر 30 يوم، بمواعيد. ليه: تعرف مين جهاز ثابت ومين زائر بيرجع كل أسبوع، من غير ما تفتكر. (صغير) 2. استهلاك كل جهاز في الشهر من عدادات الراوتر. ليه: أول سؤال لما الباقة تخلص، وإجابته عند الراوتر مش عندك. (متوسط) 3. تنبيه قبل آخر الشهر لو الاستهلاك هيعدي حد…",
+   "last_epoch": 1797759429,
+   "last_activity_epoch": 1797759431,
    "wakes": 0,
    "subscriptions": 0,
    "todo_count": 2
@@ -36,20 +36,6 @@
    "wakes": 5,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
-   "last_epoch": 1797752784,
-   "last_activity_epoch": 1797758901,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -162,6 +148,20 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 1
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797758901,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
