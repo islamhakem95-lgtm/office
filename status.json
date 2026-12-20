@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-20T08:33:16+02:00",
- "generated_at_epoch": 1797748396,
+ "generated_at": "2026-12-20T08:48:26+02:00",
+ "generated_at_epoch": 1797749306,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 15,
+  "working": 1,
+  "waiting": 16,
   "finished": 6
  },
  "agents": [
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": "راجعت لوج محمود كله (648 عملية) وكل نسخ الباك أب. النتيجة بصراحة، وفيها حاجة مهمة: اللوج بيسجّل عدد الأصناف في التعديل الجماعي، مش أسماءهم — فمش كل حاجة ممكن نتبعها صنف صنف. مش هكمّل الفراغات بتخمين. اللي محمود علّمه على «زين فارفا» (من اللوج): | التاريخ | العملية | العدد | |---|---|---| | 10/12…",
+   "last_epoch": 1797723637,
+   "last_activity_epoch": 1797749297,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 8
+  },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
    "track": "masters",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
    "last_output": "Dec 20 check complete. The university mailbox searches (connected again) found no mail in the last day about similarity, the central library, council, fees or deadlines. Portal, signed in as طالب: dashboard message box remains empty. Similarity page is still a request form, with no…",
    "last_epoch": 1797747715,
@@ -22,20 +36,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
-   "last_epoch": 1797666840,
-   "last_activity_epoch": 1797748093,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -64,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 1,
    "todo_count": 2
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": "راجعت لوج محمود كله (648 عملية) وكل نسخ الباك أب. النتيجة بصراحة، وفيها حاجة مهمة: اللوج بيسجّل عدد الأصناف في التعديل الجماعي، مش أسماءهم — فمش كل حاجة ممكن نتبعها صنف صنف. مش هكمّل الفراغات بتخمين. اللي محمود علّمه على «زين فارفا» (من اللوج): | التاريخ | العملية | العدد | |---|---|---| | 10/12…",
-   "last_epoch": 1797723637,
-   "last_activity_epoch": 1797723639,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
   },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
@@ -174,6 +160,20 @@
    "last_epoch": 1797669760,
    "last_activity_epoch": 1797669761,
    "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 19 (last 24 hours). Comments: none came in. The newest post is still the Dec 18 12:20 PM one (❤️❤️❤️❤️❤️) and it has no comments. Both reels (سوبر كيدز and نسيت جرعة) are still empty of comments too. No posts went up today yet, so there was nothing new to watch. Messenger:…",
+   "last_epoch": 1797666840,
+   "last_activity_epoch": 1797748093,
+   "wakes": 2,
    "subscriptions": 0,
    "todo_count": 2
   },
