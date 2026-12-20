@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-20T22:56:56+02:00",
- "generated_at_epoch": 1797800216,
+ "generated_at": "2026-12-20T23:12:05+02:00",
+ "generated_at_epoch": 1797801125,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 3,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
+   "name_ar": "NetWatch: التطبيق نفسه",
+   "name_en": "NetWatch continue",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
+   "last_output": null,
+   "last_epoch": 1797801076,
+   "last_activity_epoch": 1797801077,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
   {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
@@ -17,8 +31,8 @@
    "state": "working",
    "working_on": "بيجهّز محتوى صفحة الصيدلية الأسبوعي، وعرض الخميس، وحالة الواتساب الأسبوعية.",
    "last_output": null,
-   "last_epoch": 1797799543,
-   "last_activity_epoch": 1797799545,
+   "last_epoch": 1797800822,
+   "last_activity_epoch": 1797801051,
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
@@ -28,28 +42,14 @@
    "name_ar": "تطبيق أراك",
    "name_en": "Arak app owner",
    "track": "pharmacy",
-   "state": "waiting",
+   "state": "working",
    "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
    "last_output": null,
    "last_epoch": 1797798874,
-   "last_activity_epoch": 1797798882,
+   "last_activity_epoch": 1797800368,
    "wakes": 4,
    "subscriptions": 0,
    "todo_count": 10
-  },
-  {
-   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
-   "name_ar": "NetWatch: التطبيق نفسه",
-   "name_en": "NetWatch continue",
-   "track": "income",
-   "state": "waiting",
-   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": null,
-   "last_epoch": 1797798481,
-   "last_activity_epoch": 1797798483,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
