@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T10:04:11+02:00",
- "generated_at_epoch": 1797753851,
+ "generated_at": "2026-12-20T10:19:20+02:00",
+ "generated_at_epoch": 1797754760,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -9,6 +9,34 @@
   "finished": 8
  },
  "agents": [
+  {
+   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
+   "name_ar": "التراكر وأفضل ٣",
+   "name_en": "Tracker & daily picks",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
+   "last_output": null,
+   "last_epoch": 1797754743,
+   "last_activity_epoch": 1797754744,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
+   "name_ar": "لينكدإن",
+   "name_en": "LinkedIn applier",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
+   "last_output": "Third one landed, so the morning sweep is three applications, all confirmed by the employer's confirmation page. 3) Contact Center Manager, SSC HR Solutions, Cairo (on-site) — Workable. https://apply.workable.com/ssc-hr/j/F599437FAE/ Ref LIX-S-CCM. They want 5+ years contact center ops with 2+…",
+   "last_epoch": 1797753918,
+   "last_activity_epoch": 1797753932,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -22,20 +50,6 @@
    "wakes": 7,
    "subscriptions": 0,
    "todo_count": 6
-  },
-  {
-   "id": "agent-01M8EPR0NREK8QXNJWQ2QSETPK",
-   "name_ar": "لينكدإن",
-   "name_en": "LinkedIn applier",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
-   "last_output": "Morning sweep, 20 Dec. Two applications, both confirmed by the employer's own confirmation page. 1) Premium Partner Support Team Leader, Property Finder Egypt, Cairo (hybrid) — Teamtailor. https://propertyfinder.teamtailor.com/jobs/8773861-premium-partner-support-team-leader Best fit of the day:…",
-   "last_epoch": 1797753669,
-   "last_activity_epoch": 1797753838,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 4
   },
   {
    "id": "agent-01M91JM2F78Q9E8XFQP69C9R11",
@@ -52,45 +66,31 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
+   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
+   "name_ar": "ردود الإيميل والمتابعة",
+   "name_en": "Inbox replies",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": null,
-   "last_epoch": 1797753505,
-   "last_activity_epoch": 1797753506,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 8
+   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
+   "last_output": "Follow-up on the FAB item from the 07:18 sweep. I worked it through to one click short of submitting, and there is one decision for you. What the reminder was Genuine FAB recruiting mail, confirmed: I signed into his FAB candidate account on the bank's own careers site and the one-time code FAB…",
+   "last_epoch": 1797744971,
+   "last_activity_epoch": 1797754757,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
   },
   {
-   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
-   "name_ar": "برنامج الماجستير",
-   "name_en": "Study program",
-   "track": "masters",
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
-   "last_output": "الملخص الأسبوعي لدعم البحث — 20 ديسمبر دراسات جديدة (14–18 ديسمبر)، أربعة، كلها متحققة من Crossref/الناشر وأُضيفت لملف المراجع: https://docs.google.com/document/d/1GNo8-lxDU43WGQj-l0vIsXjSB7kQQvUb/edit • مراجعة نطاق عن القياس القابل للارتداء وبدون علامات في المنازلات (Sports, 14(12), 581) — تخدم…",
-   "last_epoch": 1797752893,
-   "last_activity_epoch": 1797752897,
-   "wakes": 5,
-   "subscriptions": 0,
-   "todo_count": 4
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
-   "last_epoch": 1797752784,
-   "last_activity_epoch": 1797752785,
-   "wakes": 2,
-   "subscriptions": 0,
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": "Two plain rejections from Tamara arrived overnight, same Greenhouse thread, no action for him and no instant alert: - Team Leader - Customer Care, email id 1a2916462fe53d92. - Team Leader - Partner Care, email id 1a2916462df8552c. Both are the polite standard note: impressed with the profile, not…",
+   "last_epoch": 1797735626,
+   "last_activity_epoch": 1797754756,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
   },
   {
@@ -108,6 +108,48 @@
    "todo_count": 5
   },
   {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": null,
+   "last_epoch": 1797753505,
+   "last_activity_epoch": 1797753506,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 7
+  },
+  {
+   "id": "agent-01M91KMKFM4ZYM3E98XYF54BKH",
+   "name_ar": "برنامج الماجستير",
+   "name_en": "Study program",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيجهّز حزمة الماجستير: المراجع، الإطار النظري، خطة التحليل، وأسئلة المناقشة.",
+   "last_output": "الملخص الأسبوعي لدعم البحث — 20 ديسمبر دراسات جديدة (14–18 ديسمبر)، أربعة، كلها متحققة من Crossref/الناشر وأُضيفت لملف المراجع: https://docs.google.com/document/d/1GNo8-lxDU43WGQj-l0vIsXjSB7kQQvUb/edit • مراجعة نطاق عن القياس القابل للارتداء وبدون علامات في المنازلات (Sports, 14(12), 581) — تخدم…",
+   "last_epoch": 1797752893,
+   "last_activity_epoch": 1797752897,
+   "wakes": 5,
+   "subscriptions": 0,
+   "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797752785,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
    "name_ar": "بوابة الجامعة",
    "name_en": "Uni portal watcher",
@@ -122,34 +164,6 @@
    "todo_count": 3
   },
   {
-   "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
-   "name_ar": "ردود الإيميل والمتابعة",
-   "name_en": "Inbox replies",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقرأ ردود الشركات في الجيميل ويجهّز متابعة للمهتمين، وبيبلّغ أول ما يتغير حاجة.",
-   "last_output": "Follow-up on the FAB item from the 07:18 sweep. I worked it through to one click short of submitting, and there is one decision for you. What the reminder was Genuine FAB recruiting mail, confirmed: I signed into his FAB candidate account on the bank's own careers site and the one-time code FAB…",
-   "last_epoch": 1797744971,
-   "last_activity_epoch": 1797744972,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": "Two plain rejections from Tamara arrived overnight, same Greenhouse thread, no action for him and no instant alert: - Team Leader - Customer Care, email id 1a2916462fe53d92. - Team Leader - Partner Care, email id 1a2916462df8552c. Both are the polite standard note: impressed with the profile, not…",
-   "last_epoch": 1797735626,
-   "last_activity_epoch": 1797735627,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M91JB95BYJK35PZDJS5ZF02A",
    "name_ar": "محتوى صفحة الصيدلية",
    "name_en": "Pharmacy content engine",
@@ -162,20 +176,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8EPGD1YST7KXFMDHTEPC9ZG",
-   "name_ar": "التراكر وأفضل ٣",
-   "name_en": "Tracker & daily picks",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيحدّث تراكر الطلبات وبيختار أفضل ٣ وظايف كل يوم.",
-   "last_output": "Drip piece 8, for the 19:00 slot. No ask. --- الرد التامن: Tell me about a difficult customer صفحة واحدة، ٨ دقايق في اليوم. النص: \"One customer came to the branch very angry, because his file was late and he was shouted at on the phone. I took him to a desk, I let him finish, and I did not argue.…",
-   "last_epoch": 1797698464,
-   "last_activity_epoch": 1797698469,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 3
   },
   {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
