@@ -1,14 +1,28 @@
 {
- "generated_at": "2026-12-20T14:52:20+02:00",
- "generated_at_epoch": 1797771140,
+ "generated_at": "2026-12-20T15:07:15+02:00",
+ "generated_at_epoch": 1797772035,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 2,
-  "waiting": 17,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
+   "name_ar": "NetWatch: التطبيق نفسه",
+   "name_en": "NetWatch continue",
+   "track": "income",
+   "state": "working",
+   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
+   "last_output": "باتش 4 خلص: v4.0.0 — البينج وانت بتحمّل، ربط البطء بسببه، والبورتات المفتوحة. الملف: /downloads/NetWatch-Portable-4.0-af631861.zip sha256: af631861e90806f692c9700ea1939cc8ca471e1ebee02b8e151a619d6d147bee الحجم: 11,951,197 بايت الاختبارات: 356 نجح · 0 فشل (12 جداد في الباتش ده) النسخة على الشاشة:…",
+   "last_epoch": 1797771863,
+   "last_activity_epoch": 1797771912,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
   {
    "id": "agent-01MA9R095CVBTM8GX4P7VJY2PG",
    "name_ar": "تقديم جامعة عجلون",
@@ -17,25 +31,39 @@
    "state": "working",
    "working_on": "بيقدّم على وظيفة تدريس تربية رياضية (ماجستير) في جامعة عجلون الوطنية بالأردن: النموذج والمستندات.",
    "last_output": null,
-   "last_epoch": 1797771094,
-   "last_activity_epoch": 1797771095,
+   "last_epoch": 1797771695,
+   "last_activity_epoch": 1797771696,
    "wakes": 0,
-   "subscriptions": 0,
+   "subscriptions": 1,
    "todo_count": 1
   },
   {
-   "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
-   "name_ar": "NetWatch: التطبيق نفسه",
-   "name_en": "NetWatch continue",
-   "track": "income",
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
    "state": "working",
-   "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
-   "last_output": "تحديث قصير: باتش 3 نصه خلص في v3.9 (2 و10 جاهزين واتجربوا، 335 اختبار ناجح) وفاضل 11 و22. مش هبعت باتش ناقص — هكمّل بعد دقايق وأبعته كامل بالصور والزيب زي المعتاد، قبل ميعاده 17:10.",
-   "last_epoch": 1797770720,
-   "last_activity_epoch": 1797771128,
-   "wakes": 0,
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797771620,
+   "last_activity_epoch": 1797771621,
+   "wakes": 7,
    "subscriptions": 0,
-   "todo_count": 1
+   "todo_count": 6
+  },
+  {
+   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
+   "name_ar": "مدارس الخليج",
+   "name_en": "Gulf schools",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
+   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
+   "last_epoch": 1797665504,
+   "last_activity_epoch": 1797771960,
+   "wakes": 3,
+   "subscriptions": 0,
+   "todo_count": 5
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -50,20 +78,6 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 8
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797766301,
-   "last_activity_epoch": 1797766302,
-   "wakes": 7,
-   "subscriptions": 0,
-   "todo_count": 6
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
@@ -232,20 +246,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 1
-  },
-  {
-   "id": "agent-01M8KKCHKAPREVNWZ0NZT6CR3F",
-   "name_ar": "مدارس الخليج",
-   "name_en": "Gulf schools",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيبعت السيرة لمدارس الخليج اللي تقبل مدرّس تربية رياضية، وبيتابع الردود.",
-   "last_output": "Out of my lane but worth your attention, then a quiet coverage note. An email arrived in his inbox at 07:30 today (Gmail id 1a28d3589be1be4f) inviting him to an online interview for a remote contact-centre admin role, set for 6 Jan 2027 at 18:10 Dubai time. It does not read like a real employer…",
-   "last_epoch": 1797665504,
-   "last_activity_epoch": 1797768277,
-   "wakes": 3,
-   "subscriptions": 0,
-   "todo_count": 5
   },
   {
    "id": "agent-01M88WBKSC6Y7MHZBV3T8444PF",
