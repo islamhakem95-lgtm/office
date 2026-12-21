@@ -1,42 +1,14 @@
 {
- "generated_at": "2026-12-21T09:33:14+02:00",
- "generated_at_epoch": 1797838394,
+ "generated_at": "2026-12-21T09:48:23+02:00",
+ "generated_at_epoch": 1797839303,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 4,
-  "waiting": 15,
+  "working": 3,
+  "waiting": 16,
   "finished": 7
  },
  "agents": [
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "الإعلان المصري: لسه منزلش. صفحة قطاع الشئون الثقافية والبعثات (cdm.mohesr.gov.eg) عليها النهاردة الصين والتشيك وعلماء المستقبل وFEDS وسلطان قابوس وIIT، وصفر ذكر للمجر. فمفيش مستند جديد، والمطلوب لسه مرجعه إعلان 2026/27: أصل آيلتس 5.5 أو توفل 80، صورة طبق الأصل إنجليزية للشهادة والتقديرات، تسليم…",
-   "last_epoch": 1797838093,
-   "last_activity_epoch": 1797838094,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
-  },
-  {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": null,
-   "last_epoch": 1797838014,
-   "last_activity_epoch": 1797838015,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -45,11 +17,25 @@
    "state": "working",
    "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
    "last_output": null,
-   "last_epoch": 1797837357,
-   "last_activity_epoch": 1797837358,
+   "last_epoch": 1797839234,
+   "last_activity_epoch": 1797839235,
    "wakes": 8,
    "subscriptions": 1,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M941HH725PX10Y23D1RMDW08",
+   "name_ar": "تطبيق أراك",
+   "name_en": "Arak app owner",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
+   "last_output": null,
+   "last_epoch": 1797838776,
+   "last_activity_epoch": 1797838777,
+   "wakes": 5,
+   "subscriptions": 0,
+   "todo_count": 10
   },
   {
    "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
@@ -63,6 +49,34 @@
    "last_activity_epoch": 1797838110,
    "wakes": 2,
    "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "waiting",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "الإعلان المصري: لسه منزلش. صفحة قطاع الشئون الثقافية والبعثات (cdm.mohesr.gov.eg) عليها النهاردة الصين والتشيك وعلماء المستقبل وFEDS وسلطان قابوس وIIT، وصفر ذكر للمجر. فمفيش مستند جديد، والمطلوب لسه مرجعه إعلان 2026/27: أصل آيلتس 5.5 أو توفل 80، صورة طبق الأصل إنجليزية للشهادة والتقديرات، تسليم…",
+   "last_epoch": 1797838093,
+   "last_activity_epoch": 1797838094,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": null,
+   "last_epoch": 1797838014,
+   "last_activity_epoch": 1797838015,
+   "wakes": 1,
+   "subscriptions": 1,
    "todo_count": 2
   },
   {
@@ -92,20 +106,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M941HH725PX10Y23D1RMDW08",
-   "name_ar": "تطبيق أراك",
-   "name_en": "Arak app owner",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيشتغل على بنود أراك اللي إسلام وافق عليها، وبيبعت نسخة جديدة كل ما بند يخلص.",
-   "last_output": null,
-   "last_epoch": 1797820423,
-   "last_activity_epoch": 1797826880,
-   "wakes": 6,
-   "subscriptions": 0,
-   "todo_count": 10
   },
   {
    "id": "agent-01M8GXNEFV6CK85RWRY2H3FMDT",
