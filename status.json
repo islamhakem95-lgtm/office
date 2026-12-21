@@ -1,14 +1,42 @@
 {
- "generated_at": "2026-12-21T09:18:05+02:00",
- "generated_at_epoch": 1797837485,
+ "generated_at": "2026-12-21T09:33:14+02:00",
+ "generated_at_epoch": 1797838394,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 1,
-  "waiting": 18,
+  "working": 4,
+  "waiting": 15,
   "finished": 7
  },
  "agents": [
+  {
+   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
+   "name_ar": "منح وكورسات رياضية",
+   "name_en": "Funded sports courses",
+   "track": "masters",
+   "state": "working",
+   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
+   "last_output": "الإعلان المصري: لسه منزلش. صفحة قطاع الشئون الثقافية والبعثات (cdm.mohesr.gov.eg) عليها النهاردة الصين والتشيك وعلماء المستقبل وFEDS وسلطان قابوس وIIT، وصفر ذكر للمجر. فمفيش مستند جديد، والمطلوب لسه مرجعه إعلان 2026/27: أصل آيلتس 5.5 أو توفل 80، صورة طبق الأصل إنجليزية للشهادة والتقديرات، تسليم…",
+   "last_epoch": 1797838093,
+   "last_activity_epoch": 1797838094,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 1
+  },
+  {
+   "id": "agent-01M896EC931NREWGJKC85CM9D0",
+   "name_ar": "تقديم الطلبات",
+   "name_en": "Applications submit",
+   "track": "jobs",
+   "state": "working",
+   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
+   "last_output": null,
+   "last_epoch": 1797838014,
+   "last_activity_epoch": 1797838015,
+   "wakes": 1,
+   "subscriptions": 1,
+   "todo_count": 2
+  },
   {
    "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
    "name_ar": "خط الوظايف الأسبوعي",
@@ -22,6 +50,20 @@
    "wakes": 8,
    "subscriptions": 1,
    "todo_count": 6
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
+   "last_epoch": 1797752784,
+   "last_activity_epoch": 1797838110,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
@@ -150,20 +192,6 @@
    "todo_count": 1
   },
   {
-   "id": "agent-01M896EC931NREWGJKC85CM9D0",
-   "name_ar": "تقديم الطلبات",
-   "name_en": "Applications submit",
-   "track": "jobs",
-   "state": "waiting",
-   "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
-   "last_output": null,
-   "last_epoch": 1797757912,
-   "last_activity_epoch": 1797757914,
-   "wakes": 1,
-   "subscriptions": 1,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
    "name_ar": "ملخص الصبح ١٠",
    "name_en": "Daily 10am summary",
@@ -206,20 +234,6 @@
    "todo_count": 4
   },
   {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 20 (last 24 hours). Comments: none came in. Nothing was posted during the day yesterday, and the new post from 12:20 AM today («جسم ONE BON 24 ساعة، 3 عبوات × 300 مل…») has no comments. Both reels are still empty of comments. Messenger: one new message, and it is not a…",
-   "last_epoch": 1797752784,
-   "last_activity_epoch": 1797834218,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
-  },
-  {
    "id": "agent-01M91KMMXRWV9ZPPR5GXAMQEVR",
    "name_ar": "الدخل وأفكار البلد",
    "name_en": "Income & town",
@@ -232,20 +246,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 5
-  },
-  {
-   "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
-   "name_ar": "منح وكورسات رياضية",
-   "name_en": "Funded sports courses",
-   "track": "masters",
-   "state": "waiting",
-   "working_on": "بيراقب المنح والكورسات الرياضية الممولة اللي تنفع مصري عنده ٣١ سنة.",
-   "last_output": "الموافقات اتقبلت والطلب اتفتح. في حاجتين بيانات موقفاني، وحاجة مهمة لازم تتقال. اللي اتعمل - الحساب اتفعل، والموافقات الأربعة اتقبلت. ملاحظة: المنصة بتعلّم موافقة النشرات البريدية (newsletters) كإجبارية كمان، فقبلتها عشان أقدر أفتح الطلب. لو مش عايزها، ممكن يلغي الاشتراك من أي إيميل بيوصل منه. -…",
-   "last_epoch": 1797680835,
-   "last_activity_epoch": 1797832946,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 1
   },
   {
    "id": "agent-01M88WBKSC6Y7MHZBV3T8444PF",
