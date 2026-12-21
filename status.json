@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T11:34:28+02:00",
- "generated_at_epoch": 1797845668,
+ "generated_at": "2026-12-21T11:49:35+02:00",
+ "generated_at_epoch": 1797846575,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
-  "working": 5,
-  "waiting": 14,
+  "working": 1,
+  "waiting": 18,
   "finished": 7
  },
  "agents": [
@@ -28,7 +28,7 @@
    "name_ar": "تقديم الطلبات",
    "name_en": "Applications submit",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم الطلبات الجاهزة وبيتابع اللي وقف أو اترفض.",
    "last_output": null,
    "last_epoch": 1797845222,
@@ -42,7 +42,7 @@
    "name_ar": "لينكدإن",
    "name_en": "LinkedIn applier",
    "track": "jobs",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيقدّم على لينكدإن في الخليج بسيرة مخصّصة لكل وظيفة، وبيسجّل كل تقديم في التراكر.",
    "last_output": "النتيجة: Submitted. مفيش حاجة ناقصة. الترتيب الزمني (بتوقيت UTC) يوضّح إن الإيميلين مش تعارض، دول خطوتين ورا بعض: - 07:54:47 إيميل «Complete the application for Partner Support Team Leader» — ده طلب تأكيد الإيميل اللي بييجي قبل ما التقديم يكتمل. - 07:55:25 أنا دُست على لينك التأكيد وبعدين زرار…",
    "last_epoch": 1797845175,
@@ -56,7 +56,7 @@
    "name_ar": "NetWatch: التطبيق نفسه",
    "name_en": "NetWatch continue",
    "track": "income",
-   "state": "working",
+   "state": "waiting",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
    "last_epoch": 1797844778,
@@ -64,20 +64,6 @@
    "wakes": 1,
    "subscriptions": 0,
    "todo_count": 3
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "working",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 21 (last 24 hours). Comments: none came in, on any post or reel. Two posts went up in the period: the ONE BON body-care post at 12:20 AM Sunday and an image-only post at 11:18 PM Sunday («This post has no text»). Both show no comments. Messenger: no customer messages. The…",
-   "last_epoch": 1797839603,
-   "last_activity_epoch": 1797845306,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M8CV94N11P4K3RE4335WFFYC",
@@ -162,6 +148,20 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "waiting",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 21 (last 24 hours). Comments: none came in, on any post or reel. Two posts went up in the period: the ONE BON body-care post at 12:20 AM Sunday and an image-only post at 11:18 PM Sunday («This post has no text»). Both show no comments. Messenger: no customer messages. The…",
+   "last_epoch": 1797839603,
+   "last_activity_epoch": 1797845306,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
   },
   {
    "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
