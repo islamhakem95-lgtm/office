@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T12:19:53+02:00",
- "generated_at_epoch": 1797848393,
+ "generated_at": "2026-12-21T12:35:02+02:00",
+ "generated_at_epoch": 1797849302,
  "refresh_minutes": 15,
  "source": "live agent list + each agent's last report",
  "counts": {
@@ -10,34 +10,6 @@
  },
  "agents": [
   {
-   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
-   "name_ar": "بوابة الجامعة",
-   "name_en": "Uni portal watcher",
-   "track": "masters",
-   "state": "working",
-   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
-   "last_output": "Confirmed the latest council-plan DOCX (Dec 11, “33-مسودة-خطة-البحث-للمجلس”) gives the Arabic title: واقع استخدام تطبيقات الذكاء الاصطناعي في مقرر الجودو ببعض كليات علوم الرياضة من وجهة نظر أعضاء هيئة التدريس. It lists أ.د/ خالد فريد عزت زيادة and leaves co-supervisor as “[يُستكمل بعد اعتماد مجلس…",
-   "last_epoch": 1797848310,
-   "last_activity_epoch": 1797848384,
-   "wakes": 1,
-   "subscriptions": 0,
-   "todo_count": 3
-  },
-  {
-   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
-   "name_ar": "خط الوظايف الأسبوعي",
-   "name_en": "Job pipeline weekly",
-   "track": "jobs",
-   "state": "working",
-   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
-   "last_output": null,
-   "last_epoch": 1797847604,
-   "last_activity_epoch": 1797847606,
-   "wakes": 8,
-   "subscriptions": 1,
-   "todo_count": 6
-  },
-  {
    "id": "agent-01MA742RJ6N9YD5H416YVQGEXF",
    "name_ar": "NetWatch: التطبيق نفسه",
    "name_en": "NetWatch continue",
@@ -45,9 +17,23 @@
    "state": "working",
    "working_on": "بيكمّل برنامج NetWatch لشبكة البيت: اكتشاف الأجهزة، تنبيه الجديد، والدخول على راوتر TP-Link من جوه البرنامج.",
    "last_output": null,
-   "last_epoch": 1797844778,
-   "last_activity_epoch": 1797848378,
-   "wakes": 0,
+   "last_epoch": 1797848916,
+   "last_activity_epoch": 1797849022,
+   "wakes": 1,
+   "subscriptions": 0,
+   "todo_count": 3
+  },
+  {
+   "id": "agent-01M8TKH6ZH00AC8N3KDJ4ZYHXJ",
+   "name_ar": "بوابة الجامعة",
+   "name_en": "Uni portal watcher",
+   "track": "masters",
+   "state": "working",
+   "working_on": "بيراقب بوابة جامعة المنصورة والإيميل الجامعي كل يوم، وبيبلّغ بأي جديد.",
+   "last_output": null,
+   "last_epoch": 1797848793,
+   "last_activity_epoch": 1797848794,
+   "wakes": 3,
    "subscriptions": 0,
    "todo_count": 3
   },
@@ -64,6 +50,34 @@
    "wakes": 2,
    "subscriptions": 0,
    "todo_count": 5
+  },
+  {
+   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
+   "name_ar": "تعليقات فيسبوك",
+   "name_en": "Page comments watch",
+   "track": "pharmacy",
+   "state": "working",
+   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
+   "last_output": "Morning summary for Dec 21 (last 24 hours). Comments: none came in, on any post or reel. Two posts went up in the period: the ONE BON body-care post at 12:20 AM Sunday and an image-only post at 11:18 PM Sunday («This post has no text»). Both show no comments. Messenger: no customer messages. The…",
+   "last_epoch": 1797839603,
+   "last_activity_epoch": 1797848990,
+   "wakes": 2,
+   "subscriptions": 0,
+   "todo_count": 2
+  },
+  {
+   "id": "agent-01M91JM0ZX9DBST82SJRGAS8CA",
+   "name_ar": "خط الوظايف الأسبوعي",
+   "name_en": "Job pipeline weekly",
+   "track": "jobs",
+   "state": "waiting",
+   "working_on": "التقرير الأسبوعي بالأرقام: كام طلب، مين رد، ومين لسه مردّش، ومتابعات جاهزة.",
+   "last_output": null,
+   "last_epoch": 1797847604,
+   "last_activity_epoch": 1797847606,
+   "wakes": 8,
+   "subscriptions": 1,
+   "todo_count": 6
   },
   {
    "id": "agent-01M941HH725PX10Y23D1RMDW08",
@@ -162,20 +176,6 @@
    "wakes": 8,
    "subscriptions": 0,
    "todo_count": 4
-  },
-  {
-   "id": "agent-01M8XFD1XHP8H3KR2GP3GGGV29",
-   "name_ar": "تعليقات فيسبوك",
-   "name_en": "Page comments watch",
-   "track": "pharmacy",
-   "state": "waiting",
-   "working_on": "بيرد على تعليقات صفحة الصيدلية كل ساعة، بأسلوب إنساني وباسم الشخص.",
-   "last_output": "Morning summary for Dec 21 (last 24 hours). Comments: none came in, on any post or reel. Two posts went up in the period: the ONE BON body-care post at 12:20 AM Sunday and an image-only post at 11:18 PM Sunday («This post has no text»). Both show no comments. Messenger: no customer messages. The…",
-   "last_epoch": 1797839603,
-   "last_activity_epoch": 1797845306,
-   "wakes": 2,
-   "subscriptions": 0,
-   "todo_count": 2
   },
   {
    "id": "agent-01M94ZWTXCDV1WXM4G9NYSVZJX",
