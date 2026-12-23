@@ -492,11 +492,18 @@
     }).catch(function(){});
   }
 
+  var RAW = "https://raw.githubusercontent.com/islamhakem95-lgtm/office/main/status.json";
   function load(first){
-    fetch("status.json?t=" + Date.now(), { cache:"no-store" }).then(function(r){
+    function local(){
+      return fetch("status.json?t=" + Date.now(), { cache:"no-store" }).then(function(r){
+        if(!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      });
+    }
+    fetch(RAW + "?t=" + Date.now(), { cache:"no-store" }).then(function(r){
       if(!r.ok) throw new Error("HTTP " + r.status);
       return r.json();
-    }).then(function(d){
+    }).catch(local).then(function(d){
       if(!d || !d.agents) throw new Error("ملف الحالة مش مفهوم");
       DATA = d; render(); setupBanner();
       if(openId) openSheet(openId);
