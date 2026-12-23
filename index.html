@@ -244,14 +244,14 @@
   function localCmd(id){
     try{ var m = JSON.parse(localStorage.getItem("office_cmds")||"{}"); return m[id]||null; }catch(e){ return null; }
   }
-  function setLocalCmd(id, ts, text){
+  function setLocalCmd(id, ts, text, st){
     try{ var m = JSON.parse(localStorage.getItem("office_cmds")||"{}");
-      m[id] = {t: ts, x: text}; localStorage.setItem("office_cmds", JSON.stringify(m)); }catch(e){}
+      m[id] = {t: ts, x: text, s: st || "local"}; localStorage.setItem("office_cmds", JSON.stringify(m)); }catch(e){}
   }
   function cmdState(a){
     var loc = localCmd(a.id), srv = a.cmd || null;
     if(srv && (!loc || (srv.t||0) >= (loc.t||0))) return {s: srv.status, t: srv.t};
-    if(loc && (now() - loc.t) < 6*3600) return {s:"local", t: loc.t};
+    if(loc && (now() - loc.t) < 6*3600) return {s: loc.s || "local", t: loc.t};
     return null;
   }
   function api(path, opts){
@@ -424,7 +424,7 @@
       if(x.s === 401){ dropCode(); toast("الكود غلط — اكتبه تاني"); setupBanner(); return; }
       if(x.s === 429){ toast("بعتت أوامر كتير — استنى شوية وجرب"); return; }
       if(x.j && x.j.ok){
-        setLocalCmd(a.id, now(), text);
+        setLocalCmd(a.id, now(), text, x.j.status);
         var inp = document.querySelector('[data-cmd="'+a.id+'"]');
         if(inp) inp.value = "";
         if(a.cmd) a.cmd = null;
@@ -438,7 +438,7 @@
     var subject = "أمر — " + a.name_ar;
     var body = text + "\n\n(من داشبورد المكتب · " + a.name_ar + " · " + a.name_en + ")";
     var url = "mailto:" + INBOX + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-    setLocalCmd(a.id, now(), text);
+    setLocalCmd(a.id, now(), text, "local");
     try{ if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text); }catch(e){}
     var inp = document.querySelector('[data-cmd="'+a.id+'"]');
     if(inp) inp.value = "";
