@@ -287,7 +287,7 @@
     var cs = cmdState(a);
     var csHtml = "";
     if(cs){
-      var lab = cs.s === "local" ? "اتبعت — في انتظار القراءة" : (CST[cs.s] || cs.s);
+      var lab = cs.s === "local" ? "اتكتب — دوس إرسال في الإيميل" : (CST[cs.s] || cs.s);
       csHtml = '<div class="cstatus"><i class="dot d-'+(cs.s==="sent"?"working":(cs.s==="blocked"?"blocked":"scheduled"))+'"></i>'+
         'الأمر: <span class="cs cs-'+esc(cs.s)+'">'+esc(lab)+'</span> · '+esc(ago(cs.t))+'</div>';
     }
@@ -349,7 +349,7 @@
     if(a.waiting_on) body += '<div class="k">مستني منك إيه</div><div class="kv">'+esc(a.waiting_on)+'</div>';
     body += '<div class="k">آخر النتائج</div>' + (res ? '<ul class="res">'+res+'</ul>' : '<div class="kv">لسه مفيش نتائج مسجّلة.</div>');
     body += '<div class="k">آخر نشاط</div><div class="kv">'+esc(ago(a.last_active))+'</div>';
-    if(cs) body += '<div class="k">آخر أمر</div><div class="kv">'+esc(cs.s==="local"?"اتبعت — في انتظار القراءة":(CST[cs.s]||cs.s))+' · '+esc(ago(cs.t))+'</div>';
+    if(cs) body += '<div class="k">آخر أمر</div><div class="kv">'+esc(cs.s==="local"?"اتكتب — دوس إرسال في الإيميل":(CST[cs.s]||cs.s))+' · '+esc(ago(cs.t))+'</div>';
     body += '<div class="k">أمر جاهز</div><div class="cmd">'+esc(cmd)+'</div>'+
       '<div class="acts"><button class="btn" id="copyBtn" type="button">انسخ الأمر</button>'+
       '<button class="btn alt" id="shareBtn" type="button">شارك</button></div>';
