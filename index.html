@@ -327,6 +327,7 @@
     $("sheet").classList.add("on");
     $("backdrop").classList.add("on");
     document.body.style.overflow = "hidden";
+    if(history.replaceState) history.replaceState(null, "", "#a=" + id);
     var cb = $("copyBtn");
     if(cb) cb.onclick = function(){ copyText(cmd); };
     var sb = $("shareBtn");
@@ -334,6 +335,7 @@
   }
   function closeSheet(){
     openId = null;
+    if(history.replaceState) history.replaceState(null, "", location.pathname + location.search);
     $("sheet").classList.remove("on");
     $("backdrop").classList.remove("on");
     document.body.style.overflow = "";
@@ -371,6 +373,7 @@
       DATA = d; fetchedAt = Date.now();
       render();
       if(openId) openSheet(openId);
+      else if(location.hash.indexOf("#a=") === 0){ openSheet(location.hash.slice(3)); }
     }).catch(function(e){
       if(first){
         $("sub").textContent = "مش قادر أقرا ملف الحالة";
