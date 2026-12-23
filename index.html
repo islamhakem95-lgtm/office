@@ -238,6 +238,9 @@
     var dc = a.color || "#475569";
     return '<div class="av" style="--dc:'+esc(dc)+';--tint:'+esc(dc)+'1a">'+esc(initial(a))+'</div>';
   }
+  function getCode(){ try{ return localStorage.getItem("office_code")||""; }catch(e){ return ""; } }
+  function setCode(c){ try{ localStorage.setItem("office_code", c); }catch(e){} }
+  function dropCode(){ try{ localStorage.removeItem("office_code"); }catch(e){} }
   function localCmd(id){
     try{ var m = JSON.parse(localStorage.getItem("office_cmds")||"{}"); return m[id]||null; }catch(e){ return null; }
   }
@@ -247,9 +250,13 @@
   }
   function cmdState(a){
     var loc = localCmd(a.id), srv = a.cmd || null;
-    if(srv && (!loc || (srv.t||0) >= (loc.t||0))) return {s: srv.status, t: srv.t, src:"srv"};
-    if(loc && (now() - loc.t) < 6*3600) return {s:"local", t: loc.t, src:"loc"};
+    if(srv && (!loc || (srv.t||0) >= (loc.t||0))) return {s: srv.status, t: srv.t};
+    if(loc && (now() - loc.t) < 6*3600) return {s:"local", t: loc.t};
     return null;
+  }
+  function api(path, opts){
+    var base = (DATA && DATA.queue_url || "").replace(/\/+$/,"");
+    return fetch(base + path, opts);
   }
 
   function counts(){
@@ -284,10 +291,9 @@
     return (a.name_ar+" "+(a.role_ar||"")+" "+(a.name_en||"")+" "+(a.doing||"")+" "+(a.waiting_on||"")).toLowerCase().indexOf(q) !== -1;
   }
   function cardHTML(a){
-    var cs = cmdState(a);
-    var csHtml = "";
+    var cs = cmdState(a), csHtml = "";
     if(cs){
-      var lab = cs.s === "local" ? "اتكتب — دوس إرسال في الإيميل" : (CST[cs.s] || cs.s);
+      var lab = cs.s === "local" ? "اتكتب — دوس إرسال" : (CST[cs.s] || cs.s);
       csHtml = '<div class="cstatus"><i class="dot d-'+(cs.s==="sent"?"working":(cs.s==="blocked"?"blocked":"scheduled"))+'"></i>'+
         'الأمر: <span class="cs cs-'+esc(cs.s)+'">'+esc(lab)+'</span> · '+esc(ago(cs.t))+'</div>';
     }
@@ -349,7 +355,7 @@
     if(a.waiting_on) body += '<div class="k">مستني منك إيه</div><div class="kv">'+esc(a.waiting_on)+'</div>';
     body += '<div class="k">آخر النتائج</div>' + (res ? '<ul class="res">'+res+'</ul>' : '<div class="kv">لسه مفيش نتائج مسجّلة.</div>');
     body += '<div class="k">آخر نشاط</div><div class="kv">'+esc(ago(a.last_active))+'</div>';
-    if(cs) body += '<div class="k">آخر أمر</div><div class="kv">'+esc(cs.s==="local"?"اتكتب — دوس إرسال في الإيميل":(CST[cs.s]||cs.s))+' · '+esc(ago(cs.t))+'</div>';
+    if(cs) body += '<div class="k">آخر أمر</div><div class="kv">'+esc(cs.s==="local"?"اتكتب — دوس إرسال":(CST[cs.s]||cs.s))+' · '+esc(ago(cs.t))+'</div>';
     body += '<div class="k">أمر جاهز</div><div class="cmd">'+esc(cmd)+'</div>'+
       '<div class="acts"><button class="btn" id="copyBtn" type="button">انسخ الأمر</button>'+
       '<button class="btn alt" id="shareBtn" type="button">شارك</button></div>';
@@ -368,7 +374,7 @@
   }
   function toast(m){
     var t = $("toast"); t.textContent = m; t.classList.add("on");
-    clearTimeout(toast._h); toast._h = setTimeout(function(){ t.classList.remove("on"); }, 2200);
+    clearTimeout(toast._h); toast._h = setTimeout(function(){ t.classList.remove("on"); }, 2400);
   }
   function copyText(txt){
     function fb(){
@@ -386,30 +392,98 @@
   function shareText(txt){
     if(navigator.share){ navigator.share({ text: txt }).catch(function(){}); } else copyText(txt);
   }
+
+  /* ---------- sending ---------- */
+  function askCode(cb, msg){
+    var v = window.prompt(msg || "اكتب الكود السري بتاعك (اللي حدّدته مرة واحدة):", "");
+    if(v && v.trim().length >= 4){ setCode(v.trim()); cb(v.trim()); }
+  }
   function sendCmd(a, text){
     text = (text||"").trim();
     if(!text){ toast("اكتب الأمر الأول"); return; }
     if(text.length > 400) text = text.slice(0,400);
+    if(DATA && DATA.queue_url){ sendViaQueue(a, text); return; }
+    sendViaMail(a, text);
+  }
+  function sendViaQueue(a, text){
+    var code = getCode();
+    if(!code){ askCode(function(){ sendViaQueue(a, text); }); return; }
+    api("/cmd", {
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({ code: code, agent_id: a.id, agent_name: a.name_ar, text: text })
+    }).then(function(r){
+      return r.json().catch(function(){ return {}; }).then(function(j){ return {s:r.status, j:j}; });
+    }).then(function(x){
+      if(x.s === 401){ dropCode(); toast("الكود غلط — اكتبه تاني");
+        askCode(function(){ sendViaQueue(a, text); }); return; }
+      if(x.s === 429){ toast("بعتت أوامر كتير — استنى شوية وجرب"); return; }
+      if(x.j && x.j.ok){
+        setLocalCmd(a.id, now(), text);
+        var inp = document.querySelector('[data-cmd="'+a.id+'"]');
+        if(inp) inp.value = "";
+        render();
+        toast(x.j.status === "blocked" ? "الأمر محتاج تأكيد — هيتراجع قبل التنفيذ" : "الأمر وصل — معلّق");
+      } else { toast("مش قادر أبعت — جرّب تاني"); }
+    }).catch(function(){ toast("مش قادر أوصل للخادم"); });
+  }
+  function sendViaMail(a, text){
     var subject = "أمر — " + a.name_ar;
     var body = text + "\n\n(من داشبورد المكتب · " + a.name_ar + " · " + a.name_en + ")";
     var url = "mailto:" + INBOX + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     setLocalCmd(a.id, now(), text);
-    try{
-      if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text);
-    }catch(e){}
+    try{ if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text); }catch(e){}
     var inp = document.querySelector('[data-cmd="'+a.id+'"]');
     if(inp) inp.value = "";
     window.location.href = url;
     setTimeout(function(){ render(); }, 400);
-    toast("فتح الإيميل — دوس إرسال (والأمر اتنسخ كمان)");
+    toast("فتح الإيميل — دوس إرسال");
   }
+  function refreshLiveStatuses(){
+    if(!DATA || !DATA.queue_url) return;
+    var ids = (DATA.agents||[]).filter(function(a){ return localCmd(a.id); }).map(function(a){ return a.id; });
+    ids.slice(0,6).forEach(function(id){
+      api("/agent/" + encodeURIComponent(id)).then(function(r){ return r.json(); }).then(function(j){
+        if(!j || !j.status || !j.ts) return;
+        var a = (DATA.agents||[]).filter(function(x){ return x.id===id; })[0];
+        if(!a) return;
+        if(!a.cmd || (j.ts||0) > (a.cmd.t||0)) a.cmd = {status: j.status, t: j.ts};
+        render();
+      }).catch(function(){});
+    });
+  }
+  function setupBanner(){
+    if(!DATA || !DATA.queue_url) return;
+    if(getCode()) return;
+    api("/state").then(function(r){ return r.json(); }).then(function(j){
+      var el = $("stale");
+      el.className = "stale show";
+      el.innerHTML = j.code_set
+        ? '<b>الإرسال مقفول على الجهاز ده.</b> اكتب الكود السري اللي حدّدته عشان تقدر تبعت أوامر. <button id="setCodeBtn" type="button" style="margin-inline-start:8px;border:1px solid #d9c08a;background:#fff;border-radius:8px;padding:3px 9px;font:inherit;font-weight:800;cursor:pointer">اكتب الكود</button>'
+        : '<b>لسه مفيش كود سري.</b> حدّد كود مرة واحدة (٦ حروف على الأقل) وبعدها أي أمر من الصفحة محتاجه. <button id="setCodeBtn" type="button" style="margin-inline-start:8px;border:1px solid #d9c08a;background:#fff;border-radius:8px;padding:3px 9px;font:inherit;font-weight:800;cursor:pointer">حدّد الكود</button>';
+      var b = $("setCodeBtn");
+      if(b) b.onclick = function(){
+        askCode(function(code){
+          if(j.code_set){ toast("الكود اتسجّل على الجهاز"); el.className="stale"; el.innerHTML=""; return; }
+          api("/setup", { method:"POST", headers:{"Content-Type":"application/json"},
+            body: JSON.stringify({ code: code }) }).then(function(r){
+              return r.json().catch(function(){ return {}; }).then(function(x){ return {s:r.status, j:x}; });
+            }).then(function(x){
+              if(x.j && x.j.ok){ toast("تمام — الكود اتحدّد"); el.className="stale"; el.innerHTML=""; }
+              else if(x.s === 409){ toast("فيه كود متسجل بالفعل — اكتبه هو"); dropCode(); }
+              else toast("الكود قصير — ٦ حروف على الأقل");
+            }).catch(function(){ toast("مش قادر أوصل للخادم"); });
+        }, j.code_set ? "اكتب الكود السري بتاعك:" : "حدّد كود سري (٦ حروف على الأقل):");
+      };
+    }).catch(function(){});
+  }
+
   function load(first){
     fetch("status.json?t=" + Date.now(), { cache:"no-store" }).then(function(r){
       if(!r.ok) throw new Error("HTTP " + r.status);
       return r.json();
     }).then(function(d){
       if(!d || !d.agents) throw new Error("ملف الحالة مش مفهوم");
-      DATA = d; render();
+      DATA = d; render(); setupBanner();
       if(openId) openSheet(openId);
       else if(location.hash.indexOf("#a=") === 0) openSheet(location.hash.slice(3));
     }).catch(function(e){
@@ -453,8 +527,9 @@
 
   load(true);
   setInterval(function(){ load(false); }, 60000);
-  setInterval(function(){ renderStamp(); }, 30000);
+  setInterval(function(){ renderStamp(); refreshLiveStatuses(); }, 30000);
 })();
 </script>
+
 </body>
 </html>
